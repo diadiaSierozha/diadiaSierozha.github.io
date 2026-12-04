@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "0.3",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/audiobooks-v0.3/MoiAudioknyhy-0.3.apk",
-  "notes": "Тайм-трекер тепер бачить, скільки ви слухаєте книги (статистика — у «Тайм-трекері»)."
+  "versionCode": 4,
+  "versionName": "0.4",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/audiobooks-v0.4/MoiAudioknyhy-0.4.apk",
+  "notes": "Виправлено кнопку ▶/⏸ на віджеті: тепер вона вмикає й зупиняє книгу, навіть коли додаток закритий."
 }
