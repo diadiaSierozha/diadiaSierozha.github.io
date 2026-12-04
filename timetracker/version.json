@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "0.8",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/timetracker-v0.8/TaimTreker-0.8.apk",
-  "notes": "Короткі кнопки у сповіщенні («Так», «Ні», «Інше») і запитання під кожне заняття: «Ви ще їсте?»"
+  "versionCode": 9,
+  "versionName": "0.9",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/timetracker-v0.9/TaimTreker-0.9.apk",
+  "notes": "Нова вкладка «Статистика»: день, тиждень, місяць, порівняння, молитва й аудіокниги. Нове заняття «Молитва» (особисте, не входить у робочий час)."
 }
