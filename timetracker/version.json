@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "0.5",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/timetracker-v0.5/TaimTreker-0.5.apk",
-  "notes": "Голосове питання тепер звучить як питання."
+  "versionCode": 6,
+  "versionName": "0.6",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/timetracker-v0.6/TaimTreker-0.6.apk",
+  "notes": "Голос питає з питальною інтонацією; кнопки заокруглення не ламаються; у записах видно хвилини."
 }
