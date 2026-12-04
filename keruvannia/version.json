@@ -1,6 +1,6 @@
 {
-  "versionCode": 1,
-  "versionName": "0.1",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/keruvannia-v0.1/Keruvannia-0.1.apk",
-  "notes": "Перша версія «Керування»."
+  "versionCode": 2,
+  "versionName": "0.2",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/keruvannia-v0.2/Keruvannia-0.2.apk",
+  "notes": "Сам вмикає й вимикає Bluetooth, Wi‑Fi, мобільні дані (через Shizuku). Власні режими: вкладка «Режими» або голосом."
 }
