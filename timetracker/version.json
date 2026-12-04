@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "0.4",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/timetracker-v0.4/TaimTreker-0.4.apk",
-  "notes": "Новий темний дизайн і рядок «Залишилось відпрацювати» (норма 8 год) у додатку й віджеті."
+  "versionCode": 5,
+  "versionName": "0.5",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/timetracker-v0.5/TaimTreker-0.5.apk",
+  "notes": "Голосове питання тепер звучить як питання."
 }
