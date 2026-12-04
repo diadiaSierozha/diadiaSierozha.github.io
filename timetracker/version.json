@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "0.9",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/timetracker-v0.9/TaimTreker-0.9.apk",
-  "notes": "Нова вкладка «Статистика»: день, тиждень, місяць, порівняння, молитва й аудіокниги. Нове заняття «Молитва» (особисте, не входить у робочий час)."
+  "versionCode": 10,
+  "versionName": "0.10",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/timetracker-v0.10/TaimTreker-0.10.apk",
+  "notes": "Таймер більше не зупиняється сам. Якщо не відповісти на «Ви ще…?», додаток просто спитає знову за 20 хв."
 }
