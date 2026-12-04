@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "0.7",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/timetracker-v0.7/TaimTreker-0.7.apk",
-  "notes": "Виправлено кнопки «Стоп» і «Змінити» на головному екрані."
+  "versionCode": 8,
+  "versionName": "0.8",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/timetracker-v0.8/TaimTreker-0.8.apk",
+  "notes": "Короткі кнопки у сповіщенні («Так», «Ні», «Інше») і запитання під кожне заняття: «Ви ще їсте?»"
 }
