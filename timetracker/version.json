@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "0.6",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/timetracker-v0.6/TaimTreker-0.6.apk",
-  "notes": "Голос питає з питальною інтонацією; кнопки заокруглення не ламаються; у записах видно хвилини."
+  "versionCode": 7,
+  "versionName": "0.7",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/timetracker-v0.7/TaimTreker-0.7.apk",
+  "notes": "Виправлено кнопки «Стоп» і «Змінити» на головному екрані."
 }
