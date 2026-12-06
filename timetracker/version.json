@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "0.10",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/timetracker-v0.10/TaimTreker-0.10.apk",
-  "notes": "Таймер більше не зупиняється сам. Якщо не відповісти на «Ви ще…?», додаток просто спитає знову за 20 хв."
+  "versionCode": 11,
+  "versionName": "0.11",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/timetracker-v0.11/TaimTreker-0.11.apk",
+  "notes": "Перенесення годин: залишок, що не ввійшов у звіт, і переробку можна відкласти в запас і додати у звіт іншого дня."
 }
