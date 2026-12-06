@@ -1,6 +1,6 @@
 {
-  "versionCode": 2,
-  "versionName": "0.2",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/keruvannia-v0.2/Keruvannia-0.2.apk",
-  "notes": "Сам вмикає й вимикає Bluetooth, Wi‑Fi, мобільні дані (через Shizuku). Власні режими: вкладка «Режими» або голосом."
+  "versionCode": 3,
+  "versionName": "0.3",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/keruvannia-v0.3/Keruvannia-0.3.apk",
+  "notes": "Найкращі голоси Supertonic (Налаштування → Голос). Вкладка «Місця»: «коли приїду в Церкву — режим Служіння». «Увімкни останню книгу», «прочитай новини». Поради від Claude («мозок»)."
 }
