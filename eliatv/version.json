@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "0.5",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/eliatv-v0.5/EliaTV-0.5.apk",
-  "notes": "Субтитри тепер вимкнені (кнопка CC на плеєрі), великий домік для повернення на головний екран, у схожих відео — мультики й інших героїв."
+  "versionCode": 6,
+  "versionName": "0.6",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/eliatv-v0.6/EliaTV-0.6.apk",
+  "notes": "Нові герої: Кит і світ, Фіксики. Під час перегляду вгорі кружечки всіх героїв: можна одразу перейти на інший мультик."
 }
