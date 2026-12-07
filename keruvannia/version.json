@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "0.6",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/keruvannia-v0.6/Keruvannia-0.6.apk",
-  "notes": "«Керування: слухати» працює на заблокованому екрані без PIN. На зарядці можна сказати «Керування» — і дати команду голосом (Налаштування → «Слово «Керування» на зарядці»)."
+  "versionCode": 7,
+  "versionName": "0.7",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/keruvannia-v0.7/Keruvannia-0.7.apk",
+  "notes": "Відповідає на «що зі світлом?» (графік відключень читає «Моя стрічка»). Розуміє фрази, які інші наші додатки не зрозуміли. Незрозуміле записує для Claude, а нові команди підтягує із сайту без оновлення."
 }

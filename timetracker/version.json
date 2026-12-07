@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "0.12",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/timetracker-v0.12/TaimTreker-0.12.apk",
-  "notes": "Вибір голосу: 10 українських голосів з «Керування» з прослуховуванням і сповіщення про нові версії."
+  "versionCode": 13,
+  "versionName": "0.13",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/timetracker-v0.13/TaimTreker-0.13.apk",
+  "notes": "Незрозумілу голосову команду передає «Керуванню» (воно знає команди всіх наших додатків і запише для Claude)."
 }

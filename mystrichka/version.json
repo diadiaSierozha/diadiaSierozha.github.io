@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "0.5",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/mystrichka-v0.5/MoyaStrichka-0.5.apk",
-  "notes": "Десять природних голосів Supertonic із «Керування» для читання стрічки, самооновлення й сповіщення про нові версії."
+  "versionCode": 6,
+  "versionName": "0.6",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/mystrichka-v0.6/MoyaStrichka-0.6.apk",
+  "notes": "Незрозумілу голосову команду передає «Керуванню», а якщо його немає — записує для Claude."
 }
