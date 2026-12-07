@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "0.3",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/eliatv-v0.3/EliaTV-0.3.apk",
-  "notes": "Новий значок додатка; у налаштуваннях — вхід у Google (YouTube Premium, без реклами)."
+  "versionCode": 4,
+  "versionName": "0.4",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/eliatv-v0.4/EliaTV-0.4.apk",
+  "notes": "Голос привітань: можна обрати один із 10 голосів «Керування» або лишити записаний; сповіщення про нові версії."
 }

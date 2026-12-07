@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "0.3",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/keruvannia-v0.3/Keruvannia-0.3.apk",
-  "notes": "Найкращі голоси Supertonic (Налаштування → Голос). Вкладка «Місця»: «коли приїду в Церкву — режим Служіння». «Увімкни останню книгу», «прочитай новини». Поради від Claude («мозок»)."
+  "versionCode": 4,
+  "versionName": "0.4",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/keruvannia-v0.4/Keruvannia-0.4.apk",
+  "notes": "10 голосів Supertonic тепер доступні всім нашим додаткам. Сповіщення, коли вийшла нова версія."
 }

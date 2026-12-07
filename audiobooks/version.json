@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "0.4",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/audiobooks-v0.4/MoiAudioknyhy-0.4.apk",
-  "notes": "Виправлено кнопку ▶/⏸ на віджеті: тепер вона вмикає й зупиняє книгу, навіть коли додаток закритий."
+  "versionCode": 5,
+  "versionName": "0.5",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/audiobooks-v0.5/MoiAudioknyhy-0.5.apk",
+  "notes": "Сповіщення про нову версію: додаток сам раз на кілька годин перевіряє сайт і повідомляє, коли є оновлення."
 }
