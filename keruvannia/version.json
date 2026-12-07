@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "0.4",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/keruvannia-v0.4/Keruvannia-0.4.apk",
-  "notes": "10 голосів Supertonic тепер доступні всім нашим додаткам. Сповіщення, коли вийшла нова версія."
+  "versionCode": 5,
+  "versionName": "0.5",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/keruvannia-v0.5/Keruvannia-0.5.apk",
+  "notes": "Ваш Проєкт Claude: відкривається одразу під час запуску «Керування», голосом («поговори з Claude») і ярликом на головному екрані (Налаштування → «Claude: мій Проєкт»)."
 }
