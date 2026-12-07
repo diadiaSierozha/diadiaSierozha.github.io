@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "0.4",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/eliatv-v0.4/EliaTV-0.4.apk",
-  "notes": "Голос привітань: можна обрати один із 10 голосів «Керування» або лишити записаний; сповіщення про нові версії."
+  "versionCode": 5,
+  "versionName": "0.5",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/eliatv-v0.5/EliaTV-0.5.apk",
+  "notes": "Субтитри тепер вимкнені (кнопка CC на плеєрі), великий домік для повернення на головний екран, у схожих відео — мультики й інших героїв."
 }
