@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "0.8",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/keruvannia-v0.8/Keruvannia-0.8.apk",
-  "notes": "Відповідає, котра година. Розуміє слово «таймтрекер». Нові команди: «аудіокниги», «Бажання віків», «Патріархи і пророки», «запусти молитву», «зараз буду читати Біблію»."
+  "versionCode": 9,
+  "versionName": "0.9",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/keruvannia-v0.9/Keruvannia-0.9.apk",
+  "notes": "Дзвінки голосом: «подзвони мамі», «набери Олену», «набери 067…». Відкривання програм: «відкрий телеграм», «запусти камеру». Ліхтарик: «увімкни/вимкни ліхтарик»."
 }
