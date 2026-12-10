@@ -1,0 +1,289 @@
+/**
+ * Міст «Мій бюджет» — скрипт, прив'язаний до таблиці «Мій бюджет».
+ * Додаток на телефоні звертається сюди по HTTPS із секретним ключем.
+ *
+ * Ключ — у властивостях скрипта (BRIDGE_KEY), не в коді. Без правильного ключа міст нічого не віддає.
+ * Міст лише читає підсумки й ДОПИСУЄ рядки у вхідні аркуші:
+ *   Доходи, Витрати, Рух грошей, Розподіл, План. Нічого не видаляє.
+ * Кожен запис має id; повтор з тим самим id ігнорується (аркуш «Журнал додатка»).
+ */
+
+const SH = {
+  env: 'Конверти', acc: 'Рахунки', debts: 'Борги', exp: 'Витрати', move: 'Рух грошей',
+  inc: 'Доходи', months: 'Місяці', inst: 'Розстрочки', src: 'Джерела', plan: 'План',
+  tithe: 'Десятини', dist: 'Розподіл', log: 'Журнал додатка',
+};
+const TZ = 'Europe/Kiev';
+
+function onOpen() {
+  SpreadsheetApp.getUi().createMenu('Мій бюджет')
+    .addItem('1. Налаштувати міст', 'setup')
+    .addItem('2. Надіслати мені код підключення', 'sendConnectLink')
+    .addToUi();
+}
+
+/** Створює секретний ключ, якщо його ще немає. Безпечно запускати повторно. */
+function setup() {
+  const props = PropertiesService.getScriptProperties();
+  if (!props.getProperty('BRIDGE_KEY')) {
+    props.setProperty('BRIDGE_KEY', (Utilities.getUuid() + Utilities.getUuid()).replace(/-/g, ''));
+  }
+  SpreadsheetApp.getActive().toast('Міст налаштовано. Далі: розгорнути як вебдодаток.', 'Мій бюджет', 8);
+}
+
+/**
+ * Надсилає власнику листа з кнопкою підключення телефона.
+ * Адреса вебдодатка (…/exec) береться з клітинки «Журнал додатка»!F2.
+ */
+function sendConnectLink() {
+  const key = PropertiesService.getScriptProperties().getProperty('BRIDGE_KEY');
+  const url = String(SpreadsheetApp.getActive().getSheetByName(SH.log).getRange('F2').getValue()).trim();
+  if (!key || !/^https:\/\/script\.google\.com\/.+\/exec$/.test(url)) {
+    SpreadsheetApp.getUi().alert('Спершу «Налаштувати міст» і впишіть адресу …/exec у «Журнал додатка»!F2.');
+    return;
+  }
+  const link = 'https://diadiasierozha.github.io/biudzhet/connect.html#u=' + encodeURIComponent(url) + '&k=' + key;
+  const html = '<p>Відкрийте цей лист <b>на телефоні</b>, де встановлено «Мій бюджет», і натисніть:</p>' +
+    '<p><a href="' + link + '" style="font-size:20px">Підключити «Мій бюджет»</a></p>' +
+    '<p>Це посилання — ключ до вашої таблиці. Нікому не пересилайте.</p>';
+  MailApp.sendEmail({ to: Session.getEffectiveUser().getEmail(), subject: 'Мій бюджет: код підключення', htmlBody: html });
+  SpreadsheetApp.getActive().toast('Лист надіслано.', 'Мій бюджет', 8);
+}
+
+function doGet(e) { return handle_(e && e.parameter ? e.parameter : {}); }
+
+function doPost(e) {
+  let body = {};
+  try { body = JSON.parse((e && e.postData && e.postData.contents) || '{}'); } catch (x) { return out_({ ok: false, error: 'bad json' }); }
+  return handle_(body);
+}
+
+function out_(o) { return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON); }
+
+function handle_(p) {
+  const key = PropertiesService.getScriptProperties().getProperty('BRIDGE_KEY');
+  if (!key || p.key !== key) return out_({ ok: false, error: 'Невірний ключ' });
+  const lock = LockService.getScriptLock();
+  lock.waitLock(25000);
+  try {
+    if (p.action === 'state') return out_({ ok: true, state: state_() });
+    if (p.action === 'ocr') return out_({ ok: true, text: ocr_(String(p.image || '')) });
+    if (p.action === 'ops') {
+      const ops = Array.isArray(p.ops) ? p.ops : [];
+      const done = doneIds_();
+      const results = ops.map(op => {
+        if (!op || !op.id) return { id: '', ok: false, error: 'немає id' };
+        if (done.has(op.id)) return { id: op.id, ok: true, dup: true };
+        try {
+          apply_(op);
+          logOp_(op);
+          done.add(op.id);
+          return { id: op.id, ok: true };
+        } catch (err) {
+          return { id: op.id, ok: false, error: String(err && err.message || err) };
+        }
+      });
+      SpreadsheetApp.flush();
+      return out_({ ok: true, results: results, state: state_() });
+    }
+    return out_({ ok: false, error: 'Невідома дія' });
+  } finally {
+    lock.releaseLock();
+  }
+}
+
+/* ---------- запис ---------- */
+
+function num_(v) {
+  const n = Number(v);
+  if (!isFinite(n)) throw new Error('сума не число: ' + v);
+  return Math.round(n * 100) / 100;
+}
+function str_(v, max) { return String(v == null ? '' : v).slice(0, max || 200); }
+function date_(s) {
+  // 'YYYY-MM-DD' → Date (полудень, щоб не з'їхав день через часовий пояс)
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(s || ''));
+  if (!m) return new Date();
+  return new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]), 12);
+}
+function month_(s) {
+  const m = /^(\d{4})-(\d{2})/.exec(String(s || ''));
+  if (!m) throw new Error('місяць не вказано');
+  return new Date(Number(m[1]), Number(m[2]) - 1, 1, 12);
+}
+
+/** Перший порожній рядок у стовпці A (ARRAYFORMULA праворуч не заважає). */
+function nextRow_(sh) {
+  const vals = sh.getRange(2, 1, Math.max(sh.getMaxRows() - 1, 1), 1).getValues();
+  let last = 0;
+  for (let i = 0; i < vals.length; i++) if (vals[i][0] !== '' && vals[i][0] !== null) last = i + 1;
+  const row = last + 2;
+  if (row > sh.getMaxRows()) sh.insertRowsAfter(sh.getMaxRows(), 200);
+  return row;
+}
+function put_(name, rows) {
+  if (!rows.length) return;
+  const sh = SpreadsheetApp.getActive().getSheetByName(name);
+  const r = nextRow_(sh);
+  sh.getRange(r, 1, rows.length, rows[0].length).setValues(rows);
+}
+
+function apply_(op) {
+  const d = op.data || {};
+  switch (op.type) {
+    case 'expense': // витрата
+      put_(SH.exp, [[date_(d.date), num_(d.amount), str_(d.envelope), str_(d.account), str_(d.fromEnvelope), str_(d.note, 500)]]);
+      break;
+    case 'move': // переказ між картками і/або конвертами, повернення боргу
+      put_(SH.move, [[date_(d.date), num_(d.amount), str_(d.fromAccount), str_(d.toAccount), str_(d.fromEnvelope), str_(d.toEnvelope), str_(d.note, 500)]]);
+      break;
+    case 'income': { // рядки розрахункового листа
+      const m = month_(d.month);
+      const rows = (d.lines || []).filter(l => Number(l.amount) !== 0)
+        .map(l => [m, str_(l.source), num_(l.amount), str_(l.note, 300)]);
+      if (!rows.length) throw new Error('немає жодної суми');
+      put_(SH.inc, rows);
+      break;
+    }
+    case 'dist': // відмітка «Відніс» у розподілі зарплати
+      put_(SH.dist, [[date_(d.date), month_(d.salaryMonth), str_(d.envelope), num_(d.amount), str_(d.from), str_(d.to), str_(d.kind), str_(d.note, 300)]]);
+      break;
+    case 'plan': // нова щомісячна сума конверта
+      put_(SH.plan, [[str_(d.envelope), num_(d.amount), month_(d.from)]]);
+      break;
+    default:
+      throw new Error('невідомий тип ' + op.type);
+  }
+}
+
+function doneIds_() {
+  const sh = SpreadsheetApp.getActive().getSheetByName(SH.log);
+  const n = sh.getLastRow();
+  const set = new Set();
+  if (n >= 2) sh.getRange(2, 1, n - 1, 1).getValues().forEach(r => r[0] && set.add(String(r[0])));
+  return set;
+}
+function logOp_(op) {
+  const sh = SpreadsheetApp.getActive().getSheetByName(SH.log);
+  sh.getRange(nextRow_(sh), 1, 1, 4).setValues([[op.id, new Date(), op.type, JSON.stringify(op.data || {}).slice(0, 2000)]]);
+}
+
+/* ---------- розпізнавання фото розрахункового листа ---------- */
+
+/**
+ * Фото (JPEG у base64) → тимчасовий Google Doc із розпізнаним текстом (OCR Google Диска) → текст.
+ * Тимчасовий файл одразу йде в кошик. Нічого не зберігається.
+ */
+function ocr_(b64) {
+  if (!b64 || b64.length > 12000000) throw new Error('немає фото або воно завелике');
+  const token = ScriptApp.getOAuthToken();
+  const boundary = 'mb' + Utilities.getUuid().replace(/-/g, '');
+  const meta = JSON.stringify({ name: 'Мій бюджет: тимчасове розпізнавання', mimeType: 'application/vnd.google-apps.document' });
+  const head = '--' + boundary + '\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n' + meta +
+    '\r\n--' + boundary + '\r\nContent-Type: image/jpeg\r\n\r\n';
+  const tail = '\r\n--' + boundary + '--';
+  const payload = Utilities.newBlob(head).getBytes()
+    .concat(Utilities.base64Decode(b64))
+    .concat(Utilities.newBlob(tail).getBytes());
+  const res = UrlFetchApp.fetch('https://www.googleapis.com/upload/drive/v3/files?uploadType=multipart&ocrLanguage=uk&fields=id', {
+    method: 'post', contentType: 'multipart/related; boundary=' + boundary, payload: payload,
+    headers: { Authorization: 'Bearer ' + token }, muteHttpExceptions: true,
+  });
+  if (res.getResponseCode() !== 200) throw new Error('Диск не прийняв фото: ' + res.getContentText().slice(0, 200));
+  const id = JSON.parse(res.getContentText()).id;
+  try {
+    const t = UrlFetchApp.fetch('https://www.googleapis.com/drive/v3/files/' + id + '/export?mimeType=text/plain', {
+      headers: { Authorization: 'Bearer ' + token }, muteHttpExceptions: true,
+    });
+    if (t.getResponseCode() !== 200) throw new Error('не вдалося прочитати текст: ' + t.getResponseCode());
+    return t.getContentText('UTF-8');
+  } finally {
+    try { DriveApp.getFileById(id).setTrashed(true); } catch (e) { /* не страшно */ }
+  }
+}
+
+/** Запустити один раз у редакторі, щоб Google дав дозвіл на Диск (для розпізнавання фото). */
+function authorizeOcr() {
+  DriveApp.getRootFolder();
+  UrlFetchApp.fetch('https://www.googleapis.com/drive/v3/about?fields=user', { headers: { Authorization: 'Bearer ' + ScriptApp.getOAuthToken() }, muteHttpExceptions: true });
+  SpreadsheetApp.getActive().toast('Дозвіл на розпізнавання фото є.', 'Мій бюджет', 8);
+}
+
+/* ---------- читання ---------- */
+
+function ym_(v) { return v instanceof Date ? Utilities.formatDate(v, TZ, 'yyyy-MM') : ''; }
+function ymd_(v) { return v instanceof Date ? Utilities.formatDate(v, TZ, 'yyyy-MM-dd') : ''; }
+function n_(v) { const x = Number(v); return isFinite(x) ? Math.round(x * 100) / 100 : 0; }
+function rows_(name, a1) { return SpreadsheetApp.getActive().getSheetByName(name).getRange(a1).getValues(); }
+
+function state_() {
+  const envelopes = rows_(SH.env, 'A2:K18').filter(r => r[0]).map(r => ({
+    name: String(r[0]), income: n_(r[2]), balance: n_(r[6]), spentMonth: n_(r[8]), owes: n_(r[9]), owed: n_(r[10]),
+    start: n_(r[1]),
+  }));
+  const accounts = rows_(SH.acc, 'A2:I8').filter(r => r[0]).map(r => ({
+    name: String(r[0]), envelope: String(r[1] || ''), balance: n_(r[7]), note: String(r[8] || ''),
+    start: n_(r[2]), startDate: ymd_(r[3]),
+  }));
+  const debts = rows_(SH.debts, 'A2:E200').filter(r => r[0] && n_(r[4]) !== 0).map(r => ({
+    from: String(r[0]), to: String(r[1]), lent: n_(r[2]), returned: n_(r[3]), left: n_(r[4]),
+  }));
+  const instalments = rows_(SH.inst, 'A2:J50').filter(r => r[0]).map(r => {
+    const first = r[3], count = n_(r[2]), paid = n_(r[6]);
+    let next = '';
+    if (first instanceof Date && paid < count) {
+      const dt = new Date(first.getFullYear(), first.getMonth() + paid, first.getDate(), 12);
+      next = ymd_(dt);
+    }
+    return { name: String(r[0]), total: n_(r[1]), count: count, card: String(r[4] || ''), monthly: n_(r[5]),
+      paid: paid, left: n_(r[7]), last: ymd_(r[8]), envelope: String(r[9] || ''), next: next };
+  });
+  const sources = rows_(SH.src, 'A2:F60').filter(r => r[0]).map(r => ({
+    name: String(r[0]), t1: n_(r[1]), t2: n_(r[2]), target: String(r[3] || ''), typical: n_(r[5]),
+  }));
+  // Останній внесений розрахунковий лист — для підказки сум
+  const inc = rows_(SH.inc, 'A2:C1000').filter(r => r[0] instanceof Date && r[1]);
+  let lastMonth = '';
+  inc.forEach(r => { const m = ym_(r[0]); if (m > lastMonth) lastMonth = m; });
+  const lastIncome = {};
+  inc.filter(r => ym_(r[0]) === lastMonth).forEach(r => { lastIncome[r[1]] = n_((lastIncome[r[1]] || 0) + n_(r[2])); });
+  // Розподіл по місяцях: скільки кожен конверт мав отримати з цієї зарплати
+  const mv = SpreadsheetApp.getActive().getSheetByName(SH.months).getRange('A1:T60').getValues();
+  const head = mv[0];
+  const months = mv.slice(1).filter(r => r[0] instanceof Date).map(r => {
+    const alloc = {};
+    for (let c = 3; c < head.length; c++) if (head[c]) alloc[String(head[c])] = n_(r[c]);
+    return { month: ym_(r[0]), gross: n_(r[1]), tithe1: n_(r[2]), alloc: alloc };
+  });
+  const dist = rows_(SH.dist, 'A2:H3000').filter(r => r[2] && r[3] !== '').map(r => ({
+    date: ymd_(r[0]), salaryMonth: ym_(r[1]), envelope: String(r[2]), amount: n_(r[3]), from: String(r[4] || ''),
+    to: String(r[5] || ''), kind: String(r[6] || ''),
+  }));
+  const plan = {};
+  rows_(SH.plan, 'A2:C300').filter(r => r[0]).forEach(r => {
+    const from = ym_(r[2]);
+    if (!plan[r[0]] || plan[r[0]].from <= from) plan[r[0]] = { amount: n_(r[1]), from: from };
+  });
+  const t = rows_(SH.tithe, 'F2:H8');
+  const tithes = {
+    t1Withheld: n_(t[0][0]), t1Self: n_(t[1][0]), t1SelfMonth: n_(t[2][0]),
+    t2Accrued: n_(t[0][2]), t2Put: n_(t[1][2]), t2ToPut: n_(t[2][2]), t2Spent: n_(t[3][2]), t2SpentMonth: n_(t[4][2]),
+    t2Lent: n_(t[5][2]), t2InEnvelope: n_(t[6][2]),
+  };
+  const exp = rows_(SH.exp, 'A2:I3000').filter(r => r[1] !== '' && r[2]);
+  const recent = exp.slice(-40).reverse().map(r => ({
+    date: ymd_(r[0]), amount: n_(r[1]), envelope: String(r[2]), account: String(r[3] || ''), note: String(r[5] || ''), debt: String(r[8] || ''),
+  }));
+  // Увесь рух грошей (для «Статистики»): витрати, перекази, надходження із зарплати в конверти
+  const ledger = [];
+  exp.forEach(r => ledger.push({ date: ymd_(r[0]), amount: n_(r[1]), kind: 'exp', fromAcc: String(r[3] || ''),
+    fromEnv: String(r[7] || r[4] || r[2] || ''), cat: String(r[2]), note: String(r[5] || '') }));
+  rows_(SH.move, 'A2:G3000').filter(r => r[1] !== '' && (r[2] || r[3] || r[4] || r[5])).forEach(r => ledger.push({
+    date: ymd_(r[0]), amount: n_(r[1]), kind: 'move', fromAcc: String(r[2] || ''), toAcc: String(r[3] || ''),
+    fromEnv: String(r[4] || ''), toEnv: String(r[5] || ''), note: String(r[6] || '') }));
+  months.forEach(m => Object.keys(m.alloc).forEach(e => {
+    if (m.alloc[e]) ledger.push({ date: m.month + '-01', amount: m.alloc[e], kind: 'inc', toEnv: e, note: 'з зарплати за ' + m.month });
+  }));
+  ledger.sort((a, b) => a.date < b.date ? 1 : a.date > b.date ? -1 : 0);
+  return { at: new Date().toISOString(), ledger: ledger.slice(0, 1500), envelopes, accounts, debts, instalments, sources, lastMonth, lastIncome, months, dist, plan, tithes, recent };
+}
