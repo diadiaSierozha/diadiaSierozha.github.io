@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Мій бюджет — підключення</title>
+<style>body{font-family:system-ui,sans-serif;max-width:480px;margin:40px auto;padding:0 16px;line-height:1.5}
+a.btn{display:block;text-align:center;background:#1E7A4F;color:#fff;padding:16px;border-radius:12px;text-decoration:none;font-size:20px;margin:24px 0}</style>
+</head>
+<body>
+<h1>Мій бюджет</h1>
+<p id="msg">Відкриваю додаток…</p>
+<a class="btn" id="go" href="#">Відкрити «Мій бюджет» і підключити</a>
+<p>Якщо додаток ще не встановлено, спершу встановіть його з <a href="https://diadiasierozha.github.io/">сайту розробника</a>, а тоді поверніться до листа.</p>
+<script>
+// Адреса й ключ передаються лише в частині посилання після «#» — вона не надсилається на сервер.
+var h = new URLSearchParams(location.hash.slice(1));
+var u = h.get('u') || '', k = h.get('k') || '';
+var go = document.getElementById('go');
+if (!u || !k) { document.getElementById('msg').textContent = 'У посиланні немає коду підключення. Відкрийте посилання з листа ще раз.'; go.style.display = 'none'; }
+else {
+  var link = 'intent://setup?u=' + encodeURIComponent(u) + '&k=' + encodeURIComponent(k) + '#Intent;scheme=miybiudzhet;package=ua.serhii.biudzhet;end';
+  go.href = link;
+  history.replaceState(null, '', location.pathname);
+  setTimeout(function(){ location.href = link; }, 300);
+}
+</script>
+</body>
+</html>
