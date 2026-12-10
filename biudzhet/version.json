@@ -1,6 +1,6 @@
 {
-  "versionCode": 1,
-  "versionName": "0.1",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/biudzhet-v0.1/MiyBiudzhet-0.1.apk",
-  "notes": "Перша версія: розподіл зарплати по конвертах, витрати голосом, борги, картки, розстрочки, десятини."
+  "versionCode": 2,
+  "versionName": "0.2",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/biudzhet-v0.2/MiyBiudzhet-0.2.apk",
+  "notes": "Новий вигляд (зелена шапка, круглі кнопки), вкладка «Статистика»: картки, конверти, увесь рух грошей; сканування розрахункового листа."
 }
