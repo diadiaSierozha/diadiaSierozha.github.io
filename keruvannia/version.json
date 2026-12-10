@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "0.7",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/keruvannia-v0.7/Keruvannia-0.7.apk",
-  "notes": "Відповідає на «що зі світлом?» (графік відключень читає «Моя стрічка»). Розуміє фрази, які інші наші додатки не зрозуміли. Незрозуміле записує для Claude, а нові команди підтягує із сайту без оновлення."
+  "versionCode": 8,
+  "versionName": "0.8",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/keruvannia-v0.8/Keruvannia-0.8.apk",
+  "notes": "Відповідає, котра година. Розуміє слово «таймтрекер». Нові команди: «аудіокниги», «Бажання віків», «Патріархи і пророки», «запусти молитву», «зараз буду читати Біблію»."
 }
