@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "0.5",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/biudzhet-v0.5/MiyBiudzhet-0.5.apk",
-  "notes": "Натисніть на операцію: подробиці, зміна суми/дати/примітки, видалення. «Виправити залишок» у конвертах і рахунках (запис «Коригування»). Одяг і взуття — один конверт."
+  "versionCode": 6,
+  "versionName": "0.6",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/biudzhet-v0.6/MiyBiudzhet-0.6.apk",
+  "notes": "Окремий конверт «13-та зарплата»: нараховано, 1-а і 2-а десятини, залишок. Так само можна буде вести осінню й весняну допомогу."
 }
