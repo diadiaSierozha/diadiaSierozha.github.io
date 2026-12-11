@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "0.10",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/biudzhet-v0.10/MiyBiudzhet-0.10.apk",
-  "notes": "Повернення боргу: крок «звідки беру гроші», крок «куди кладу» і перелік, що запишеться. Підказка про аванс 1-го і 15-го числа."
+  "versionCode": 11,
+  "versionName": "0.11",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/biudzhet-v0.11/MiyBiudzhet-0.11.apk",
+  "notes": "«Борги → Позичити»: будь-який конверт чи картка може позичити іншому конверту чи картці, борг з'являється сам."
 }
