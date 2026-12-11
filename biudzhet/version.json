@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "0.6",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/biudzhet-v0.6/MiyBiudzhet-0.6.apk",
-  "notes": "Окремий конверт «13-та зарплата»: нараховано, 1-а і 2-а десятини, залишок. Так само можна буде вести осінню й весняну допомогу."
+  "versionCode": 7,
+  "versionName": "0.7",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/biudzhet-v0.7/MiyBiudzhet-0.7.apk",
+  "notes": "Конверт показує лише те, що справді покладено з зарплати; біля конверта видно, скільки ще покласти. Окремий конверт «13-та зарплата» з 2-ю десятиною і залишком."
 }
