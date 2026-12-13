@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "0.9",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/keruvannia-v0.9/Keruvannia-0.9.apk",
-  "notes": "Дзвінки голосом: «подзвони мамі», «набери Олену», «набери 067…». Відкривання програм: «відкрий телеграм», «запусти камеру». Ліхтарик: «увімкни/вимкни ліхтарик»."
+  "versionCode": 10,
+  "versionName": "0.10",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/keruvannia-v0.10/Keruvannia-0.10.apk",
+  "notes": "Розум на телефоні (без інтернету): Налаштування → «Розум на телефоні» → завантажити модель (~2,6 ГБ, через Wi‑Fi). Тоді «Керування» розуміє незвичні фрази («зроби екран темнішим», «хочу тиші на годинку») і відповідає на «Розум, …»."
 }
