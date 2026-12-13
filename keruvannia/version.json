@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "0.10",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/keruvannia-v0.10/Keruvannia-0.10.apk",
-  "notes": "Розум на телефоні (без інтернету): Налаштування → «Розум на телефоні» → завантажити модель (~2,6 ГБ, через Wi‑Fi). Тоді «Керування» розуміє незвичні фрази («зроби екран темнішим», «хочу тиші на годинку») і відповідає на «Розум, …»."
+  "versionCode": 11,
+  "versionName": "0.10.1",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/keruvannia-v0.10.1/Keruvannia-0.10.1.apk",
+  "notes": "Виправлено завантаження розуму (помилка «Flags = ' ('»). Розум на телефоні: Налаштування → «Розум на телефоні» → завантажити модель (~2,6 ГБ, через Wi‑Fi)."
 }
