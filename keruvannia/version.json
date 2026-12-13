@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "0.10.2",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/keruvannia-v0.10.2/Keruvannia-0.10.2.apk",
-  "notes": "Розум: відповіді озвучуються (і в «Як зрозумієш?»), кнопка «🔊 Озвучити», під відповіддю видно, який голос спрацював."
+  "versionCode": 13,
+  "versionName": "0.10.3",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/keruvannia-v0.10.3/Keruvannia-0.10.3.apk",
+  "notes": "Дзвінок, коли слово в кінці: «Віталій Шопський набери», «мамі подзвони»."
 }
