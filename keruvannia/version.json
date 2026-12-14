@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "0.11",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/keruvannia-v0.11/Keruvannia-0.11.apk",
-  "notes": "Повідомлення: «що в телеграмі за ніч?», «хто мені писав?» — звіт голосом; повідомлення йдуть у «Центр пам'яті» для Claude і «Моєї стрічки». Розмова: після відповіді «Щось іще?», «все» — закінчити. Потрібен доступ до сповіщень: Налаштування → «Повідомлення»."
+  "versionCode": 15,
+  "versionName": "0.12",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/keruvannia-v0.12/Keruvannia-0.12.apk",
+  "notes": "Тепер читає всі сповіщення, не лише месенджери: банки (прострочення, кредити, списання), Дія, Нова пошта, комунальні. Питайте: «що прийшло від банку?», «які сповіщення за сьогодні?», «що з посилками?». Розмова «Щось іще?» і звіт «що в телеграмі за ніч» — як у 0.11."
 }
