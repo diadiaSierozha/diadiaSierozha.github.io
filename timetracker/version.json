@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "0.13",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/timetracker-v0.13/TaimTreker-0.13.apk",
-  "notes": "Незрозумілу голосову команду передає «Керуванню» (воно знає команди всіх наших додатків і запише для Claude)."
+  "versionCode": 14,
+  "versionName": "0.14",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/timetracker-v0.14/TaimTreker-0.14.apk",
+  "notes": "Сам розуміє «я в дорозі», «виїжджаю», «буду снідати», «снідаю» — без передачі «Керуванню»."
 }
