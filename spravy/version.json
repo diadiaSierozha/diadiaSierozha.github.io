@@ -1,6 +1,6 @@
 {
-  "versionCode": 2,
-  "versionName": "0.2",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/spravy-v0.2/Spravy-0.2.apk",
-  "notes": "Смужка стану вгорі: видно, що додаток робить (зроблено, перенесено, змінено, видалено, збережено в таблиці). Озвучка читає всі справи до кінця, показує «2 з 5» і має кнопку «Стоп». Після мікрофона видно, що почув."
+  "versionCode": 3,
+  "versionName": "0.3",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/spravy-v0.3/Spravy-0.3.apk",
+  "notes": "Проєкти (папки з етапами) у «Списках». Окремий розділ «У п'ятницю» поруч із «До суботи». Нагадування за 15 хв, 30 хв, годину, день (може ставити й Claude через таблицю). Мітка «Оновлено о …» з кнопкою оновлення; зміни з таблиці видно смужкою. Додаток сам тягне зміни раз на ~15 хв."
 }
