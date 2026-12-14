@@ -1,6 +1,6 @@
 {
-  "versionCode": 2,
-  "versionName": "0.1.1",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/pastva-v0.1.1/Pastva-0.1.1.apk",
-  "notes": "Виправлено: у вікні «З ким це ви говорили?» третя кнопка «Не з церкви» не вміщалась на екрані — тепер кнопки переносяться на другий рядок."
+  "versionCode": 3,
+  "versionName": "0.2",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/pastva-v0.2/Pastva-0.2.apk",
+  "notes": "Екран «Дати»: дні народження й річниці хрещення за чергою — хто наступний (кнопка «Усі дати» на головній або «🎂 Дати» у «Людях»). Окреме поле «Дата хрещення». Картка «Немає дат» питає про людей без дня народження чи хрещення — дату можна вписати одним дотиком. Привітання самі з'являються в «Справах» на 9:00 і в «Моїй стрічці»."
 }
