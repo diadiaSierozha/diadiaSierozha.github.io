@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "0.10.3",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/keruvannia-v0.10.3/Keruvannia-0.10.3.apk",
-  "notes": "Дзвінок, коли слово в кінці: «Віталій Шопський набери», «мамі подзвони»."
+  "versionCode": 14,
+  "versionName": "0.11",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/keruvannia-v0.11/Keruvannia-0.11.apk",
+  "notes": "Повідомлення: «що в телеграмі за ніч?», «хто мені писав?» — звіт голосом; повідомлення йдуть у «Центр пам'яті» для Claude і «Моєї стрічки». Розмова: після відповіді «Щось іще?», «все» — закінчити. Потрібен доступ до сповіщень: Налаштування → «Повідомлення»."
 }
