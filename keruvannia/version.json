@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "versionName": "0.15",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/keruvannia-v0.15/Keruvannia-0.15.apk",
-  "notes": "Прибирає зі шторки сповіщення Threads та Instagram: скажіть «прибери сповіщення з тредсу» чи «видали сповіщення інстаграму» або натисніть «Видалити сповіщення» в «Моїй стрічці». Тексти перед цим зберігаються, тож підбірка думок у стрічці не губиться."
+  "versionCode": 23,
+  "versionName": "0.15.1",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/keruvannia-v0.15.1/Keruvannia-0.15.1.apk",
+  "notes": "В аркуш «Повідомлення» Центру пам'яті більше не потрапляють дублі (те саме сповіщення, повторене програмою за кілька хвилин) і службові сповіщення: помилки Tasker, «Повністю заряджено», «Заряджання розпочато»."
 }
