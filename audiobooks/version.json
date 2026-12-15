@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "0.6",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/audiobooks-v0.6/MoiAudioknyhy-0.6.apk",
-  "notes": "Якщо книги з такою назвою немає, фразу передає «Керуванню» (наприклад, «що зі світлом?»)."
+  "versionCode": 7,
+  "versionName": "0.7",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/audiobooks-v0.7/MoiAudioknyhy-0.7.apk",
+  "notes": "«Керування» тепер бачить список ваших книг (і завантажених) та що зараз грає: «увімкни Бажання віків, розділ 5», «вимкни Бажання віків», «що я слухаю?»."
 }

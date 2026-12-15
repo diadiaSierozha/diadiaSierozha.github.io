@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "0.14",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/timetracker-v0.14/TaimTreker-0.14.apk",
-  "notes": "Сам розуміє «я в дорозі», «виїжджаю», «буду снідати», «снідаю» — без передачі «Керуванню»."
+  "versionCode": 15,
+  "versionName": "0.15",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/timetracker-v0.15/TaimTreker-0.15.apk",
+  "notes": "«Керування» тепер бачить ваші заняття й поточний таймер: «почни проповідь», «зупини дорогу», «що я зараз роблю?», «що я сьогодні робив?»."
 }
