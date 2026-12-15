@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "0.14.2",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/keruvannia-v0.14.2/Keruvannia-0.14.2.apk",
-  "notes": "Сповіщення більше не записуються в «Центр пам'яті» по кілька разів (раніше одна пачка іноді потрапляла в аркуш «Повідомлення» двічі). Раніше (0.14.1): що ви слухаєте й чим зайняті, потрапляє в «Центр пам'яті» кожні 5 хвилин."
+  "versionCode": 22,
+  "versionName": "0.15",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/keruvannia-v0.15/Keruvannia-0.15.apk",
+  "notes": "Прибирає зі шторки сповіщення Threads та Instagram: скажіть «прибери сповіщення з тредсу» чи «видали сповіщення інстаграму» або натисніть «Видалити сповіщення» в «Моїй стрічці». Тексти перед цим зберігаються, тож підбірка думок у стрічці не губиться."
 }

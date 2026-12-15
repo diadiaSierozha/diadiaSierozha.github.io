@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "0.8",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/mystrichka-v0.8/MoyaStrichka-0.8.apk",
-  "notes": "Безперервна стрічка без «ранок/вечір»: прочитане ✓ зникає, важливе ★ угорі, «Переглянути пізніше» і «Надіслати Claude» під відео, результати перевірки, менший шрифт із повзунком у Налаштуваннях."
+  "versionCode": 9,
+  "versionName": "0.9",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/mystrichka-v0.9/MoyaStrichka-0.9.apk",
+  "notes": "Новий розділ «Threads / Instagram — головне»: коротка підбірка думок зі сповіщень цих програм. Під ним кнопка «Видалити сповіщення» прибирає їх зі шторки телефона (потрібне «Керування» 0.15). Голосом: «прибери сповіщення»."
 }
