@@ -3,7 +3,7 @@
   "updated": "2026-12-15",
   "apps": {
     "keruvannia": "Керування: яскравість, гучність, беззвучний, не турбувати, ліхтарик, Bluetooth, Wi-Fi, режими, місця, правила за часом і місцем; команди всім іншим додаткам; keruvannia://do?text=…",
-    "mystrichka": "Моя стрічка: ранкова/вечірня стрічка, погода, ТЦК, ШІ, YouTube, проповіді, графік відключень світла й води (черги 3.2 Шепетівка, 4.1 Полонне); mystrichka://read?edition=morning|evening|week&section=…, mystrichka://urgent, mystrichka://refresh, mystrichka://stop",
+    "mystrichka": "Моя стрічка: безперервна стрічка (Claude доповнює 6 разів на день; прочитане зникає, важливе ★ угорі): погода, ТЦК, новини, ШІ, YouTube, проповіді, пошта, повідомлення, Telegram, паства, результати перевірки, «переглянути пізніше», графік відключень світла й води (черги 3.2 Шепетівка, 4.1 Полонне); mystrichka://read (уся стрічка) або mystrichka://read?section=news|weather|tck|ai|yt|sermon|mail|msg|tg|pastva|checks|findings|star|later, mystrichka://open?section=…, mystrichka://urgent, mystrichka://refresh, mystrichka://stop",
     "timetracker": "Тайм-трекер: таймери занять служіння, місце, звіт дня; timetracker://command?text=…, timetracker://stop, timetracker://review",
     "audiobooks": "Мої аудіокниги: книги й Біблія, продовжити, пауза, наступний розділ, назад, таймер сну; audiobooks://resume, audiobooks://pause, audiobooks://play?q=…, audiobooks://command?text=…",
     "eliatv": "Еля ТВ: дитячі мультики (без голосових команд)",

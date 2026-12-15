@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "0.7",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/mystrichka-v0.7/MoyaStrichka-0.7.apk",
-  "notes": "Новий сучасний вигляд: темна тема, заокруглені картки, велика погода з прогнозом по годинах і на тиждень, мініатюри відео YouTube."
+  "versionCode": 8,
+  "versionName": "0.8",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/mystrichka-v0.8/MoyaStrichka-0.8.apk",
+  "notes": "Безперервна стрічка без «ранок/вечір»: прочитане ✓ зникає, важливе ★ угорі, «Переглянути пізніше» і «Надіслати Claude» під відео, результати перевірки, менший шрифт із повзунком у Налаштуваннях."
 }
