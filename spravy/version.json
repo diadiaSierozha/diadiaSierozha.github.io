@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "0.4",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/spravy-v0.4/Spravy-0.4.apk",
-  "notes": "Новий порядок на екрані «Сьогодні»: зверху справи на сьогодні, далі «Цей тиждень» (у п'ятницю, до суботи, цього тижня) з кнопками «+», унизу справи без дати. Постійні справи п'ятниці з повтором «щотижня» щотижня з'являються в розділі «У п'ятницю»."
+  "versionCode": 5,
+  "versionName": "0.4.1",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/spravy-v0.4.1/Spravy-0.4.1.apk",
+  "notes": "Виправлено: один свайп по повторюваній справі іноді позначав її зробленою багато разів. Додаток тепер розуміє дати, повтори й нагадування, які Claude записав у таблицю не зовсім за форматом (напр. «за годину», «щотижня», дата-число)."
 }
