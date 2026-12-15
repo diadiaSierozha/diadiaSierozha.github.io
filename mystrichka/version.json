@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "0.9",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/mystrichka-v0.9/MoyaStrichka-0.9.apk",
-  "notes": "Новий розділ «Threads / Instagram — головне»: коротка підбірка думок зі сповіщень цих програм. Під ним кнопка «Видалити сповіщення» прибирає їх зі шторки телефона (потрібне «Керування» 0.15). Голосом: «прибери сповіщення»."
+  "versionCode": 10,
+  "versionName": "0.10",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/mystrichka-v0.10/MoyaStrichka-0.10.apk",
+  "notes": "Новий віджет «Світло і вода»: циферблат на добу — зовні світло (Шепетівка), всередині вода (Полонне), стрілка «зараз» і скільки лишилося до відключення. Графік телефон сам читає з каналу обленерго кожні 3 хв, коли телефон активний, і раз на 15 хв у фоні. Дотик до віджета — перевірити зараз."
 }
