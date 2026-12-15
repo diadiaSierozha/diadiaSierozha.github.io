@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "0.10.1",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/mystrichka-v0.10.1/MoyaStrichka-0.10.1.apk",
-  "notes": "Віджет «Світло і вода»: новий рядок «Графік обленерго оновлено о … · на завтра є / ще немає»; написи внизу більше не обрізаються. Віджет: циферблат на добу — зовні світло (Шепетівка), всередині вода (Полонне); графік телефон сам читає з каналу обленерго кожні 3 хв, коли телефон активний, і раз на 15 хв у фоні; дотик — перевірити зараз."
+  "versionCode": 12,
+  "versionName": "0.11",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/mystrichka-v0.11/MoyaStrichka-0.11.apk",
+  "notes": "Усі сповіщення телефона в стрічці: Instagram, Facebook, Business Suite, TikTok, Viber, банки — кожна програма своєю карткою. «✓ Прочитано» в стрічці закриває сповіщення в шторці; відкрите чи змахнуте в шторці зникає зі стрічки. «Відкрити» — як дотик до сповіщення."
 }
