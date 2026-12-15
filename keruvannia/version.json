@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "0.14.1",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/keruvannia-v0.14.1/Keruvannia-0.14.1.apk",
-  "notes": "Що ви слухаєте й чим зайняті, тепер потрапляє в «Центр пам'яті» кожні 5 хвилин, а не раз на пів години. Раніше (0.14): Claude на телефоні тепер знає, що ви слухаєте й чим зайняті: «Керування» раз на пів години записує це в «Центр пам'яті» (аркуш «Телефон зараз»)."
+  "versionCode": 21,
+  "versionName": "0.14.2",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/keruvannia-v0.14.2/Keruvannia-0.14.2.apk",
+  "notes": "Сповіщення більше не записуються в «Центр пам'яті» по кілька разів (раніше одна пачка іноді потрапляла в аркуш «Повідомлення» двічі). Раніше (0.14.1): що ви слухаєте й чим зайняті, потрапляє в «Центр пам'яті» кожні 5 хвилин."
 }
