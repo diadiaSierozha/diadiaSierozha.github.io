@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "0.7",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/audiobooks-v0.7/MoiAudioknyhy-0.7.apk",
-  "notes": "«Керування» тепер бачить список ваших книг (і завантажених) та що зараз грає: «увімкни Бажання віків, розділ 5», «вимкни Бажання віків», «що я слухаю?»."
+  "versionCode": 8,
+  "versionName": "0.8",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/audiobooks-v0.8/MoiAudioknyhy-0.8.apk",
+  "notes": "Книги з пам'яті телефона (⋮ → «Додати книги з телефона»), закладки з приміткою, статистика, великий віджет 4×2, 3 наступні розділи наперед через Wi-Fi, пропуск тиші й «голосніше», трусонути — таймер +10 хв, Android Auto."
 }
