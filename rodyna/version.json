@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "0.2.1",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rodyna-v0.2.1/Rodyna-0.2.1.apk",
-  "notes": "Фото замість літер; люди в одному місці — поруч; видно, хто стоїть, йде чи їде; режим економії батареї; оновлення в один дотик."
+  "versionCode": 7,
+  "versionName": "0.3",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rodyna-v0.3/Rodyna-0.3.apk",
+  "notes": "Миттєвий SOS: червоне вікно поверх усіх програм і сирена навіть при вимкненому звуці; SMS з правильної SIM і запасне готове SMS; відстань до кожного в км; панель «Рідні» згортається вниз; кнопка «Оновити» працює і після збою."
 }
