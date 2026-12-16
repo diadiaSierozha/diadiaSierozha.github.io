@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "0.1.2",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rodyna-v0.1.2/Rodyna-0.1.2.apk",
-  "notes": "Попередження, коли вимкнена геолокація."
+  "versionCode": 4,
+  "versionName": "0.2",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rodyna-v0.2/Rodyna-0.2.apk",
+  "notes": "Фото замість літер; люди в одному місці — поруч; видно, хто стоїть, йде чи їде; режим економії батареї."
 }
