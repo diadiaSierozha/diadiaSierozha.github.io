@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "0.3",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rodyna-v0.3/Rodyna-0.3.apk",
-  "notes": "Миттєвий SOS: червоне вікно поверх усіх програм і сирена навіть при вимкненому звуці; SMS з правильної SIM і запасне готове SMS; відстань до кожного в км; панель «Рідні» згортається вниз; кнопка «Оновити» працює і після збою."
+  "versionCode": 9,
+  "versionName": "0.4",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rodyna-v0.4/Rodyna-0.4.apk",
+  "notes": "Сповіщення: почав рух (від 1 км), прибув / пішов з місця, сідає батарея (15 %), вимкнено геолокацію. «Вдома з 15:00», «у дорозі 25 хв». Кнопка 👁 «Стежити» — екран не гасне, місце щохвилини. Режим «Мінімум» і «Вночі — мінімум», лічильник витрати батареї. Вигляд для планшета."
 }
