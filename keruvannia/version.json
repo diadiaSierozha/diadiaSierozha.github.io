@@ -1,6 +1,6 @@
 {
-  "versionCode": 23,
-  "versionName": "0.15.1",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/keruvannia-v0.15.1/Keruvannia-0.15.1.apk",
-  "notes": "В аркуш «Повідомлення» Центру пам'яті більше не потрапляють дублі (те саме сповіщення, повторене програмою за кілька хвилин) і службові сповіщення: помилки Tasker, «Повністю заряджено», «Заряджання розпочато»."
+  "versionCode": 24,
+  "versionName": "0.16",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/keruvannia-v0.16/Keruvannia-0.16.apk",
+  "notes": "«Що зі світлом?», «коли дадуть воду?», «графік на завтра», «скільки годин без світла?», «чи є аварійні відключення?» — відповідає додаток «Світло і вода» (якщо встановлено; інакше, як і раніше, «Моя стрічка»)."
 }
