@@ -1,6 +1,6 @@
 {
-  "versionCode": 1,
-  "versionName": "0.1",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/svitlo-v0.1/SvitloVoda-0.1.apk",
-  "notes": "Перша версія: віджет світла й води з вибором черги."
+  "versionCode": 2,
+  "versionName": "0.2",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/svitlo-v0.2/SvitloVoda-0.2.apk",
+  "notes": "Кілька черг на одному віджеті (Дім, Робота…), графік із сайту обленерго, сповіщення «графік змінився» і «за 30 хв»."
 }
