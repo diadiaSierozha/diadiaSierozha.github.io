@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "0.11",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/biudzhet-v0.11/MiyBiudzhet-0.11.apk",
-  "notes": "«Борги → Позичити»: будь-який конверт чи картка може позичити іншому конверту чи картці, борг з'являється сам."
+  "versionCode": 12,
+  "versionName": "0.12",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/biudzhet-v0.12/MiyBiudzhet-0.12.apk",
+  "notes": "Нагадування про обов'язкові платежі кредиток за 3 дні й у день платежу; кнопка «Сплатив» записує переказ на кредитку."
 }
