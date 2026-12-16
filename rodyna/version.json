@@ -1,6 +1,6 @@
 {
-  "versionCode": 2,
-  "versionName": "0.1.1",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rodyna-v0.1.1/Rodyna-0.1.1.apk",
-  "notes": "Текст у темній темі тепер видно."
+  "versionCode": 3,
+  "versionName": "0.1.2",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rodyna-v0.1.2/Rodyna-0.1.2.apk",
+  "notes": "Попередження, коли вимкнена геолокація."
 }
