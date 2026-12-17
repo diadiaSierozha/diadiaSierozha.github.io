@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "0.13.5",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/mystrichka-v0.13.5/MoyaStrichka-0.13.5.apk",
-  "notes": "Новий блок «📋 Справи на сьогодні» під погодою — ті самі справи, що в додатку «Справи» (термінові, з часом, з минулих днів, скільки вже зроблено), кнопки «Прочитати» і «Відкрити «Справи»». Замість ранкового сповіщення «Справ» у шторці. Потрібні «Справи» 0.5.1."
+  "versionCode": 20,
+  "versionName": "0.13.6",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/mystrichka-v0.13.6/MoyaStrichka-0.13.6.apk",
+  "notes": "«Суботня школа АСД» і адвентистські відео з YouTube більше не потрапляють у стрічку — їх тепер показує новий додаток «Адвентистське відео» (на сайті розробника)."
 }
