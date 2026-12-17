@@ -1,6 +1,6 @@
 {
-  "versionCode": 25,
-  "versionName": "0.14.4",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/mystrichka-v0.14.4/MoyaStrichka-0.14.4.apk",
-  "notes": "«Особисті повідомлення» — лише непрочитане, що ще висить у шторці, і не старше 3 днів. Розсилки компаній (напр. Samsung Experience Store у Viber) і канали про ШІ (напр. Serge_AI) одразу прибираються зі шторки й у «Особисті» не потрапляють; цікаве про ШІ — у розділі «ШІ». «Вам написали в Telegram» — без чатів, уже прочитаних у Telegram, і без старших за добу."
+  "versionCode": 26,
+  "versionName": "0.14.5",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/mystrichka-v0.14.5/MoyaStrichka-0.14.5.apk",
+  "notes": "Сповіщення Threads одразу прибираються зі шторки (думки з них, як і раніше, — у підбірці «Threads / Instagram»). З 0.14.4: «Особисті» — лише непрочитане зі шторки, не старше 3 днів; реклама компаній і канали про ШІ — геть зі шторки; «Вам написали в Telegram» — без уже прочитаних і старших за добу."
 }
