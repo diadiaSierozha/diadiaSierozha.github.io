@@ -1,0 +1,36 @@
+name: Адвентистське відео — каталог
+
+# Кожні 3 години читає відкриті сторінки t.me/s/<канал> і YouTube (без ключів)
+# і дописує нові відео в adventvideo/catalog.json. Джерела — adventvideo/sources.json.
+on:
+  schedule:
+    - cron: "17 */3 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: adventvideo-catalog
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Зібрати каталог
+        run: python .github/scripts/advent_build_catalog.py adventvideo
+      - name: Зберегти, якщо є нове
+        run: |
+          git config user.name "adventvideo-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add adventvideo/catalog.json
+          if git diff --cached --quiet; then echo "нового немає"; exit 0; fi
+          git commit -m "Адвентистське відео: оновлено каталог"
+          for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 10; done
+          exit 1

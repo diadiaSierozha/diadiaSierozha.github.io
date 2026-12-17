@@ -1,0 +1,69 @@
+{
+  "_": "Джерела додатка «Адвентистське відео». Змінити список — правити цей файл (нова APK не потрібна). off: true — вимкнути.",
+  "days": 30,
+  "first_days": 120,
+  "telegram": [
+    {
+      "u": "shabbat_asd",
+      "name": "Суботня школа АСД"
+    },
+    {
+      "u": "hopeua",
+      "name": "Телеканал «Надія»"
+    },
+    {
+      "u": "SDA_news",
+      "name": "Церква АСД в Україні"
+    },
+    {
+      "u": "subota_org",
+      "name": "Видання «Субота»"
+    },
+    {
+      "u": "adventistpastor",
+      "name": "Адвентистський пастор"
+    },
+    {
+      "u": "sdabooks",
+      "name": "Adventist Books"
+    },
+    {
+      "u": "forpostpathfinder",
+      "name": "Forpost слідопита"
+    },
+    {
+      "u": "URN_search_for_truth",
+      "name": "В пошуках Істини"
+    }
+  ],
+  "youtube": [
+    {
+      "key": "bolotnikov",
+      "channel_id": "UCHEBYprNic8xDZydLLzXZlw",
+      "name": "Олександр Болотніков",
+      "q": "Alexander Bolotnikov",
+      "must": [
+        "bolotnikov",
+        "болотников"
+      ]
+    },
+    {
+      "key": "bedratyi",
+      "channel_id": "UC3N2R7e-jn6CjK_4typ9WYA",
+      "name": "Андрій Бедратий",
+      "q": "Андрей Бедратый",
+      "must": [
+        "бедрат"
+      ]
+    },
+    {
+      "key": "oliinyk",
+      "q": "Олійник проповідь адвентисти",
+      "must": [
+        "олійник",
+        "олейник"
+      ],
+      "name": "Олійник"
+    }
+  ]
+}
