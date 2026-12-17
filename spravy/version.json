@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "0.5.3",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/spravy-v0.5.3/Spravy-0.5.3.apk",
-  "notes": "Голосові нагадування тепер озвучує «Керування» (0.16.5 і новіше) — по черзі з іншими додатками, ніколи одночасно. Без «Керування» говорить сам, через гучність сповіщень. Читання справ у самому додатку — теж гучністю сповіщень."
+  "versionCode": 11,
+  "versionName": "0.5.4",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/spravy-v0.5.4/Spravy-0.5.4.apk",
+  "notes": "Нагадування голосом після довгої розмови: якщо час уже минув (понад 20 хв), «Керування» не читає його повністю, а коротко каже «Поки ви були зайняті: нагадування …». Повторне нагадування про ту саму справу заміняє попереднє."
 }
