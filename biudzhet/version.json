@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "0.12",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/biudzhet-v0.12/MiyBiudzhet-0.12.apk",
-  "notes": "Нагадування про обов'язкові платежі кредиток за 3 дні й у день платежу; кнопка «Сплатив» записує переказ на кредитку."
+  "versionCode": 13,
+  "versionName": "0.12.1",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/biudzhet-v0.12.1/MiyBiudzhet-0.12.1.apk",
+  "notes": "Сповіщення «Зарплату ще не розкладено» більше не приходить у шторку — це видно на головній, у блоці «Розкласти зарплату». Нагадування про платежі кредиток і розстрочок — як раніше."
 }

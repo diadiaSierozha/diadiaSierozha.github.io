@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "0.13.4",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/mystrichka-v0.13.4/MoyaStrichka-0.13.4.apk",
-  "notes": "Щогодинний звіт (7:00–20:00) читає з груп усе важливе, що лишилося непрочитаним за сьогодні, а не лише за останню годину. Боти в Telegram і Viber, група ADVENT INFO і реклама в групах (знижки, тури, відпочинок, «зустріти Новий рік у…») більше не озвучуються й не показуються в стрічці — і старі такі записи прибрано."
+  "versionCode": 19,
+  "versionName": "0.13.5",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/mystrichka-v0.13.5/MoyaStrichka-0.13.5.apk",
+  "notes": "Новий блок «📋 Справи на сьогодні» під погодою — ті самі справи, що в додатку «Справи» (термінові, з часом, з минулих днів, скільки вже зроблено), кнопки «Прочитати» і «Відкрити «Справи»». Замість ранкового сповіщення «Справ» у шторці. Потрібні «Справи» 0.5.1."
 }
