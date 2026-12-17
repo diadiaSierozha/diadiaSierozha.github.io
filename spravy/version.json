@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "0.5.2",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/spravy-v0.5.2/Spravy-0.5.2.apk",
-  "notes": "Підписи нижнього меню не обрізаються, коли на телефоні збільшено шрифт."
+  "versionCode": 10,
+  "versionName": "0.5.3",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/spravy-v0.5.3/Spravy-0.5.3.apk",
+  "notes": "Голосові нагадування тепер озвучує «Керування» (0.16.5 і новіше) — по черзі з іншими додатками, ніколи одночасно. Без «Керування» говорить сам, через гучність сповіщень. Читання справ у самому додатку — теж гучністю сповіщень."
 }

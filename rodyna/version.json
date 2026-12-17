@@ -1,6 +1,6 @@
 {
-  "versionCode": 16,
-  "versionName": "0.5.6",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rodyna-v0.5.6/Rodyna-0.5.6.apk",
-  "notes": "З великим шрифтом телефона нижнє меню вміщається: вкладка «Налаштування» тепер зветься «Опції»."
+  "versionCode": 17,
+  "versionName": "0.5.7",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rodyna-v0.5.7/Rodyna-0.5.7.apk",
+  "notes": "Голосові відповіді («де тато?», звіт за день) тепер озвучує «Керування» (0.16.5 і новіше) — по черзі з іншими додатками, ніколи одночасно. Без «Керування» говорить сам, через гучність сповіщень."
 }
