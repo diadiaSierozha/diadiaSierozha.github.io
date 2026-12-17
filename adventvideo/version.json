@@ -1,6 +1,6 @@
 {
-  "versionCode": 1,
-  "versionName": "0.1",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/adventvideo-v0.1/AdventVideo-0.1.apk",
-  "notes": "Перша версія: відео й розбори з «Суботньої школи АСД», «Надії», «Субота» та проповідники YouTube."
+  "versionCode": 2,
+  "versionName": "0.1.1",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/adventvideo-v0.1.1/AdventVideo-0.1.1.apk",
+  "notes": "Значки й підписи не налазять одне на одне при великому шрифті."
 }
