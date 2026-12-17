@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T06:00+00:00",
+"updated": "2026-12-17T06:08+00:00",
 "sources": [
 {
 "id": "shabbat_asd",
@@ -541,6 +541,16 @@
 "dur": "36:19"
 },
 {
+"k": "yt",
+"id": "7uTZ9xwxv6c",
+"t": "Спасён ли ты на самом деле? / Андрей Бедратый",
+"ch": "Центр духовного просвещения",
+"src": "yt:bedratyi",
+"srcName": "Андрій Бедратий",
+"date": "2026-12-10T06:08+00:00",
+"dur": "47:31"
+},
+{
 "k": "tg",
 "id": "adventistpastor_2198",
 "t": "История Деворы: единственная женщина-судья в Библии, чья вера сокрушила непобедимую армию",
@@ -608,6 +618,16 @@
 "date": "2026-12-09T06:14+00:00",
 "post": "https://t.me/shabbat_asd/12585",
 "ch": "LEVITadvice"
+},
+{
+"k": "yt",
+"id": "Kk_sGuQXjMo",
+"t": "Почему вера стала скучной и как это исправить! / Андрей Бедратый",
+"ch": "Центр духовного просвещения",
+"src": "yt:bedratyi",
+"srcName": "Андрій Бедратий",
+"date": "2026-12-09T06:08+00:00",
+"dur": "35:05"
 },
 {
 "k": "tg",
@@ -699,6 +719,16 @@
 "date": "2026-12-08T12:41+00:00",
 "post": "https://t.me/shabbat_asd/12571",
 "ch": "LEVITadvice"
+},
+{
+"k": "yt",
+"id": "R2bWEjI9URk",
+"t": "Одно слово Иисуса, которое важнее многих доктрин – Андрей Бедратый",
+"ch": "Центр духовного просвещения",
+"src": "yt:bedratyi",
+"srcName": "Андрій Бедратий",
+"date": "2026-12-08T06:08+00:00",
+"dur": "37:30"
 },
 {
 "k": "tg",
@@ -1226,7 +1256,8 @@
 "srcName": "Суботня школа АСД",
 "date": "2026-11-30T11:04+00:00",
 "post": "https://t.me/shabbat_asd/12508",
-"ch": "Андрей Бедратый"
+"ch": "Андрей Бедратый",
+"dur": "42:19"
 },
 {
 "k": "yt",
@@ -1538,6 +1569,26 @@
 "post": "https://t.me/adventistpastor/2154",
 "thumb": "https://cdn4.telesco.pe/file/kJivtU-GXWEc3Rbx8juFQhR_QQcqmKzLKJBgQTs-i5G1PYUV_IXhiAL4yMvu3-a9OSwrA7JFojxeihzG2SlUmKd7DoXMh901OqIxXSAklQ2RGeikU8zc0VWhkXA2ORyDIE8VfqYgwlURrhpNuUxNu1TNjSlD09BgfVDMrHpRURWB0qBojaNMd2SR6Eo3gxzuj2P9qW82sIkVuuV7N4aE1hYU_R4tAG9JHHp-cXMhrjzEocXSd9vPNfDcnqSLfdjiljRYD8e3dtBz1bxH3To1A0vzJbKyHhBTH-84BkSy8BSOGmCtFCNny3Sw0JZa3yOp78GTLRtnC0sgAuGBGsPy7Q",
 "dur": "12:57"
+},
+{
+"k": "yt",
+"id": "pPRmuCOOtR0",
+"t": "Послание к Римлянам — Встреча 9 | Пастор Андрей Бедратый",
+"ch": "Chattanooga Slavic International Church",
+"src": "yt:bedratyi",
+"srcName": "Андрій Бедратий",
+"date": "2026-11-17T06:08+00:00",
+"dur": "1:12:08"
+},
+{
+"k": "yt",
+"id": "BGeVRxt_HFw",
+"t": "Послание к Римлянам — Встреча 1 | Пастор Андрей Бедратый",
+"ch": "Chattanooga Slavic International Church",
+"src": "yt:bedratyi",
+"srcName": "Андрій Бедратий",
+"date": "2026-11-17T06:08+00:00",
+"dur": "1:07:48"
 },
 {
 "k": "yt",
