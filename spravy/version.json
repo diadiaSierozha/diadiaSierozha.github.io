@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "0.5.1",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/spravy-v0.5.1/Spravy-0.5.1.apk",
-  "notes": "Вранці більше немає сповіщення «Сьогодні N справ» у шторці: справи на сьогодні тепер видно в «Моїй стрічці» (блок «Справи на сьогодні», потрібна «Моя стрічка» 0.13.5). Нагадування на окремі справи (🔔, стовпець «Нагадати»), вечірнє о 20:00 і п'ятничне працюють як раніше."
+  "versionCode": 9,
+  "versionName": "0.5.2",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/spravy-v0.5.2/Spravy-0.5.2.apk",
+  "notes": "Підписи нижнього меню не обрізаються, коли на телефоні збільшено шрифт."
 }

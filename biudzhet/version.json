@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "0.12.1",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/biudzhet-v0.12.1/MiyBiudzhet-0.12.1.apk",
-  "notes": "Сповіщення «Зарплату ще не розкладено» більше не приходить у шторку — це видно на головній, у блоці «Розкласти зарплату». Нагадування про платежі кредиток і розстрочок — як раніше."
+  "versionCode": 14,
+  "versionName": "0.12.2",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/biudzhet-v0.12.2/MiyBiudzhet-0.12.2.apk",
+  "notes": "З великим шрифтом телефона підписи кнопок і меню вміщаються: вкладка «Статистика» тепер зветься «Підсумки», «Зарплата» на кнопці не обрізається."
 }

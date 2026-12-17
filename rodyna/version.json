@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "0.5.5",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rodyna-v0.5.5/Rodyna-0.5.5.apk",
-  "notes": "Менше сповіщень у шторці. Постійне «Родина: ділюся місцем» тепер тихе й згорнуте (Android вимагає його, поки передається місце). Звіт за день, «довго на одному місці», батарея, рух, швидкість, «у безпеці» — теж тихо, без звуку й значка. Гучно, як і раніше: SOS, падіння чи аварія, тривога, «прийшов / пішов», повідомлення від рідних."
+  "versionCode": 16,
+  "versionName": "0.5.6",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rodyna-v0.5.6/Rodyna-0.5.6.apk",
+  "notes": "З великим шрифтом телефона нижнє меню вміщається: вкладка «Налаштування» тепер зветься «Опції»."
 }
