@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T06:08+00:00",
+"updated": "2026-12-17T10:05+00:00",
 "sources": [
 {
 "id": "shabbat_asd",
@@ -35,6 +35,28 @@
 }
 ],
 "items": [
+{
+"k": "yt",
+"id": "qBhwf68IrjU",
+"t": "Субботняя школа на жестовом языке. Урок 12. Пророческие откровения в последние времена",
+"desc": "https://youtu.be/qBhwf68IrjU?si=RwEoE9XaLQUmWHih",
+"src": "shabbat_asd",
+"srcName": "Суботня школа АСД",
+"date": "2026-12-17T08:49+00:00",
+"post": "https://t.me/shabbat_asd/12652",
+"ch": "Видео на Русском Жестовом Языке"
+},
+{
+"k": "yt",
+"id": "u7YhoWXy658",
+"t": "12 урок | 17.12 — Современные проявления дара пророчества | Субботняя Школа День за днем",
+"desc": "https://youtu.be/u7YhoWXy658?si=h5I-GrbuVz_V0BuQ",
+"src": "shabbat_asd",
+"srcName": "Суботня школа АСД",
+"date": "2026-12-17T08:47+00:00",
+"post": "https://t.me/shabbat_asd/12651",
+"ch": "LEVITadvice"
+},
 {
 "k": "yt",
 "id": "iUXSRO1bmOs",
@@ -426,6 +448,15 @@
 "date": "2026-12-13T09:04+00:00",
 "post": "https://t.me/shabbat_asd/12609",
 "ch": "LEVITadvice"
+},
+{
+"k": "yt",
+"id": "8zgoi9ZRzj4",
+"t": "А ВЫ ЗНАЛИ, ЧТО ЧЛЕНСТВО В ЦЕРКВИ – ЭТО НЕ...",
+"ch": "Alexander Bolotnikov",
+"src": "yt:bolotnikov",
+"srcName": "Олександр Болотніков",
+"date": "2026-12-12T19:17+00:00"
 },
 {
 "k": "yt",
@@ -1014,6 +1045,15 @@
 "dur": "52:06"
 },
 {
+"k": "yt",
+"id": "jjcUyU7HOYo",
+"t": "ИОВ ОТКРЫЛ ТАЙНУ ВОСКРЕСЕНИЯ ИЗ МЕРТВЫХ?",
+"ch": "Alexander Bolotnikov",
+"src": "yt:bolotnikov",
+"srcName": "Олександр Болотніков",
+"date": "2026-12-02T15:53+00:00"
+},
+{
 "k": "tg",
 "id": "adventistpastor_2177",
 "t": "Иезавель - как одна царица изменила веру Израиля",
@@ -1492,6 +1532,15 @@
 "dur": "11:31"
 },
 {
+"k": "yt",
+"id": "5trKG-8vrmU",
+"t": "С КАКОГО МОМЕНТА РЕБЕНОК В УТРОБЕ МАТЕРИ – ДУША ЖИВАЯ?",
+"ch": "Alexander Bolotnikov",
+"src": "yt:bolotnikov",
+"srcName": "Олександр Болотніков",
+"date": "2026-11-25T05:00+00:00"
+},
+{
 "k": "tg",
 "id": "adventistpastor_2159",
 "t": "Нам не хватает тишины",
@@ -1511,6 +1560,15 @@
 "src": "yt:bedratyi",
 "srcName": "Андрій Бедратий",
 "date": "2026-11-22T06:00+00:00"
+},
+{
+"k": "yt",
+"id": "VEU46EYZK0Y",
+"t": "ОНИ ТОЧНО СЛУЖАТ САТАНЕ? ВЫЗЫВАТЕЛИ ...",
+"ch": "Alexander Bolotnikov",
+"src": "yt:bolotnikov",
+"srcName": "Олександр Болотніков",
+"date": "2026-11-22T05:00+00:00"
 },
 {
 "k": "tg",
@@ -1569,6 +1627,15 @@
 "post": "https://t.me/adventistpastor/2154",
 "thumb": "https://cdn4.telesco.pe/file/kJivtU-GXWEc3Rbx8juFQhR_QQcqmKzLKJBgQTs-i5G1PYUV_IXhiAL4yMvu3-a9OSwrA7JFojxeihzG2SlUmKd7DoXMh901OqIxXSAklQ2RGeikU8zc0VWhkXA2ORyDIE8VfqYgwlURrhpNuUxNu1TNjSlD09BgfVDMrHpRURWB0qBojaNMd2SR6Eo3gxzuj2P9qW82sIkVuuV7N4aE1hYU_R4tAG9JHHp-cXMhrjzEocXSd9vPNfDcnqSLfdjiljRYD8e3dtBz1bxH3To1A0vzJbKyHhBTH-84BkSy8BSOGmCtFCNny3Sw0JZa3yOp78GTLRtnC0sgAuGBGsPy7Q",
 "dur": "12:57"
+},
+{
+"k": "yt",
+"id": "vTYPrLiGHeM",
+"t": "КАК ИЗУЧАТЬ БИБЛИЮ В ШКОЛЕ ШАЛОМ...https://alexbolotnikov.org/course/how-to-study-the-bible",
+"ch": "Alexander Bolotnikov",
+"src": "yt:bolotnikov",
+"srcName": "Олександр Болотніков",
+"date": "2026-11-17T15:34+00:00"
 },
 {
 "k": "yt",
