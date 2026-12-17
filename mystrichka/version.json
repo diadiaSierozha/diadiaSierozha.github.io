@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "0.12",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/mystrichka-v0.12/MoyaStrichka-0.12.apk",
-  "notes": "Картка «Родина — хто де»: де кожен, з котрої години, заряд, відстань (дані з додатка «Родина» на цьому телефоні)."
+  "versionCode": 14,
+  "versionName": "0.13",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/mystrichka-v0.13/MoyaStrichka-0.13.apk",
+  "notes": "Менше сповіщень і коротша стрічка: технічне й рекламу стрічка сама прибирає зі шторки (звіт «Прибрано автоматично»); особисті повідомлення окремо з «Перейти в чат»; плитки робочих груп із кнопкою «Прочитано»; новинні канали — лише зведення; угорі — тривога, світло, вода, камери, SOS, попередження погоди; «Дозволяю виправити» пояснено."
 }
