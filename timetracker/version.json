@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "0.17.1",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/timetracker-v0.17.1/TaimTreker-0.17.1.apk",
-  "notes": "Пауза: ⏸ на головній, у віджеті, у сповіщенні й на плитці; голосом «пауза» / «продовж». Часті заняття самі стоять першими. Великі плитки зі значками, і все влазить навіть з великим шрифтом."
+  "versionCode": 20,
+  "versionName": "0.17.2",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/timetracker-v0.17.2/TaimTreker-0.17.2.apk",
+  "notes": "Пауза (⏸ на головній, у віджеті, сповіщенні, плитці; голосом «пауза» / «продовж»), часті заняття першими, великі плитки зі значками під будь-який шрифт. Говорить по черзі з іншими додатками через «Керування»."
 }
