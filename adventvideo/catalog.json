@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T10:04+00:00",
+"updated": "2026-12-18T15:55+00:00",
 "sources": [
 {
 "id": "shabbat_asd",
@@ -35,6 +35,18 @@
 }
 ],
 "items": [
+{
+"k": "tg",
+"id": "adventistpastor_2211",
+"t": "10 заповедей в иврите",
+"desc": "10 заповедей в иврите",
+"src": "adventistpastor",
+"srcName": "Адвентистський пастор",
+"date": "2026-12-18T14:42+00:00",
+"post": "https://t.me/adventistpastor/2211",
+"thumb": "https://cdn4.telesco.pe/file/LKx-bGXcwwc2GDwydtK-vuB1yArTF4LobCHNwjz25XBHePus6i0g9UYCbtPliluYoAmWeVq6D63yHggkVAR5BFqSOgtp38evm5JBhVPuwVFuXSKR-7kg6KtrI1q35cNpmYwQIs-jjR0Q52i6Ovb5p3pro18mMSIibz2etAGOp2Cold4OU3ON-PnwYNgde8rgcFPrJI8NVm6iiJ2xpiQ0SFOf3aqFoYDo8evmjcoxjb9lUk3-eLdlXUIHtsxfw4H83d4X2mLSX8O2CBEeHU2e_OkhErXkOohfMijFXva6jSPpflvdYBCUoDfMsksmLY2-OsjI_x6J3C2pjWpsA6eB0Q",
+"dur": "16:18"
+},
 {
 "k": "yt",
 "id": "30jQyngaJII",
