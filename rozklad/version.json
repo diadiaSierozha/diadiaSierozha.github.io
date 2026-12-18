@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "0.3",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rozklad-v0.3/MiyRozklad-0.3.apk",
-  "notes": "Голос лише через гучність сповіщень: на беззвучному й на вібрації мовчить. На початку блоку — вікно на весь екран: почати таймер, ще роблю попереднє (відкласти на 5–30 хв), роблю інше."
+  "versionCode": 4,
+  "versionName": "0.4",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rozklad-v0.4/MiyRozklad-0.4.apk",
+  "notes": "План і що сталося насправді йдуть у Центр пам'яті (аркуш «Розклад: план»); «Підготувати з Claude» тепер бере ваші побажання й історію днів (план проти Тайм-трекера). Підключення: «Мій ритм» → «Центр пам'яті» → вставити код з листа."
 }
