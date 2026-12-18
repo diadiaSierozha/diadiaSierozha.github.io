@@ -1,6 +1,6 @@
 {
-  "versionCode": 16,
-  "versionName": "0.13",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/biudzhet-v0.13/MiyBiudzhet-0.13.apk",
-  "notes": "Витрату на лікування можна позначити «До компенсації» (для конверта «Лікування» — сама), а у «Статистиці» є екран «До компенсації» за місяць. Біля конвертів з планом видно, скільки можна витрачати на день до 10-го числа."
+  "versionCode": 17,
+  "versionName": "0.14",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/biudzhet-v0.14/MiyBiudzhet-0.14.apk",
+  "notes": "Віджет «Конверти» на головний екран: залишки до 6 конвертів і кнопка «Витрата» (які конверти — «Ще → Віджет»). 1-го і 15-го о 10:00 питає «Прийшов аванс?» і записує надходження на зарплатну картку."
 }
