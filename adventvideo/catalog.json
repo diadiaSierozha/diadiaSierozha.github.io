@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T19:06+00:00",
+"updated": "2026-12-18T07:28+00:00",
 "sources": [
 {
 "id": "shabbat_asd",
@@ -35,6 +35,15 @@
 }
 ],
 "items": [
+{
+"k": "yt",
+"id": "BIwWG3yqxK4",
+"t": "КТО ПОЛУЧАЕТ КРЕЩЕНИЕ СВЯТЫМ ДУХОМ?",
+"ch": "Alexander Bolotnikov",
+"src": "yt:bolotnikov",
+"srcName": "Олександр Болотніков",
+"date": "2026-12-18T05:00+00:00"
+},
 {
 "k": "yt",
 "id": "tkTasqJT17k",
