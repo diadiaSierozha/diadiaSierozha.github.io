@@ -1,6 +1,6 @@
 {
-  "versionCode": 2,
-  "versionName": "0.2",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rozklad-v0.2/MiyRozklad-0.2.apk",
-  "notes": "План разом із Claude на телефоні: кнопка «Підготувати з Claude» передає йому ритм, календар і справи; готовий план вставляється з «Копіювати» або «Поділитися → Мій розклад»."
+  "versionCode": 3,
+  "versionName": "0.3",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rozklad-v0.3/MiyRozklad-0.3.apk",
+  "notes": "Голос лише через гучність сповіщень: на беззвучному й на вібрації мовчить. На початку блоку — вікно на весь екран: почати таймер, ще роблю попереднє (відкласти на 5–30 хв), роблю інше."
 }
