@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "0.12.2",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/biudzhet-v0.12.2/MiyBiudzhet-0.12.2.apk",
-  "notes": "З великим шрифтом телефона підписи кнопок і меню вміщаються: вкладка «Статистика» тепер зветься «Підсумки», «Зарплата» на кнопці не обрізається."
+  "versionCode": 15,
+  "versionName": "0.12.3",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/biudzhet-v0.12.3/MiyBiudzhet-0.12.3.apk",
+  "notes": "На головній — плитка «Увесь рух грошей»: один дотик, і видно всі записи. Найновіше зверху: сьогодні першим, далі вчора й старіше. Фільтр «Витрати / Надходження / Перекази»."
 }
