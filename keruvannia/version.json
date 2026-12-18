@@ -1,6 +1,6 @@
 {
-  "versionCode": 32,
-  "versionName": "0.16.8",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/keruvannia-v0.16.8/Keruvannia-0.16.8.apk",
-  "notes": "Диктор більше не замовкає посеред звіту «Моєї стрічки»: поки говорить, телефон його не «заморожує». Звіт звучить одним потоком, паузи між блоками до 1 секунди."
+  "versionCode": 33,
+  "versionName": "0.16.9",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/keruvannia-v0.16.9/Keruvannia-0.16.9.apk",
+  "notes": "Голосом керує «Адвентистським відео»: «які в нас є відео?», «останні відео суботньої школи», «увімкни суботню школу від Олійника», «увімкни відео номер два». Потрібне «Адвентистське відео» 0.2."
 }
