@@ -1,6 +1,6 @@
 {
-  "versionCode": 31,
-  "versionName": "0.14.10",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/mystrichka-v0.14.10/MoyaStrichka-0.14.10.apk",
-  "notes": "Оновлення стрічки швидше: усі частини (записи, графік, розмови, позначки) завантажуються одночасно, а не по черзі. Поки оновлюється, можна спокійно гортати й позначати — позначка не загубиться і картка не повернеться. З 0.14.9: кнопка «🚫 Не потрібне»."
+  "versionCode": 32,
+  "versionName": "0.14.11",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/mystrichka-v0.14.11/MoyaStrichka-0.14.11.apk",
+  "notes": "Нова плитка «📰 Новини Поділля»: скільки новин чекає обробки, повного тексту й публікації, кнопка «Відкрити бота». Повідомлення бота новин більше не зникають зі шторки — лишаються й озвучуються. Щогодинний звіт каже, скільки новин чекає."
 }
