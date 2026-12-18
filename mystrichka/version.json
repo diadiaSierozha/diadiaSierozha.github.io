@@ -1,6 +1,6 @@
 {
-  "versionCode": 27,
-  "versionName": "0.14.6",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/mystrichka-v0.14.6/MoyaStrichka-0.14.6.apk",
-  "notes": "Особисті чати й групи більше не зникають через день чи три: висять, доки ви самі їх не прочитаєте (у шторці, у стрічці чи в самому Telegram / Viber). З 0.14.5: сповіщення Threads одразу прибираються зі шторки (думки — у підбірці «Threads / Instagram»); реклама компаній і канали про ШІ — геть зі шторки."
+  "versionCode": 28,
+  "versionName": "0.14.7",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/mystrichka-v0.14.7/MoyaStrichka-0.14.7.apk",
+  "notes": "Перейшли в чат зі стрічки («Перейти в чат» / «Відкрити») — він вважається прочитаним і одразу зникає зі стрічки (і особисті, і групи). З 0.14.6: особисті чати й групи не зникають через день чи три — висять, доки не прочитаєте."
 }
