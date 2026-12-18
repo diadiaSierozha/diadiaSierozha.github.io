@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "0.12.3",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/biudzhet-v0.12.3/MiyBiudzhet-0.12.3.apk",
-  "notes": "На головній — плитка «Увесь рух грошей»: один дотик, і видно всі записи. Найновіше зверху: сьогодні першим, далі вчора й старіше. Фільтр «Витрати / Надходження / Перекази»."
+  "versionCode": 16,
+  "versionName": "0.13",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/biudzhet-v0.13/MiyBiudzhet-0.13.apk",
+  "notes": "Витрату на лікування можна позначити «До компенсації» (для конверта «Лікування» — сама), а у «Статистиці» є екран «До компенсації» за місяць. Біля конвертів з планом видно, скільки можна витрачати на день до 10-го числа."
 }
