@@ -1,6 +1,6 @@
 {
-  "versionCode": 30,
-  "versionName": "0.16.6",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/keruvannia-v0.16.6/Keruvannia-0.16.6.apk",
-  "notes": "Після дзвінка чи Zoom диктор читає лише актуальне. Однотипні події (заряд, зарядка, блютуз, геолокація, інтернет, навушники) заміняють одна одну: пропущене «20 відсотків» не прозвучить, скаже справжній заряд зараз. Якщо стан повернувся як був (блютуз вимкнули й знову ввімкнули), мовчить. Застарілі повідомлення інших додатків відкидаються або коротко підсумовуються («Поки ви були зайняті: …»). Розмовою вважаються також Zoom, Google Meet, Viber, Telegram, WhatsApp."
+  "versionCode": 31,
+  "versionName": "0.16.7",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/keruvannia-v0.16.7/Keruvannia-0.16.7.apk",
+  "notes": "Не записує в «Повідомлення» службові сповіщення «Виклик записано» і «Режими й сценарії» (GPS вимкнено тощо)."
 }
