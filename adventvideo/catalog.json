@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T07:28+00:00",
+"updated": "2026-12-18T10:04+00:00",
 "sources": [
 {
 "id": "shabbat_asd",
@@ -35,6 +35,17 @@
 }
 ],
 "items": [
+{
+"k": "yt",
+"id": "30jQyngaJII",
+"t": "12 урок | 18.12 — Все ради миссии | Субботняя Школа День за днем",
+"desc": "https://youtu.be/30jQyngaJII?si=k36b9W_g8syoz2lR",
+"src": "shabbat_asd",
+"srcName": "Суботня школа АСД",
+"date": "2026-12-18T09:54+00:00",
+"post": "https://t.me/shabbat_asd/12660",
+"ch": "LEVITadvice"
+},
 {
 "k": "yt",
 "id": "BIwWG3yqxK4",
