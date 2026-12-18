@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "0.4",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rozklad-v0.4/MiyRozklad-0.4.apk",
-  "notes": "План і що сталося насправді йдуть у Центр пам'яті (аркуш «Розклад: план»); «Підготувати з Claude» тепер бере ваші побажання й історію днів (план проти Тайм-трекера). Підключення: «Мій ритм» → «Центр пам'яті» → вставити код з листа."
+  "versionCode": 5,
+  "versionName": "0.5",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rozklad-v0.5/MiyRozklad-0.5.apk",
+  "notes": "Перетягування блоків у «Сьогодні» й «Завтра»; сталі справи (🔒) додаток сам не зсуває; «Перемкнутися» / «▶ Почати зараз» — справа з плану чи Еля, їжа, домашні справи з таймером, розклад підлаштовується сам; зекономлений час повертається скороченим справам."
 }
