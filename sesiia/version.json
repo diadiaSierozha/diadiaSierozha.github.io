@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "0.3",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/sesiia-v0.3/Sesiia-0.3.apk",
-  "notes": "Вибір голосу: системний або 10 українських голосів із «Керування» (з прослуховуванням) і сповіщення про нову версію."
+  "versionCode": 4,
+  "versionName": "0.4",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/sesiia-v0.4/Sesiia-0.4.apk",
+  "notes": "Нагадування про пари говорить спільний диктор «Керування»: по черзі з іншими додатками, не поверх дзвінка."
 }
