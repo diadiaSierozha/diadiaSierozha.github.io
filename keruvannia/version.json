@@ -1,6 +1,6 @@
 {
-  "versionCode": 31,
-  "versionName": "0.16.7",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/keruvannia-v0.16.7/Keruvannia-0.16.7.apk",
-  "notes": "Не записує в «Повідомлення» службові сповіщення «Виклик записано» і «Режими й сценарії» (GPS вимкнено тощо)."
+  "versionCode": 32,
+  "versionName": "0.16.8",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/keruvannia-v0.16.8/Keruvannia-0.16.8.apk",
+  "notes": "Диктор більше не замовкає посеред звіту «Моєї стрічки»: поки говорить, телефон його не «заморожує». Звіт звучить одним потоком, паузи між блоками до 1 секунди."
 }
