@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "0.17",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/biudzhet-v0.17/MiyBiudzhet-0.17.apk",
-  "notes": "Цілі накопичення: сума-ціль для конверта і строк, смужка прогресу, скільки відкладати щомісяця («Ще → Цілі накопичення»)."
+  "versionCode": 21,
+  "versionName": "0.18",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/biudzhet-v0.18/MiyBiudzhet-0.18.apk",
+  "notes": "«Керування» голосом знає ваші конверти й борги («скільки в конверті Лікування?», «скільки я винен?»); «запиши витрату 200 на ліки» відкриває форму витрати."
 }
