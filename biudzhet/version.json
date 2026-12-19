@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "0.14",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/biudzhet-v0.14/MiyBiudzhet-0.14.apk",
-  "notes": "Віджет «Конверти» на головний екран: залишки до 6 конвертів і кнопка «Витрата» (які конверти — «Ще → Віджет»). 1-го і 15-го о 10:00 питає «Прийшов аванс?» і записує надходження на зарплатну картку."
+  "versionCode": 18,
+  "versionName": "0.15",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/biudzhet-v0.15/MiyBiudzhet-0.15.apk",
+  "notes": "Фото чека: у формі витрати кнопка «Фото чека» — сума, назва магазину й категорія (аптека → Ліки, АТБ → Продукти) підставляються самі, лишається перевірити й записати."
 }
