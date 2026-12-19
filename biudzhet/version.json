@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "0.15",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/biudzhet-v0.15/MiyBiudzhet-0.15.apk",
-  "notes": "Фото чека: у формі витрати кнопка «Фото чека» — сума, назва магазину й категорія (аптека → Ліки, АТБ → Продукти) підставляються самі, лишається перевірити й записати."
+  "versionCode": 19,
+  "versionName": "0.16",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/biudzhet-v0.16/MiyBiudzhet-0.16.apk",
+  "notes": "1-го числа о 9:00 — підсумок минулого місяця: скільки витрачено, конверти понад план і в мінусі, повернені борги, Заначка."
 }
