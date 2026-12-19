@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "0.5.9",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rodyna-v0.5.9/Rodyna-0.5.9.apk",
-  "notes": "Голосові відповіді («де …?», звіт за день) не читаються застарілими після дзвінка: «Керування» говорить лише актуальне."
+  "versionCode": 20,
+  "versionName": "0.6",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rodyna-v0.6/Rodyna-0.6.apk",
+  "notes": "У дорозі — точне місце кожні 15 секунд зі швидкістю й напрямком (навіть при низькому заряді); видно село чи місто й вулицю; додавання місця більше не «висить»."
 }
