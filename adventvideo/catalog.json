@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T13:07+00:00",
+"updated": "2026-12-19T15:50+00:00",
 "sources": [
 {
 "id": "shabbat_asd",
@@ -35,6 +35,15 @@
 }
 ],
 "items": [
+{
+"k": "yt",
+"id": "ZdMUd8a16p4",
+"t": "Почему Бог творит чудеса в джунглях, а не в сети?",
+"ch": "Alexander Bolotnikov",
+"src": "yt:bolotnikov",
+"srcName": "Олександр Болотніков",
+"date": "2026-12-19T15:16+00:00"
+},
 {
 "k": "tg",
 "id": "shabbat_asd_12666",
