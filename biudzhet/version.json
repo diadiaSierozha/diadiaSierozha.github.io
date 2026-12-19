@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "0.16",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/biudzhet-v0.16/MiyBiudzhet-0.16.apk",
-  "notes": "1-го числа о 9:00 — підсумок минулого місяця: скільки витрачено, конверти понад план і в мінусі, повернені борги, Заначка."
+  "versionCode": 20,
+  "versionName": "0.17",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/biudzhet-v0.17/MiyBiudzhet-0.17.apk",
+  "notes": "Цілі накопичення: сума-ціль для конверта і строк, смужка прогресу, скільки відкладати щомісяця («Ще → Цілі накопичення»)."
 }
