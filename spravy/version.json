@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "0.5.5",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/spravy-v0.5.5/Spravy-0.5.5.apk",
-  "notes": "Фраза «з понеділка до суботи» (і «від понеділка», «наступного тижня») ставить справу на понеділок — вона висить на «Сьогодні» щодня, доки не позначите. У вікні «Нова справа» всі варіанти «Коли» видно одразу, є «З понеділка», а над кнопкою написано, куди саме ляже справа."
+  "versionCode": 13,
+  "versionName": "0.5.6",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/spravy-v0.5.6/Spravy-0.5.6.apk",
+  "notes": "Вечірнього підсумку справ о 20:00 більше немає (ранкового немає з 0.5.1). Нагадування на окремі справи працюють як раніше."
 }
