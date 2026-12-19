@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "0.17.3",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/timetracker-v0.17.3/TaimTreker-0.17.3.apk",
-  "notes": "Картка «⏰ Перевірте час» з великим шрифтом більше не ламається: кнопки одна під одною на всю ширину. Голосові нагадування не читаються із запізненням після дзвінка."
+  "versionCode": 22,
+  "versionName": "0.17.4",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/timetracker-v0.17.4/TaimTreker-0.17.4.apk",
+  "notes": "Коли швидко перемикаєте заняття, у журналі більше не лишаються записи нульової довжини (коротші за хвилину не зберігаються)."
 }

@@ -1,6 +1,6 @@
 {
-  "versionCode": 33,
-  "versionName": "0.16.9",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/keruvannia-v0.16.9/Keruvannia-0.16.9.apk",
-  "notes": "Голосом керує «Адвентистським відео»: «які в нас є відео?», «останні відео суботньої школи», «увімкни суботню школу від Олійника», «увімкни відео номер два». Потрібне «Адвентистське відео» 0.2."
+  "versionCode": 34,
+  "versionName": "0.16.10",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/keruvannia-v0.16.10/Keruvannia-0.16.10.apk",
+  "notes": "Відредаговане чи оновлене повідомлення (довший або обрізаний варіант того самого) більше не записується в таблицю другим рядком."
 }
