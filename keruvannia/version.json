@@ -1,6 +1,6 @@
 {
-  "versionCode": 34,
-  "versionName": "0.16.10",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/keruvannia-v0.16.10/Keruvannia-0.16.10.apk",
-  "notes": "Відредаговане чи оновлене повідомлення (довший або обрізаний варіант того самого) більше не записується в таблицю другим рядком."
+  "versionCode": 35,
+  "versionName": "0.16.11",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/keruvannia-v0.16.11/Keruvannia-0.16.11.apk",
+  "notes": "Голос і сигнал «Керування» — гучністю «Сповіщення», не «Медіа». У вікні слухання клавіші гучності регулюють гучність голосу."
 }
