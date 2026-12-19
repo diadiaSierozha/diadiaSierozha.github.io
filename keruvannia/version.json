@@ -1,6 +1,6 @@
 {
-  "versionCode": 35,
-  "versionName": "0.16.11",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/keruvannia-v0.16.11/Keruvannia-0.16.11.apk",
-  "notes": "Голос і сигнал «Керування» — гучністю «Сповіщення», не «Медіа». У вікні слухання клавіші гучності регулюють гучність голосу."
+  "versionCode": 36,
+  "versionName": "0.16.12",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/keruvannia-v0.16.12/Keruvannia-0.16.12.apk",
+  "notes": "Голосом «скільки заряду?». У листах посилання для входу й скидання пароля закриваються «••••». Старі сповіщення після оновлення не записуються в таблицю вдруге."
 }
