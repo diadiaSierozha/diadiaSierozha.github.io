@@ -1,6 +1,6 @@
 {
-  "versionCode": 34,
-  "versionName": "0.15.1",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/mystrichka-v0.15.1/MoyaStrichka-0.15.1.apk",
-  "notes": "На головній тепер завжди дві плитки: «📰 Новини Поділля» і нова «📖 Школа Біблії» — яка дитина який урок пройшла, день і час (зі сповіщень бота школи, дані лише на телефоні). Сповіщення бота школи зі шторки прибираються."
+  "versionCode": 35,
+  "versionName": "0.15.2",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/mystrichka-v0.15.2/MoyaStrichka-0.15.2.apk",
+  "notes": "Нова плитка «📖 Школа Біблії»: яка дитина який урок пройшла, день і час (зі сповіщень бота школи, лише на телефоні). Нові уроки — на головній із кнопкою «Переглянув», після неї плитка переходить у «Важливе». «Новини Поділля» — як раніше: на головній лише коли щось чекає вашої дії."
 }
