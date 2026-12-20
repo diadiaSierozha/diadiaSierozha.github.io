@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "0.5.6",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/spravy-v0.5.6/Spravy-0.5.6.apk",
-  "notes": "Вечірнього підсумку справ о 20:00 більше немає (ранкового немає з 0.5.1). Нагадування на окремі справи працюють як раніше."
+  "versionCode": 14,
+  "versionName": "0.5.7",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/spravy-v0.5.7/Spravy-0.5.7.apk",
+  "notes": "Для «Мого розкладу»: нагадування на сьогодні тепер видно в розкладі на своєму часі. Більше нічого не змінилось."
 }

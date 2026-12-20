@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "versionName": "0.17.4",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/timetracker-v0.17.4/TaimTreker-0.17.4.apk",
-  "notes": "Коли швидко перемикаєте заняття, у журналі більше не лишаються записи нульової довжини (коротші за хвилину не зберігаються)."
+  "versionCode": 23,
+  "versionName": "0.17.5",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/timetracker-v0.17.5/TaimTreker-0.17.5.apk",
+  "notes": "Для «Мого розкладу»: тепер він бачить, з котрої до котрої ви насправді щось робили (записи за сьогодні). Більше нічого не змінилось."
 }
