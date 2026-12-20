@@ -1,6 +1,6 @@
 {
-  "versionCode": 1,
-  "versionName": "0.1",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rukh-v0.1/MiyRukh-0.1.apk",
-  "notes": "Перша версія: сам бачить, коли ви йдете пішки чи їдете, рахує кілометри за день, кільце мети 5 км, серія днів, маршрути на карті, віджет і голос через «Керування»."
+  "versionCode": 2,
+  "versionName": "0.2",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rukh-v0.2/MiyRukh-0.2.apk",
+  "notes": "Нова вкладка «Зарядка»: щодня присідання, віджимання, планка й розтяжка (~10 хв), таймер підходів і відпочинку з голосом («ще п'ять!»), присідання й віджимання рахує сам телефон, щотижня трохи більше, серія днів, нагадування й значок на віджеті."
 }
