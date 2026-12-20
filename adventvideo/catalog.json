@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T09:53+00:00",
+"updated": "2026-12-20T13:12+00:00",
 "sources": [
 {
 "id": "shabbat_asd",
@@ -35,6 +35,30 @@
 }
 ],
 "items": [
+{
+"k": "tg",
+"id": "URN_search_for_truth_1640",
+"t": "Художник и дворник...",
+"desc": "Художник и дворник...",
+"src": "URN_search_for_truth",
+"srcName": "В пошуках Істини",
+"date": "2026-12-20T10:40+00:00",
+"post": "https://t.me/URN_search_for_truth/1640",
+"thumb": "https://cdn4.telesco.pe/file/Pm3t5MbA6K7blcaVTj7ZT6qNmFTQN5VQCthOXRUt3solD5-ledH6m5xrdDiSl0ckeU_f6rHRmeH8FNJ-WxIas3iHs-Q6uS4O--0gFKoQKufr4uZPtPAMoWx-cEIB5VmkMXlJ2JHGhf4AKrXFEjJMdPzSaX6exwHeJY4So10JAeIO6Y1FcTrS-5TjMjmSDzleiHPCT98Yugw-71ZCY9GrNSu5xzgwqsaK1flIjV4Wp96icVgW0Ac7Bpb0MiUI1Q3jVCwrs0Hib84J1rREzCfPiVs1Lh4bZtMrQOaNz7MLNhCuqv8hIa7sTxHsia6NUJrLV0168077IRH5ug74f4YZHQ",
+"dur": "1:30"
+},
+{
+"k": "tg",
+"id": "shabbat_asd_12679",
+"t": "Відео з каналу «Суботня школа АСД»",
+"desc": "",
+"src": "shabbat_asd",
+"srcName": "Суботня школа АСД",
+"date": "2026-12-20T09:53+00:00",
+"post": "https://t.me/shabbat_asd/12679",
+"thumb": "https://cdn4.telesco.pe/file/mXg3xAQZYPSvtcJxrUWDi_4-2pkIpMHtoqN6zWHNPseDwgNgUrlO4_ignPuMXgHhWaIDfr6SMd7L-YQA4UhgESUx1YKpIDICsQpSLD-vg4le2ccBUkHaifo75UUmth_AVtM7brpYx81uLTTGy0yWt2oalzQ249Gmp0gdX7asAk9Nxg2L5Mhf-V97OoUbow5l3IjDzxNui0g4wvHlmyx3gbCtrbQ5GpVpLbVZhJ2-XbGY7Qg9oK7b-1ff-rMVkhk1WhcgeNBJgW462uS5m9MOhz23RRL8VxznXNA3LZSXxGUcLXO41I7NTiAFV4xyL9ibyN8r9eiwQlb1vOCIvKAjXw",
+"dur": "2:03:15"
+},
 {
 "k": "tg",
 "id": "shabbat_asd_12678",
