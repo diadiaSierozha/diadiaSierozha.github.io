@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T13:12+00:00",
+"updated": "2026-12-20T15:55+00:00",
 "sources": [
 {
 "id": "shabbat_asd",
@@ -35,6 +35,15 @@
 }
 ],
 "items": [
+{
+"k": "yt",
+"id": "kLmReJnaC1w",
+"t": "Смешная молитва о вкусной и вредной еде",
+"ch": "Alexander Bolotnikov",
+"src": "yt:bolotnikov",
+"srcName": "Олександр Болотніков",
+"date": "2026-12-20T14:46+00:00"
+},
 {
 "k": "tg",
 "id": "URN_search_for_truth_1640",
