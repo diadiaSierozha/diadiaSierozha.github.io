@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T07:17+00:00",
+"updated": "2026-12-20T09:53+00:00",
 "sources": [
 {
 "id": "shabbat_asd",
@@ -35,6 +35,75 @@
 }
 ],
 "items": [
+{
+"k": "tg",
+"id": "shabbat_asd_12678",
+"t": "Відео з каналу «Суботня школа АСД»",
+"desc": "",
+"src": "shabbat_asd",
+"srcName": "Суботня школа АСД",
+"date": "2026-12-20T09:50+00:00",
+"post": "https://t.me/shabbat_asd/12678",
+"thumb": "https://cdn4.telesco.pe/file/FzztQ_4O_D_6mLyoQls447bDaZB682SJPpovx7Zr_s83JUNTT05TXkT25aeQXcYDo1Lr1rOVo9YZcAAlQQWNqAEgmBmOhqGCsJUaiRr5HBd2pmJTA_cjuaZ9Nu03_WhI5S5B504BBivQHsy0HAip1RIFyeJdAJiVWIZKFI2urjbCCd6MMFxnqNi7W3w5xCyPWhVGPkSfwY9uh868ltnof1S6w6EdeOUkrD6Rg3_2LPp30YE0ixEJfsqql6YBx-_uc8XPvHBEGjxUN_6UcVccQqdPg1_IVZhygmgYzhUaV5ZUVAUJdWinKQKU5Vp0YcmurDmHKkfqClH9SNPCpqu01Q",
+"dur": "34:11"
+},
+{
+"k": "tg",
+"id": "shabbat_asd_12676",
+"t": "Відео з каналу «Суботня школа АСД»",
+"desc": "",
+"src": "shabbat_asd",
+"srcName": "Суботня школа АСД",
+"date": "2026-12-20T09:49+00:00",
+"post": "https://t.me/shabbat_asd/12676",
+"thumb": "https://cdn4.telesco.pe/file/YIAbr5Kv-uOwlsptPsJGl9skqoGaDDyupVdL49-m10A-w1ZkQgO49d_ZepCKGmr9LL_ph2mgcmVvp-lcXPZyK8vEpLo5Iuf7mP5fB0HyxGGdUEY4LVbos87Dlk0eN_95bl9nh_vjKMOfeSdeZ8j2RmuxZ2kzb-r2Aj8vebPYnM0ivnRdX55GLAr0HaDkwciTy-TQOAGzfpbeClUT-BPLXvOqE9w_t2E-Xsv0Ah-MlBNZ41V-UMFmxubBmHHDj3Ys8jTkdfcVdNC2yQDbCRiv01zmRBTrzOJXmQx3WvlAU0HT7i90fNVlqau-B0QW5fJnWqAbOH-7lAVQd3ANOnaf_g",
+"dur": "28:48"
+},
+{
+"k": "tg",
+"id": "shabbat_asd_12677",
+"t": "Відео з каналу «Суботня школа АСД»",
+"desc": "",
+"src": "shabbat_asd",
+"srcName": "Суботня школа АСД",
+"date": "2026-12-20T09:49+00:00",
+"post": "https://t.me/shabbat_asd/12677",
+"thumb": "https://cdn4.telesco.pe/file/nmLDOAXYbyQ6P01u-oyrK68LM8emWCRhokmQxkDxY6hxAWBNA8-PzHbzeP1-LFGFjjv9jLvDpdolRroFDsJTMaGywi-pB8ZLf8gt7sA4pXMB8XwQKoe2K6pfVie_2MijkV0DPNE5uzNkRN10ym5H3qhnmcsO8JA6nKHfBeZ95a0V1QQyY1MFiPDuME4auwzj0arZvEVYxXPHoeRYD4y8WuQFObVQFw7c-l6LA0oOq_e78_U26V5bh-x8I-is7vYgahjz7t1c4Mkvh0VSrpJlEFQXkohDSUbvY5DktBoY7cUD7AexvsOkRCw5dnBK4H00Jpcj6HU0N-eugs0bGB8w0w",
+"dur": "40:06"
+},
+{
+"k": "yt",
+"id": "dTh-FpCvZD4",
+"t": "СУББОТНЯЯ ШКОЛА | УРОК 13 | Благословения пророческого слова. #субботняяшкола",
+"desc": "https://youtu.be/dTh-FpCvZD4?si=-ack1debIg7Hejb6",
+"src": "shabbat_asd",
+"srcName": "Суботня школа АСД",
+"date": "2026-12-20T09:38+00:00",
+"post": "https://t.me/shabbat_asd/12672",
+"ch": "Sacramento Slavic SDA Church"
+},
+{
+"k": "yt",
+"id": "qENHKRQ7okc",
+"t": "Благословения пророческого слова || РАЗУМЕЕШЬ ЛИ, ЧТО ЧИТАЕШЬ? | УРОК 13",
+"desc": "https://youtu.be/qENHKRQ7okc?si=uFlNps7vHUJfkpU2",
+"src": "shabbat_asd",
+"srcName": "Суботня школа АСД",
+"date": "2026-12-20T09:30+00:00",
+"post": "https://t.me/shabbat_asd/12670",
+"ch": "Надежда в Беларуси"
+},
+{
+"k": "yt",
+"id": "z3TQ5mrQnIU",
+"t": "13 урок | 20.12 — Пророчество возвеличивает Христа | Субботняя Школа День за днем",
+"desc": "https://youtu.be/z3TQ5mrQnIU?si=aok9xr7ym8h3on16",
+"src": "shabbat_asd",
+"srcName": "Суботня школа АСД",
+"date": "2026-12-20T09:27+00:00",
+"post": "https://t.me/shabbat_asd/12669",
+"ch": "LEVITadvice"
+},
 {
 "k": "yt",
 "id": "eBtsYdIlL8A",
