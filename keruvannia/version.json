@@ -1,6 +1,6 @@
 {
-  "versionCode": 37,
-  "versionName": "0.16.13",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/keruvannia-v0.16.13/Keruvannia-0.16.13.apk",
-  "notes": "Голосом про бюджет: «скільки в конверті Лікування?», «скільки я винен?», «запиши витрату 200 на ліки» (потрібен Мій бюджет 0.18)."
+  "versionCode": 38,
+  "versionName": "0.16.14",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/keruvannia-v0.16.14/Keruvannia-0.16.14.apk",
+  "notes": "Під'єднали телефон кабелем до комп'ютера — екран гасне через 5 хв і не блокується; від'єднали — знову як було (напр. 30 с). Звичайна зарядка цього не вмикає. Перемикач і час (2/5/10/30 хв) — в «Опціях», розділ «Підключення до комп'ютера»."
 }
