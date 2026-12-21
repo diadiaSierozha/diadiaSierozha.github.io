@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T15:55+00:00",
+"updated": "2026-12-21T04:16+00:00",
 "sources": [
 {
 "id": "shabbat_asd",
@@ -1857,6 +1857,16 @@
 "src": "yt:bolotnikov",
 "srcName": "Олександр Болотніков",
 "date": "2026-11-22T05:00+00:00"
+},
+{
+"k": "yt",
+"id": "yeq-txvL1nU",
+"t": "Следовать за Ним издали │ Пастор Андрей Бедратый │ 14.11.2026",
+"ch": "Chattanooga Slavic International Church",
+"src": "yt:bedratyi",
+"srcName": "Андрій Бедратий",
+"date": "2026-11-21T04:16+00:00",
+"dur": "45:11"
 },
 {
 "k": "tg",
