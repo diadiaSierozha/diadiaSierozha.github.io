@@ -1,6 +1,6 @@
 {
-  "versionCode": 39,
-  "versionName": "0.15.6",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/mystrichka-v0.15.6/MoyaStrichka-0.15.6.apk",
-  "notes": "0.15.6: шахед, БпЛА чи ракета в бік Полонного чи Шепетівки — одразу голосом, і вночі (з каналів моніторингу Telegram; міста й перемикач — у «Налаштуваннях»). З 6:00 до 7:30 сповіщення стрічки без звуку; родина, «потрібна дія» і відключення звучать одразу."
+  "versionCode": 40,
+  "versionName": "0.15.7",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/mystrichka-v0.15.7/MoyaStrichka-0.15.7.apk",
+  "notes": "0.15.7: попередження про шахеди вночі (типово 22:00–6:00) мовчать — лише рядок 🛩 у стрічці; години — у «Налаштуваннях». 0.15.6: шахед, БпЛА чи ракета в бік Полонного чи Шепетівки — одразу голосом (з каналів моніторингу Telegram); з 6:00 до 7:30 сповіщення стрічки без звуку."
 }
