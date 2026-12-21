@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 06:10",
+ "updated": "2026-12-21 20:20",
  "days": {
   "2026-12-05": {
    "thoughts": [
@@ -1163,6 +1163,66 @@
    ],
    "videos": [
     {
+     "t": "Що буде в останні дні? Пророчі об'явлення останнього часу, урок 12",
+     "url": "https://www.youtube.com/watch?v=MJ-CyAG9Cf0",
+     "src": "НАДІЯ | Нове життя",
+     "lang": "uk"
+    },
+    {
+     "t": "Дар пророцтва: навіщо він буде потрібен в останній час?",
+     "url": "https://www.youtube.com/watch?v=8HXb1gYGC2A",
+     "src": "Церква АСД \"Жива Надія\"",
+     "lang": "uk"
+    },
+    {
+     "t": "Суботня школа жестовою мовою. Урок 12. Пророчі об'явлення останнього часу",
+     "url": "https://www.youtube.com/watch?v=qBhwf68IrjU",
+     "src": "Видео на Русском Жестовом Языке",
+     "lang": "ru"
+    },
+    {
+     "t": "Розбір уроку для вчителів, урок 12 «Пророчі об'явлення останнього часу»",
+     "url": "https://www.youtube.com/watch?v=dRyVkBW25_8",
+     "src": "Мосадвент ",
+     "lang": "ru"
+    },
+    {
+     "t": "Суботня школа — Пророчі об'явлення останнього часу (квартал 4, урок 12)",
+     "url": "https://www.youtube.com/watch?v=bfFDLMokSro",
+     "src": "Центр духовного возрождения, Los Angeles",
+     "lang": "ru"
+    },
+    {
+     "t": "Суботня школа №12. Тема: «Пророчі об'явлення останнього часу»",
+     "url": "https://www.youtube.com/watch?v=INdp0W0GD44",
+     "src": "Адвентисты Таганрога",
+     "lang": "ru"
+    },
+    {
+     "t": "Урок 12. Пророчі об'явлення останнього часу / Вивчаємо Біблію з Віталієм",
+     "url": "https://www.youtube.com/watch?v=onHMjReju7Y",
+     "src": "Центр духовного просвещения",
+     "lang": "ru"
+    },
+    {
+     "t": "#12 Пророчі об'явлення останнього часу | Дар пророцтва",
+     "url": "https://www.youtube.com/watch?v=VUOOBKZ6pd8",
+     "src": "Hope Moldova",
+     "lang": "ru"
+    },
+    {
+     "t": "12. Біблія передбачила появу пророків в останні дні!",
+     "url": "https://www.youtube.com/watch?v=U4BNS9kJ_DA",
+     "src": "Alexander Bolotnikov",
+     "lang": "ru"
+    },
+    {
+     "t": "Урок 12. IV квартал 2026 року",
+     "url": "https://www.youtube.com/watch?v=VIBJsTl0gFQ",
+     "src": "Александр Серков",
+     "lang": "ru"
+    },
+    {
      "t": "Пророцтво Йоіла і дар пророцтва в останній час",
      "url": "https://t.me/shabbat_asd/12636",
      "src": "Telegram «Суботня школа АСД»",
@@ -1231,71 +1291,7 @@
      "src": "Telegram «Суботня школа АСД»",
      "dur": "40 хв",
      "lang": "uk"
-    }
-   ]
-  },
-  "2027-01/12": {
-   "thoughts": [],
-   "videos": [
-    {
-     "t": "Що буде в останні дні? Пророчі об'явлення останнього часу, урок 12",
-     "url": "https://www.youtube.com/watch?v=MJ-CyAG9Cf0",
-     "src": "НАДІЯ | Нове життя",
-     "lang": "uk"
     },
-    {
-     "t": "Суботня школа жестовою мовою. Урок 12. Пророчі об'явлення останнього часу",
-     "url": "https://www.youtube.com/watch?v=qBhwf68IrjU",
-     "src": "Видео на Русском Жестовом Языке",
-     "lang": "ru"
-    },
-    {
-     "t": "Розбір уроку для вчителів, урок 12 «Пророчі об'явлення останнього часу»",
-     "url": "https://www.youtube.com/watch?v=dRyVkBW25_8",
-     "src": "Мосадвент ",
-     "lang": "ru"
-    },
-    {
-     "t": "Суботня школа — Пророчі об'явлення останнього часу (квартал 4, урок 12)",
-     "url": "https://www.youtube.com/watch?v=bfFDLMokSro",
-     "src": "Центр духовного возрождения, Los Angeles",
-     "lang": "ru"
-    },
-    {
-     "t": "Суботня школа №12. Тема: «Пророчі об'явлення останнього часу»",
-     "url": "https://www.youtube.com/watch?v=INdp0W0GD44",
-     "src": "Адвентисты Таганрога",
-     "lang": "ru"
-    },
-    {
-     "t": "Урок 12. Пророчі об'явлення останнього часу / Вивчаємо Біблію з Віталієм",
-     "url": "https://www.youtube.com/watch?v=onHMjReju7Y",
-     "src": "Центр духовного просвещения",
-     "lang": "ru"
-    },
-    {
-     "t": "#12 Пророчі об'явлення останнього часу | Дар пророцтва",
-     "url": "https://www.youtube.com/watch?v=VUOOBKZ6pd8",
-     "src": "Hope Moldova",
-     "lang": "ru"
-    },
-    {
-     "t": "12. Біблія передбачила появу пророків в останні дні!",
-     "url": "https://www.youtube.com/watch?v=U4BNS9kJ_DA",
-     "src": "Alexander Bolotnikov",
-     "lang": "ru"
-    },
-    {
-     "t": "Урок 12. IV квартал 2026 року",
-     "url": "https://www.youtube.com/watch?v=VIBJsTl0gFQ",
-     "src": "Александр Серков",
-     "lang": "ru"
-    }
-   ]
-  },
-  "2027-01/13": {
-   "thoughts": [],
-   "videos": [
     {
      "t": "Суботня школа. Урок 13. Благословення пророчого слова",
      "url": "https://www.youtube.com/watch?v=dTh-FpCvZD4",
@@ -1312,136 +1308,6 @@
   }
  },
  "commentaries": [
-  {
-   "id": "yt-onHMjReju7Y",
-   "lesson": "2027-01/12",
-   "date": "2026-12-15",
-   "kind": "youtube",
-   "title": "Урок 12. Пророчі об'явлення останнього часу / Вивчаємо Біблію з Віталієм",
-   "author": "Центр духовного просвещения",
-   "lang": "ru",
-   "link": "https://www.youtube.com/watch?v=onHMjReju7Y"
-  },
-  {
-   "id": "yt-VUOOBKZ6pd8",
-   "lesson": "2027-01/12",
-   "date": "2026-12-15",
-   "kind": "youtube",
-   "title": "#12 Пророчі об'явлення останнього часу | Дар пророцтва",
-   "author": "Hope Moldova",
-   "lang": "ru",
-   "link": "https://www.youtube.com/watch?v=VUOOBKZ6pd8"
-  },
-  {
-   "id": "yt-U4BNS9kJ_DA",
-   "lesson": "2027-01/12",
-   "date": "2026-12-15",
-   "kind": "youtube",
-   "title": "12. Біблія передбачила появу пророків в останні дні!",
-   "author": "Alexander Bolotnikov",
-   "lang": "ru",
-   "link": "https://www.youtube.com/watch?v=U4BNS9kJ_DA"
-  },
-  {
-   "id": "yt-VIBJsTl0gFQ",
-   "lesson": "2027-01/12",
-   "date": "2026-12-15",
-   "kind": "youtube",
-   "title": "Урок 12. IV квартал 2026 року",
-   "author": "Александр Серков",
-   "lang": "ru",
-   "link": "https://www.youtube.com/watch?v=VIBJsTl0gFQ"
-  },
-  {
-   "id": "yt-WxWoF4J-hhs",
-   "lesson": "2027-01/12",
-   "date": "2026-12-15",
-   "kind": "youtube",
-   "title": "Урок 12, 15.12 — Дари Духа | Суботня школа день за днем",
-   "author": "LEVITadvice",
-   "lang": "ru",
-   "link": "https://www.youtube.com/watch?v=WxWoF4J-hhs"
-  },
-  {
-   "id": "yt-MJ-CyAG9Cf0",
-   "lesson": "2027-01/12",
-   "date": "2026-12-16",
-   "kind": "youtube",
-   "title": "Що буде в останні дні? Пророчі об'явлення останнього часу, урок 12",
-   "author": "НАДІЯ | Нове життя",
-   "lang": "uk",
-   "link": "https://www.youtube.com/watch?v=MJ-CyAG9Cf0"
-  },
-  {
-   "id": "yt-dRyVkBW25_8",
-   "lesson": "2027-01/12",
-   "date": "2026-12-16",
-   "kind": "youtube",
-   "title": "Розбір уроку для вчителів, урок 12 «Пророчі об'явлення останнього часу»",
-   "author": "Мосадвент ",
-   "lang": "ru",
-   "link": "https://www.youtube.com/watch?v=dRyVkBW25_8"
-  },
-  {
-   "id": "yt-bfFDLMokSro",
-   "lesson": "2027-01/12",
-   "date": "2026-12-16",
-   "kind": "youtube",
-   "title": "Суботня школа — Пророчі об'явлення останнього часу (квартал 4, урок 12)",
-   "author": "Центр духовного возрождения, Los Angeles",
-   "lang": "ru",
-   "link": "https://www.youtube.com/watch?v=bfFDLMokSro"
-  },
-  {
-   "id": "yt-INdp0W0GD44",
-   "lesson": "2027-01/12",
-   "date": "2026-12-16",
-   "kind": "youtube",
-   "title": "Суботня школа №12. Тема: «Пророчі об'явлення останнього часу»",
-   "author": "Адвентисты Таганрога",
-   "lang": "ru",
-   "link": "https://www.youtube.com/watch?v=INdp0W0GD44"
-  },
-  {
-   "id": "yt-xYLNfk-CJlE",
-   "lesson": "2027-01/12",
-   "date": "2026-12-16",
-   "kind": "youtube",
-   "title": "Урок 12, 16.12 — Останок наприкінці часу | Суботня школа день за днем",
-   "author": "LEVITadvice",
-   "lang": "ru",
-   "link": "https://www.youtube.com/watch?v=xYLNfk-CJlE"
-  },
-  {
-   "id": "yt-qBhwf68IrjU",
-   "lesson": "2027-01/12",
-   "date": "2026-12-17",
-   "kind": "youtube",
-   "title": "Суботня школа жестовою мовою. Урок 12. Пророчі об'явлення останнього часу",
-   "author": "Видео на Русском Жестовом Языке",
-   "lang": "ru",
-   "link": "https://www.youtube.com/watch?v=qBhwf68IrjU"
-  },
-  {
-   "id": "yt-u7YhoWXy658",
-   "lesson": "2027-01/12",
-   "date": "2026-12-17",
-   "kind": "youtube",
-   "title": "Урок 12, 17.12 — Сучасні прояви дару пророцтва | Суботня школа день за днем",
-   "author": "LEVITadvice",
-   "lang": "ru",
-   "link": "https://www.youtube.com/watch?v=u7YhoWXy658"
-  },
-  {
-   "id": "yt-30jQyngaJII",
-   "lesson": "2027-01/12",
-   "date": "2026-12-18",
-   "kind": "youtube",
-   "title": "Урок 12, 18.12 — Усе заради місії | Суботня школа день за днем",
-   "author": "LEVITadvice",
-   "lang": "ru",
-   "link": "https://www.youtube.com/watch?v=30jQyngaJII"
-  },
   {
    "id": "12665",
    "lesson": "2026-04/13",
@@ -3724,6 +3590,146 @@
     "Об. 19:10",
     "1 Сол. 5:19–21"
    ]
+  },
+  {
+   "id": "yt-8HXb1gYGC2A",
+   "lesson": "2026-04/12",
+   "date": "2026-12-15",
+   "kind": "youtube",
+   "title": "Дар пророцтва: навіщо він буде потрібен в останній час?",
+   "author": "Церква АСД \"Жива Надія\"",
+   "lang": "uk",
+   "link": "https://www.youtube.com/watch?v=8HXb1gYGC2A"
+  },
+  {
+   "id": "yt-onHMjReju7Y",
+   "lesson": "2026-04/12",
+   "date": "2026-12-15",
+   "kind": "youtube",
+   "title": "Урок 12. Пророчі об'явлення останнього часу / Вивчаємо Біблію з Віталієм",
+   "author": "Центр духовного просвещения",
+   "lang": "ru",
+   "link": "https://www.youtube.com/watch?v=onHMjReju7Y"
+  },
+  {
+   "id": "yt-VUOOBKZ6pd8",
+   "lesson": "2026-04/12",
+   "date": "2026-12-15",
+   "kind": "youtube",
+   "title": "#12 Пророчі об'явлення останнього часу | Дар пророцтва",
+   "author": "Hope Moldova",
+   "lang": "ru",
+   "link": "https://www.youtube.com/watch?v=VUOOBKZ6pd8"
+  },
+  {
+   "id": "yt-U4BNS9kJ_DA",
+   "lesson": "2026-04/12",
+   "date": "2026-12-15",
+   "kind": "youtube",
+   "title": "12. Біблія передбачила появу пророків в останні дні!",
+   "author": "Alexander Bolotnikov",
+   "lang": "ru",
+   "link": "https://www.youtube.com/watch?v=U4BNS9kJ_DA"
+  },
+  {
+   "id": "yt-VIBJsTl0gFQ",
+   "lesson": "2026-04/12",
+   "date": "2026-12-15",
+   "kind": "youtube",
+   "title": "Урок 12. IV квартал 2026 року",
+   "author": "Александр Серков",
+   "lang": "ru",
+   "link": "https://www.youtube.com/watch?v=VIBJsTl0gFQ"
+  },
+  {
+   "id": "yt-WxWoF4J-hhs",
+   "lesson": "2026-04/12",
+   "date": "2026-12-15",
+   "kind": "youtube",
+   "title": "Урок 12, 15.12 — Дари Духа | Суботня школа день за днем",
+   "author": "LEVITadvice",
+   "lang": "ru",
+   "link": "https://www.youtube.com/watch?v=WxWoF4J-hhs"
+  },
+  {
+   "id": "yt-MJ-CyAG9Cf0",
+   "lesson": "2026-04/12",
+   "date": "2026-12-16",
+   "kind": "youtube",
+   "title": "Що буде в останні дні? Пророчі об'явлення останнього часу, урок 12",
+   "author": "НАДІЯ | Нове життя",
+   "lang": "uk",
+   "link": "https://www.youtube.com/watch?v=MJ-CyAG9Cf0"
+  },
+  {
+   "id": "yt-dRyVkBW25_8",
+   "lesson": "2026-04/12",
+   "date": "2026-12-16",
+   "kind": "youtube",
+   "title": "Розбір уроку для вчителів, урок 12 «Пророчі об'явлення останнього часу»",
+   "author": "Мосадвент ",
+   "lang": "ru",
+   "link": "https://www.youtube.com/watch?v=dRyVkBW25_8"
+  },
+  {
+   "id": "yt-bfFDLMokSro",
+   "lesson": "2026-04/12",
+   "date": "2026-12-16",
+   "kind": "youtube",
+   "title": "Суботня школа — Пророчі об'явлення останнього часу (квартал 4, урок 12)",
+   "author": "Центр духовного возрождения, Los Angeles",
+   "lang": "ru",
+   "link": "https://www.youtube.com/watch?v=bfFDLMokSro"
+  },
+  {
+   "id": "yt-INdp0W0GD44",
+   "lesson": "2026-04/12",
+   "date": "2026-12-16",
+   "kind": "youtube",
+   "title": "Суботня школа №12. Тема: «Пророчі об'явлення останнього часу»",
+   "author": "Адвентисты Таганрога",
+   "lang": "ru",
+   "link": "https://www.youtube.com/watch?v=INdp0W0GD44"
+  },
+  {
+   "id": "yt-xYLNfk-CJlE",
+   "lesson": "2026-04/12",
+   "date": "2026-12-16",
+   "kind": "youtube",
+   "title": "Урок 12, 16.12 — Останок наприкінці часу | Суботня школа день за днем",
+   "author": "LEVITadvice",
+   "lang": "ru",
+   "link": "https://www.youtube.com/watch?v=xYLNfk-CJlE"
+  },
+  {
+   "id": "yt-qBhwf68IrjU",
+   "lesson": "2026-04/12",
+   "date": "2026-12-17",
+   "kind": "youtube",
+   "title": "Суботня школа жестовою мовою. Урок 12. Пророчі об'явлення останнього часу",
+   "author": "Видео на Русском Жестовом Языке",
+   "lang": "ru",
+   "link": "https://www.youtube.com/watch?v=qBhwf68IrjU"
+  },
+  {
+   "id": "yt-u7YhoWXy658",
+   "lesson": "2026-04/12",
+   "date": "2026-12-17",
+   "kind": "youtube",
+   "title": "Урок 12, 17.12 — Сучасні прояви дару пророцтва | Суботня школа день за днем",
+   "author": "LEVITadvice",
+   "lang": "ru",
+   "link": "https://www.youtube.com/watch?v=u7YhoWXy658"
+  },
+  {
+   "id": "yt-30jQyngaJII",
+   "lesson": "2026-04/12",
+   "date": "2026-12-18",
+   "kind": "youtube",
+   "title": "Урок 12, 18.12 — Усе заради місії | Суботня школа день за днем",
+   "author": "LEVITadvice",
+   "lang": "ru",
+   "link": "https://www.youtube.com/watch?v=30jQyngaJII"
   },
   {
    "id": "12593",
