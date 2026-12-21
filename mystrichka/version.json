@@ -1,6 +1,6 @@
 {
-  "versionCode": 38,
-  "versionName": "0.15.5",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/mystrichka-v0.15.5/MoyaStrichka-0.15.5.apk",
-  "notes": "Новий блок «👨‍👩‍👧 Родина»: повідомлення рідних (дружина, теща, тато… з Telegram, Viber, SMS і події «Родини») звучать уголос одразу й лишаються в стрічці, навіть коли зникли зі шторки. Інших рідних можна дописати в «Налаштуваннях». Повідомлення, що чекають вашої дії (підтвердити платіж, код), тепер лишаються в шторці й звучать уголос."
+  "versionCode": 39,
+  "versionName": "0.15.6",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/mystrichka-v0.15.6/MoyaStrichka-0.15.6.apk",
+  "notes": "0.15.6: шахед, БпЛА чи ракета в бік Полонного чи Шепетівки — одразу голосом, і вночі (з каналів моніторингу Telegram; міста й перемикач — у «Налаштуваннях»). З 6:00 до 7:30 сповіщення стрічки без звуку; родина, «потрібна дія» і відключення звучать одразу."
 }
