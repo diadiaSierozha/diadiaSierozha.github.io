@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "0.5.7",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/spravy-v0.5.7/Spravy-0.5.7.apk",
-  "notes": "Для «Мого розкладу»: нагадування на сьогодні тепер видно в розкладі на своєму часі. Більше нічого не змінилось."
+  "versionCode": 15,
+  "versionName": "0.6",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/spravy-v0.6/Spravy-0.6.apk",
+  "notes": "Справи переїхали в «Мій розклад» 0.12. Коли він стоїть, цей додаток мовчить (без дубльованих нагадувань) і відкриває «Мій розклад». Дані ті самі. Видалити «Справи» можна, коли переконаєтесь, що все гаразд."
 }
