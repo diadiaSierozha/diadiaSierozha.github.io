@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T04:16+00:00",
+"updated": "2026-12-21T10:17+00:00",
 "sources": [
 {
 "id": "shabbat_asd",
@@ -35,6 +35,110 @@
 }
 ],
 "items": [
+{
+"k": "tg",
+"id": "shabbat_asd_12689",
+"t": "Відео з каналу «Суботня школа АСД»",
+"desc": "",
+"src": "shabbat_asd",
+"srcName": "Суботня школа АСД",
+"date": "2026-12-21T08:41+00:00",
+"post": "https://t.me/shabbat_asd/12689",
+"thumb": "https://cdn4.telesco.pe/file/Ed980i-TQg6fWlpNdZBPmzvztoomzaJyvfk-U0YPlQB5SYwi_4JXs-AoE4PW3QbZTiYtUiIEML1LXBQ1jzPR3uVYw2XPjwKmPkoLcI7BdfVU5zOOxWQXtqPy6TuNKUY1nm_VssT1JrEdOOl8GucU5rwdqj55ZKUPEIOON5A-UoG37Hvputg7bnFckD2rCT-QMqIul6wu0lQrurQH-fSoCYDRJLWBCWpFUHHGh5VZUgqNu2uo6nW8loufVPxiDxb9BEkkudhHM43DCidyJSdOxO6yYjASo28Ub9q5JfRUTgGMrTCu-ahtg5Eyw5zuB_nH9bwTWuNhXAC5zPeoExX-GQ",
+"dur": "16:33"
+},
+{
+"k": "tg",
+"id": "shabbat_asd_12687",
+"t": "Відео з каналу «Суботня школа АСД»",
+"desc": "",
+"src": "shabbat_asd",
+"srcName": "Суботня школа АСД",
+"date": "2026-12-21T08:40+00:00",
+"post": "https://t.me/shabbat_asd/12687",
+"thumb": "https://cdn4.telesco.pe/file/KEeb8KF7Cr_jjwtujVvxSamzJSjP6v6u0hgz__W47yhUCijHZVsp8k8-WB1Ckm9uzRtfzyu4yNh9VEu2hk_FydHBY-wdkED6zkKHncJ-60iOoE8qLBt9GHMvISComLJ46rTsNKCIEFMKHAL0HNLga-Pxs1sVBN0ZHeUdtZMOswyh2oHg2JwbJS1lRxZxf8PYJtxvfNBDLsk9H3uP06xwFRyPsPmQASpnMFwhACb7NOZRF-cDSttb91hwURke0uwz0lvf_Xmp5rUscQI7A32E-be8wST1lUTZpqQxAbQ15hWVAzPGCUbAshAs1zfATnajMpvCXZJcoSzI7eyJz_JTPQ",
+"dur": "1:05:51"
+},
+{
+"k": "tg",
+"id": "shabbat_asd_12688",
+"t": "Відео з каналу «Суботня школа АСД»",
+"desc": "",
+"src": "shabbat_asd",
+"srcName": "Суботня школа АСД",
+"date": "2026-12-21T08:40+00:00",
+"post": "https://t.me/shabbat_asd/12688",
+"thumb": "https://cdn4.telesco.pe/file/isnRba8a-f_8E2I7DLn57cqf7FfZlJLWELeDJZITEy13LclEINidgojjJxtg4Lxo47bU0eOlcHtxYPa1GYGpkEcvLX_yb2MGYiREMN5mnuLCo9xfGWdzgml9Aya6FKC4NKfFSZoqQeP-kZIm_fAKwhwrgeDVwNllFyVUUdeKE_pQ_Fyt7Ivnh_67fWQVKNYwEK7O-_snBYKQ6iG4TZ8LopuFGuQdkvnHx28ni9xAHH3Bln2dleF6lsZZqBQ2MXz4VXiMqCxUKS4pnKlGzTmM-BwRekRso6NGBmEO6giPcVgVgyhB3XPMAQtPrIpGyZMDtGXRbKdEeGA_veUesqegmA",
+"dur": "11:28"
+},
+{
+"k": "tg",
+"id": "shabbat_asd_12686",
+"t": "Відео з каналу «Суботня школа АСД»",
+"desc": "",
+"src": "shabbat_asd",
+"srcName": "Суботня школа АСД",
+"date": "2026-12-21T08:38+00:00",
+"post": "https://t.me/shabbat_asd/12686",
+"thumb": "https://cdn4.telesco.pe/file/KeFaw9W_9-GmeOSfwnsFEJou1AXHIO4VMMxHI0OTJdN2i5X5hAMeb0xEKfWspwEMxuaYOfPU-uYOguj4UWacHSLAe0bIKC3Moq_MZHDgKPhbZxC6S6rfL8a9mpPwKgXS-XYFFVBQMkcdFVnzgGr2Q2W-gSzRKb6OHy1REbnsoaCRHU93amn2pJXGPdhd-spQumc7a5TlcLYWA6rSkjpR3SlMcgpT9fsSz-VpcQeFhJBXF8m3cIHvCRYYNXYiL-sAIxkm2kBMGrq7LvszNTof0O0jv1oTtWrhzSokCscJp0H0VE4hvBSqLv0v6vLKhwKpC0WWXPi7A9xKuQLriDLeUg",
+"dur": "59:16"
+},
+{
+"k": "tg",
+"id": "shabbat_asd_12685",
+"t": "Відео з каналу «Суботня школа АСД»",
+"desc": "",
+"src": "shabbat_asd",
+"srcName": "Суботня школа АСД",
+"date": "2026-12-21T08:37+00:00",
+"post": "https://t.me/shabbat_asd/12685",
+"thumb": "https://cdn4.telesco.pe/file/YdSG1hMJmKXKWYmEL-lb7bfDIWOv9EeTJnaQPIhAHvIE5aHxekEKwZHKl0sifPE8wXFDhVlUAWf9NyxaAeB4u_C5w49n0hq-UWtGHhC7DRJtEz61AlImdk5biiIvCxU0DQ3BCuGdoycHfeLsvlsefovtJk1aXtlI0r89QXjCJtK8jNLmWoBxBq2vyTnYVwu_D9HiGRipWcnDvZn6WeNvAKYp5JJtF3b7-ItgfeyIIcTaHDOx-rcJNJFuPvGG49tfNrGzI7Cw4L7d7P1_5zJw1cG6WOX8kLfA3KtCL64hdQWBIT3u7VQoGR6KmdIwq_RW6ZfdJCIOudvzOD2HhWrEBw",
+"dur": "8:54"
+},
+{
+"k": "yt",
+"id": "7UGn2fobAPY",
+"t": "“Благословения пророческого слова” Урок № 13 Субботняя школа с Алехандро Буйоном",
+"desc": "https://youtu.be/7UGn2fobAPY?si=D0opnntsm4AlYyhA",
+"src": "shabbat_asd",
+"srcName": "Суботня школа АСД",
+"date": "2026-12-21T08:25+00:00",
+"post": "https://t.me/shabbat_asd/12684",
+"ch": "ВМЕСТЕ +"
+},
+{
+"k": "yt",
+"id": "FS9qIP_2yEk",
+"t": "Bendiciones De La Palabra Profética - Lección 13 - Alejandro Bullón",
+"desc": "https://youtu.be/7UGn2fobAPY?si=D0opnntsm4AlYyhA",
+"src": "shabbat_asd",
+"srcName": "Суботня школа АСД",
+"date": "2026-12-21T08:25+00:00",
+"post": "https://t.me/shabbat_asd/12684",
+"ch": "Alejandro Bullon"
+},
+{
+"k": "yt",
+"id": "yXbZzf3wDVg",
+"t": "Урок 13 Благословения пророческого слова | Субботняя школа с автором пособия",
+"desc": "https://youtu.be/yXbZzf3wDVg?si=qm7OtGaI0ZXYcH3s",
+"src": "shabbat_asd",
+"srcName": "Суботня школа АСД",
+"date": "2026-12-21T08:24+00:00",
+"post": "https://t.me/shabbat_asd/12683",
+"ch": "Надежда в Беларуси"
+},
+{
+"k": "yt",
+"id": "HO2pKDnO9QE",
+"t": "Благословения пророческого слова | Марк Финли | Урок 13 | 4 кв. 2026",
+"desc": "https://youtu.be/HO2pKDnO9QE?si=g3zIFPYS5csfWkNm",
+"src": "shabbat_asd",
+"srcName": "Суботня школа АСД",
+"date": "2026-12-21T08:23+00:00",
+"post": "https://t.me/shabbat_asd/12682",
+"ch": "Надежда в Беларуси"
+},
 {
 "k": "yt",
 "id": "kLmReJnaC1w",
