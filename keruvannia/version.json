@@ -1,6 +1,6 @@
 {
-  "versionCode": 39,
-  "versionName": "0.16.15",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/keruvannia-v0.16.15/Keruvannia-0.16.15.apk",
-  "notes": "Голосом з числом: «я зробив 20 присідань», «зробив 15 віджимань», «постояв у планці 60 секунд» — «Мій рух» записує саме стільки (раніше — сьогоднішню ціль). Спільні команди тепер можуть брати число з фрази."
+  "versionCode": 40,
+  "versionName": "0.16.16",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/keruvannia-v0.16.16/Keruvannia-0.16.16.apk",
+  "notes": "Голосом відкриваються будь-які програми: «відкрий ютуб», «увімкни телеграм», «запусти вайбер», «відкрий мені ютуб будь ласка». Якщо програма не відкривається — дайте «Керуванню» дозвіл «Поверх інших програм»."
 }
