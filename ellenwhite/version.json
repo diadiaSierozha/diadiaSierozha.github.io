@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "0.4",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/ellenwhite-v0.4/EllenWhite-0.4.apk",
-  "notes": "Кнопка «Відкрити у Facebook» тепер відкриває сам додаток Facebook (без нього — браузер). Замість «0 реакцій» додаток чесно пише, що лайки й коментарі з'являться після дозволу Facebook."
+  "versionCode": 5,
+  "versionName": "0.5",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/ellenwhite-v0.5/EllenWhite-0.5.apk",
+  "notes": "Публікуєте самі: «✅ Погодити» — допис прийде в Telegram у свій час. Коли час настав — «🖼 Зберегти картку», «📋 Копіювати текст» і «✅ Я опублікував» (можна вставити посилання)."
 }
