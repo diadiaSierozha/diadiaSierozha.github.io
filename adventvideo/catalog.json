@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T10:06+00:00",
+"updated": "2026-12-22T13:24+00:00",
 "sources": [
 {
 "id": "shabbat_asd",
@@ -35,6 +35,66 @@
 }
 ],
 "items": [
+{
+"k": "tg",
+"id": "adventistpastor_2212",
+"t": "Царь в 8 лет: мальчик, который нашёл потерянную Библию и изменил страну | История царя Иосии",
+"desc": "Царь в 8 лет: мальчик, который нашёл потерянную Библию и изменил страну | История царя Иосии",
+"src": "adventistpastor",
+"srcName": "Адвентистський пастор",
+"date": "2026-12-22T12:25+00:00",
+"post": "https://t.me/adventistpastor/2212",
+"thumb": "https://cdn4.telesco.pe/file/VF6Qi_6wUupr4CZUlU86lRe2E18V2u_MXdB_SKf-K9nXTQXtY22QIZh2NcqhwCdPpbHXGL3c0n8X_Ng1YQYOdnyFk583P2xAWXtVrlXDSMJR9_I0VA8ShRlTDFqNb2i8eRJ2gavu17Ypnd5GD6vcLKZJh7IeeeuBCEtfUi8OSQrmj0yHzh54SPO_qivm2ZNMk6vxccnHj2it4oQUipNWbSxkLVEdNm42bQ9_CeDBaig-z9GIcSvRHx8YNA8UaDFWAyxeaqw9esHA8-ZX5XC-75oroEbjmeHMtp38wWVRER2jZ-Q567b-s8uwOmUYl5AF_tIaYwUrIA01XWtswNu57w",
+"dur": "14:41"
+},
+{
+"k": "tg",
+"id": "shabbat_asd_12702",
+"t": "Відео з каналу «Суботня школа АСД»",
+"desc": "",
+"src": "shabbat_asd",
+"srcName": "Суботня школа АСД",
+"date": "2026-12-22T10:18+00:00",
+"post": "https://t.me/shabbat_asd/12702",
+"thumb": "https://cdn4.telesco.pe/file/Pr_9R3PFyrVCUSGOMq-ERfFSt7sk1jzdp5yslQIBSW3Wy9az71uL5kOwNBwqaqp1XWRrotLqn_lXAvrTPz8QiFzst5B-6lneD6Jl8Z4EPvTYTUndB3e95ec3tLV5CVSr9SU5R0jvsa-T1KHeCe6CvcrCCyRNIDWxOjVBw3N9w9ecrlv2hbn4SY37bw9HjQ2-q2eU8QL1XKer5zo4g8Xew2aZyBzgN5RMLPMMUDyiypcqnL_CCbv0suN3VohvAbRKW39KhKvsPQSCgGLLNVBfK56fMLm0e4gBst3GPrfk6LunyKGHd3akU8muC-K6g4Sgy1eUQ6jPdKp3XHCn8gWZAw",
+"dur": "13:36"
+},
+{
+"k": "tg",
+"id": "shabbat_asd_12700",
+"t": "Відео з каналу «Суботня школа АСД»",
+"desc": "",
+"src": "shabbat_asd",
+"srcName": "Суботня школа АСД",
+"date": "2026-12-22T10:17+00:00",
+"post": "https://t.me/shabbat_asd/12700",
+"thumb": "https://cdn4.telesco.pe/file/oThvYCwqHJURL2huogRZHt-0pEe19rIT5UT5jV3Wl8GeJHSuu_MlZ43Z84Ro3cNzqH_YX8WmhhDTGj5h-d7kCBKt8v1osiKkxTHq0kMOJ0uP2l2CQTe6rDKC0xsaIiJVmyG_IPoKY_zO0Rna7FNkl9N6vCfmB-cA67tyC5blMNiCGWp7MvM0rTLHzocSAmT3SiTFpaOD1AF2hCP1Gv19ohQgTnGiMkWsItg_hooEVyfqPf2bJGN2rzRKdg4VyefrDKOtPG3bz3z1deq6Nr2pU6cv0MTl--G5zxkY2wDi2nJjywI7-wVaipQefFoNiLKt7dZ3Hw5f2hhySO9bFZyIQw",
+"dur": "45:59"
+},
+{
+"k": "tg",
+"id": "shabbat_asd_12701",
+"t": "Відео з каналу «Суботня школа АСД»",
+"desc": "",
+"src": "shabbat_asd",
+"srcName": "Суботня школа АСД",
+"date": "2026-12-22T10:17+00:00",
+"post": "https://t.me/shabbat_asd/12701",
+"thumb": "https://cdn4.telesco.pe/file/amCsv-U9DQeE6FoHs2tidG92AnGS5x1og6XQSWAYNgsT6f6aagGMcEHS_mDLl-WK4zTZtoTbAFdw3FZ715ByB5mJOyNlA_Vbm6rfOdL07zNfdZloraZyEIitZS9R7bhYvFxRBdpkmsBPTXIL-S_GvWrya3a7mDNTWlGlb-epFCNZCXQB368eOXEC7g64LkCpP065W-WOxn-CnldiIrvxTLxotvO8RI8EgNtpbS4_ePmFaFnSksVqNL3bNXl9e12-orE3e4AY7lL4i8_UGLw1JyuYifOhdaXDtyhK3_rHXwd2AZYBsJ2bW7-Wm2HdwhyIi0sJN1dR1p1QJK-NzOqjxQ",
+"dur": "22:09"
+},
+{
+"k": "tg",
+"id": "shabbat_asd_12699",
+"t": "Відео з каналу «Суботня школа АСД»",
+"desc": "",
+"src": "shabbat_asd",
+"srcName": "Суботня школа АСД",
+"date": "2026-12-22T10:15+00:00",
+"post": "https://t.me/shabbat_asd/12699",
+"thumb": "https://cdn4.telesco.pe/file/Hd1Vob41dEtg3Lf9QZtolyrdrFieqtrUe6ZMa5k5RmMsaF7HgT_3O3TkuGw0EAdfGVb2VKPWWz1J56SjqxcMvTxghX902XUU3QBvl_gqjQOAimyr8QaeeuGmSUCw2Ytlr7Z8k255VkeacyXBxkPtueibvj-EnULc13RR-sxlCC2BSVpZ8uNKvQ3raOUhaDh7tAvbv8klpjHpBR1O2UmImf359LhMce9wzQMVxb0iFqhPZIqHl2nUpfvvYURc_YOseaTvNoUWi_mUqNEJtZknPMTUaJ0XAkarVsUgc83WPqILp6VSvdfv89GYLoXw2K1-getaPK1vZJ0t5IwevRmf2Q",
+"dur": "33:05"
+},
 {
 "k": "yt",
 "id": "PJWN9dudX3s",
