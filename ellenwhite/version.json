@@ -1,6 +1,6 @@
 {
-  "versionCode": 2,
-  "versionName": "0.2",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/ellenwhite-v0.2/EllenWhite-0.2.apk",
-  "notes": "Новий сучасний вигляд, як у «Моєму розкладі»: темна тема, пастельні плитки з кольором і значком рубрики, дописи згруповано за днями, великі плитки-підсумки й кнопка «Перевіряти по одному», великі кнопки «Публікувати / Змінити / Не треба»."
+  "versionCode": 3,
+  "versionName": "0.3",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/ellenwhite-v0.3/EllenWhite-0.3.apk",
+  "notes": "Великий шрифт: плитки вгорі й підписи нижнього меню більше не обрізаються. Прибрано жовту картку із застереженням Facebook — реакції тепер приходять окремим запитом на кожен допис. Кожна вкладка відкривається з початку списку."
 }
