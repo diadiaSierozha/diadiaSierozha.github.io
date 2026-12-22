@@ -1,6 +1,6 @@
 {
-  "versionCode": 1,
-  "versionName": "0.1",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/uroky-v0.1/BibliiniUroky-0.1.apk",
-  "notes": "Перша версія: перевірка й затвердження біблійних уроків Дружболандії, прогрес дітей, особисті посилання."
+  "versionCode": 2,
+  "versionName": "0.2",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/uroky-v0.2/BibliiniUroky-0.2.apk",
+  "notes": "Кнопка «Надіслати посилання» біля кожної дитини: готовий текст «Привіт, <ім'я>! Твій вхід до уроків…» у Viber чи Telegram."
 }
