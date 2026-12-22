@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "0.3",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/ellenwhite-v0.3/EllenWhite-0.3.apk",
-  "notes": "Великий шрифт: плитки вгорі й підписи нижнього меню більше не обрізаються. Прибрано жовту картку із застереженням Facebook — реакції тепер приходять окремим запитом на кожен допис. Кожна вкладка відкривається з початку списку."
+  "versionCode": 4,
+  "versionName": "0.4",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/ellenwhite-v0.4/EllenWhite-0.4.apk",
+  "notes": "Кнопка «Відкрити у Facebook» тепер відкриває сам додаток Facebook (без нього — браузер). Замість «0 реакцій» додаток чесно пише, що лайки й коментарі з'являться після дозволу Facebook."
 }
