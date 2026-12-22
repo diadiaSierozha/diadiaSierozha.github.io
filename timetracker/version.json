@@ -1,6 +1,6 @@
 {
-  "versionCode": 23,
-  "versionName": "0.17.5",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/timetracker-v0.17.5/TaimTreker-0.17.5.apk",
-  "notes": "Для «Мого розкладу»: тепер він бачить, з котрої до котрої ви насправді щось робили (записи за сьогодні). Більше нічого не змінилось."
+  "versionCode": 24,
+  "versionName": "0.17.6",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/timetracker-v0.17.6/TaimTreker-0.17.6.apk",
+  "notes": "Нове заняття «Зарядка» (💪, особисте, у звіт не йде). «Мій рух» 0.5 сам вмикає його, коли починаєте зарядку, і вимикає на «Готово» — Тайм-трекер при цьому не відкривається, а після зарядки продовжується те, що йшло до неї."
 }

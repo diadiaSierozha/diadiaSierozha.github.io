@@ -1,0 +1,765 @@
+{
+ "updated": "2026-12-22",
+ "items": [
+  {
+   "id": "d_revcrunch",
+   "emoji": "🔄",
+   "name": "Зворотні скручування",
+   "group": "Прес",
+   "kind": "REPS",
+   "base": 12,
+   "step": 1,
+   "min": 5,
+   "max": 40,
+   "sides": 1,
+   "hint": "Лягти на спину, руки вздовж тіла, коліна зігнуті й підняті. Підтягуйте коліна до грудей, відриваючи таз від підлоги, повільно повертайтеся. Поперек не відривайте різко.",
+   "why": "Нижній прес — доповнює звичайні скручування.",
+   "photos": [
+    "https://diadiasierozha.github.io/rukh/vpravy/revcrunch-0.jpg",
+    "https://diadiasierozha.github.io/rukh/vpravy/revcrunch-1.jpg"
+   ],
+   "source": "free-exercise-db (суспільне надбання)"
+  },
+  {
+   "id": "d_deadbug",
+   "emoji": "🐞",
+   "name": "Мертвий жук",
+   "group": "Прес і спина",
+   "kind": "REPS",
+   "base": 10,
+   "step": 1,
+   "min": 4,
+   "max": 30,
+   "sides": 1,
+   "hint": "Лягти на спину, руки вгору, ноги зігнуті під прямим кутом. Одночасно опускайте праву руку за голову й ліву ногу до підлоги, повертайтеся, потім навпаки — це один раз. Поперек весь час притиснутий.",
+   "why": "Тримає корпус і береже поперек — добре для тих, хто багато сидить за кермом.",
+   "photos": [
+    "https://diadiasierozha.github.io/rukh/vpravy/deadbug-0.jpg",
+    "https://diadiasierozha.github.io/rukh/vpravy/deadbug-1.jpg"
+   ],
+   "source": "free-exercise-db (суспільне надбання)"
+  },
+  {
+   "id": "d_oblique",
+   "emoji": "↪️",
+   "name": "Косі скручування",
+   "group": "Бокові м'язи преса",
+   "kind": "REPS",
+   "base": 12,
+   "step": 1,
+   "min": 5,
+   "max": 40,
+   "sides": 2,
+   "hint": "Лягти на спину, коліна зігнуті й покладені на один бік. Руки за головою. Піднімайте плечі вгору, як у звичайному скручуванні. Спершу на один бік, потім на другий.",
+   "why": "Бокові м'язи — талія й стійкий корпус.",
+   "photos": [
+    "https://diadiasierozha.github.io/rukh/vpravy/oblique-0.jpg",
+    "https://diadiasierozha.github.io/rukh/vpravy/oblique-1.jpg"
+   ],
+   "source": "free-exercise-db (суспільне надбання)"
+  },
+  {
+   "id": "d_russtwist",
+   "emoji": "🌀",
+   "name": "Російські скручування",
+   "group": "Бокові м'язи преса",
+   "kind": "REPS",
+   "base": 16,
+   "step": 2,
+   "min": 6,
+   "max": 60,
+   "sides": 1,
+   "hint": "Сісти, ноги зігнуті, п'яти на підлозі, корпус трохи відхилити назад. Руки разом перед грудьми. Повертайте корпус то вліво, то вправо — кожен поворот один раз. Спина рівна.",
+   "why": "Обертання корпусу — легше повертатися, коли здаєте назад у машині.",
+   "photos": [
+    "https://diadiasierozha.github.io/rukh/vpravy/russtwist-0.jpg",
+    "https://diadiasierozha.github.io/rukh/vpravy/russtwist-1.jpg"
+   ],
+   "source": "free-exercise-db (суспільне надбання)"
+  },
+  {
+   "id": "d_flutter",
+   "emoji": "✂️",
+   "name": "Ножиці",
+   "group": "Прес",
+   "kind": "SECONDS",
+   "base": 20,
+   "step": 5,
+   "min": 10,
+   "max": 90,
+   "sides": 1,
+   "hint": "Лягти на спину, долоні під сідниці. Прямі ноги трохи над підлогою, по черзі невисоко піднімайте й опускайте — як ножиці. Поперек притиснутий; важко — підніміть ноги вище.",
+   "why": "Нижній прес і витривалість.",
+   "photos": [
+    "https://diadiasierozha.github.io/rukh/vpravy/flutter-0.jpg",
+    "https://diadiasierozha.github.io/rukh/vpravy/flutter-1.jpg"
+   ],
+   "source": "free-exercise-db (суспільне надбання)"
+  },
+  {
+   "id": "d_climber",
+   "emoji": "⛰️",
+   "name": "Скелелаз",
+   "group": "Усе тіло",
+   "kind": "SECONDS",
+   "base": 20,
+   "step": 5,
+   "min": 10,
+   "max": 90,
+   "sides": 1,
+   "hint": "Упор на прямих руках, як для віджимання. По черзі підтягуйте коліна до грудей — швидко, як біг на місці. Таз не піднімайте високо.",
+   "why": "Розганяє серце — коротка кардіо-хвилинка вдома.",
+   "photos": [
+    "https://diadiasierozha.github.io/rukh/vpravy/climber-0.jpg",
+    "https://diadiasierozha.github.io/rukh/vpravy/climber-1.jpg"
+   ],
+   "source": "free-exercise-db (суспільне надбання)"
+  },
+  {
+   "id": "d_jackknife",
+   "emoji": "📐",
+   "name": "Складка",
+   "group": "Прес",
+   "kind": "REPS",
+   "base": 8,
+   "step": 1,
+   "min": 4,
+   "max": 30,
+   "sides": 1,
+   "hint": "Лягти на спину, руки за головою на підлозі, ноги прямі. Одночасно піднімайте прямі руки й ноги назустріч, торкніться гомілок і повільно опустіться.",
+   "why": "Увесь прес одразу.",
+   "photos": [
+    "https://diadiasierozha.github.io/rukh/vpravy/jackknife-0.jpg",
+    "https://diadiasierozha.github.io/rukh/vpravy/jackknife-1.jpg"
+   ],
+   "source": "free-exercise-db (суспільне надбання)"
+  },
+  {
+   "id": "d_kneepull",
+   "emoji": "🦵",
+   "name": "Підтягування колін лежачи",
+   "group": "Прес",
+   "kind": "REPS",
+   "base": 12,
+   "step": 1,
+   "min": 5,
+   "max": 40,
+   "sides": 1,
+   "hint": "Лягти на спину, руки вздовж тіла. Ноги трохи над підлогою. Підтягуйте коліна до грудей і випрямляйте ноги, не торкаючись підлоги.",
+   "why": "Нижній прес без навантаження на шию.",
+   "photos": [
+    "https://diadiasierozha.github.io/rukh/vpravy/kneepull-0.jpg",
+    "https://diadiasierozha.github.io/rukh/vpravy/kneepull-1.jpg"
+   ],
+   "source": "free-exercise-db (суспільне надбання)"
+  },
+  {
+   "id": "d_seattuck",
+   "emoji": "🪑",
+   "name": "Підтягування колін сидячи",
+   "group": "Прес",
+   "kind": "REPS",
+   "base": 12,
+   "step": 1,
+   "min": 5,
+   "max": 40,
+   "sides": 1,
+   "hint": "Сісти на край стільця чи підлогу, руками триматися ззаду, корпус трохи назад. Підтягуйте коліна до грудей і випрямляйте ноги вперед.",
+   "why": "Можна робити навіть на стільці — коли немає де лягти.",
+   "photos": [
+    "https://diadiasierozha.github.io/rukh/vpravy/seattuck-0.jpg",
+    "https://diadiasierozha.github.io/rukh/vpravy/seattuck-1.jpg"
+   ],
+   "source": "free-exercise-db (суспільне надбання)"
+  },
+  {
+   "id": "d_heeltouch",
+   "emoji": "👟",
+   "name": "Торкання п'ят",
+   "group": "Бокові м'язи преса",
+   "kind": "REPS",
+   "base": 20,
+   "step": 2,
+   "min": 8,
+   "max": 60,
+   "sides": 1,
+   "hint": "Лягти на спину, коліна зігнуті, плечі трохи підняті. Тягніться правою рукою до правої п'яти, потім лівою до лівої — кожне торкання один раз.",
+   "why": "Бокові м'язи, шия не напружується.",
+   "photos": [
+    "https://diadiasierozha.github.io/rukh/vpravy/heeltouch-0.jpg",
+    "https://diadiasierozha.github.io/rukh/vpravy/heeltouch-1.jpg"
+   ],
+   "source": "free-exercise-db (суспільне надбання)"
+  },
+  {
+   "id": "d_situp34",
+   "emoji": "🔼",
+   "name": "Підйом корпусу",
+   "group": "Прес",
+   "kind": "REPS",
+   "base": 10,
+   "step": 1,
+   "min": 4,
+   "max": 40,
+   "sides": 1,
+   "hint": "Лягти на спину, коліна зігнуті, стопи під чимось закріпити. Руки біля голови. Піднімайте корпус до колін і опускайтеся лише на три чверті — не лягаючи повністю.",
+   "why": "Сильний прес і витривалість.",
+   "photos": [
+    "https://diadiasierozha.github.io/rukh/vpravy/situp34-0.jpg",
+    "https://diadiasierozha.github.io/rukh/vpravy/situp34-1.jpg"
+   ],
+   "source": "free-exercise-db (суспільне надбання)"
+  },
+  {
+   "id": "d_tuckcrunch",
+   "emoji": "🔁",
+   "name": "Скручування з піднятими колінами",
+   "group": "Прес",
+   "kind": "REPS",
+   "base": 12,
+   "step": 1,
+   "min": 5,
+   "max": 40,
+   "sides": 1,
+   "hint": "Лягти на спину, коліна зігнуті й підняті до грудей. Руки за головою. Піднімайте плечі до колін і повертайтеся.",
+   "why": "Верх і низ преса разом.",
+   "photos": [
+    "https://diadiasierozha.github.io/rukh/vpravy/tuckcrunch-0.jpg",
+    "https://diadiasierozha.github.io/rukh/vpravy/tuckcrunch-1.jpg"
+   ],
+   "source": "free-exercise-db (суспільне надбання)"
+  },
+  {
+   "id": "d_cocoon",
+   "emoji": "🐛",
+   "name": "Кокон",
+   "group": "Прес",
+   "kind": "REPS",
+   "base": 10,
+   "step": 1,
+   "min": 4,
+   "max": 30,
+   "sides": 1,
+   "hint": "Лягти на спину, руки за головою, ноги прямі. Одночасно підтягуйте коліна до грудей і піднімайте корпус, руки обхоплюють коліна, — потім знову витягніться.",
+   "why": "Прес і координація.",
+   "photos": [
+    "https://diadiasierozha.github.io/rukh/vpravy/cocoon-0.jpg",
+    "https://diadiasierozha.github.io/rukh/vpravy/cocoon-1.jpg"
+   ],
+   "source": "free-exercise-db (суспільне надбання)"
+  },
+  {
+   "id": "d_sidejack",
+   "emoji": "↕️",
+   "name": "Бокова складка",
+   "group": "Бокові м'язи преса",
+   "kind": "REPS",
+   "base": 10,
+   "step": 1,
+   "min": 4,
+   "max": 30,
+   "sides": 2,
+   "hint": "Лягти на бік, нижня рука вперед, верхня за головою. Піднімайте верхню ногу й корпус назустріч, лікоть до коліна. Спершу на одному боці, потім на другому.",
+   "why": "Бокові м'язи — стійкість корпусу.",
+   "photos": [
+    "https://diadiasierozha.github.io/rukh/vpravy/sidejack-0.jpg",
+    "https://diadiasierozha.github.io/rukh/vpravy/sidejack-1.jpg"
+   ],
+   "source": "free-exercise-db (суспільне надбання)"
+  },
+  {
+   "id": "d_crunchup",
+   "emoji": "🙌",
+   "name": "Скручування з руками вгору",
+   "group": "Прес",
+   "kind": "REPS",
+   "base": 12,
+   "step": 1,
+   "min": 5,
+   "max": 40,
+   "sides": 1,
+   "hint": "Лягти на спину, коліна зігнуті, прямі руки за головою. Піднімайте плечі й лопатки, руки тягніться вгору, повільно опускайтеся.",
+   "why": "Складніший варіант скручувань.",
+   "photos": [
+    "https://diadiasierozha.github.io/rukh/vpravy/crunchup-0.jpg",
+    "https://diadiasierozha.github.io/rukh/vpravy/crunchup-1.jpg"
+   ],
+   "source": "free-exercise-db (суспільне надбання)"
+  },
+  {
+   "id": "d_hipraise",
+   "emoji": "⤴️",
+   "name": "Підйом таза",
+   "group": "Прес",
+   "kind": "REPS",
+   "base": 12,
+   "step": 1,
+   "min": 5,
+   "max": 40,
+   "sides": 1,
+   "hint": "Лягти на спину, руки вздовж тіла, ноги зігнуті й підняті. Піднімайте таз від підлоги, ніби штовхаючи ногами стелю, і повільно опускайте.",
+   "why": "Нижній прес.",
+   "photos": [
+    "https://diadiasierozha.github.io/rukh/vpravy/hipraise-0.jpg",
+    "https://diadiasierozha.github.io/rukh/vpravy/hipraise-1.jpg"
+   ],
+   "source": "free-exercise-db (суспільне надбання)"
+  },
+  {
+   "id": "d_kickback",
+   "emoji": "🐎",
+   "name": "Мах ногою назад на четвереньках",
+   "group": "Сідниці",
+   "kind": "REPS",
+   "base": 12,
+   "step": 1,
+   "min": 5,
+   "max": 40,
+   "sides": 2,
+   "hint": "Стати на четвереньки. Зігнуту ногу піднімайте п'ятою до стелі, не прогинаючи поперек, і опускайте. Спершу одна нога, потім друга.",
+   "why": "Сідниці й поперек — менше болить спина після дороги.",
+   "photos": [
+    "https://diadiasierozha.github.io/rukh/vpravy/kickback-0.jpg",
+    "https://diadiasierozha.github.io/rukh/vpravy/kickback-1.jpg"
+   ],
+   "source": "free-exercise-db (суспільне надбання)"
+  },
+  {
+   "id": "d_bridge1",
+   "emoji": "🌉",
+   "name": "Місток на одній нозі",
+   "group": "Сідниці й спина",
+   "kind": "REPS",
+   "base": 10,
+   "step": 1,
+   "min": 4,
+   "max": 30,
+   "sides": 2,
+   "hint": "Лягти на спину, одна нога зігнута, друга пряма вгору. Піднімайте таз, спираючись на одну ногу, затримайтеся, опустіться. Потім друга нога.",
+   "why": "Складніший місток — кожна нога окремо.",
+   "photos": [
+    "https://diadiasierozha.github.io/rukh/vpravy/bridge1-0.jpg",
+    "https://diadiasierozha.github.io/rukh/vpravy/bridge1-1.jpg"
+   ],
+   "source": "free-exercise-db (суспільне надбання)"
+  },
+  {
+   "id": "d_leglift",
+   "emoji": "🦩",
+   "name": "Мах ногою назад стоячи",
+   "group": "Сідниці",
+   "kind": "REPS",
+   "base": 12,
+   "step": 1,
+   "min": 5,
+   "max": 40,
+   "sides": 2,
+   "hint": "Стати рівно, рукою триматися за стіну чи стілець. Пряму ногу відводьте назад і повертайте, корпус не нахиляйте. Спершу одна нога, потім друга.",
+   "why": "Сідниці й рівновага.",
+   "photos": [
+    "https://diadiasierozha.github.io/rukh/vpravy/leglift-0.jpg",
+    "https://diadiasierozha.github.io/rukh/vpravy/leglift-1.jpg"
+   ],
+   "source": "free-exercise-db (суспільне надбання)"
+  },
+  {
+   "id": "d_hyperext",
+   "emoji": "🏊",
+   "name": "Розгинання спини лежачи",
+   "group": "Спина",
+   "kind": "REPS",
+   "base": 12,
+   "step": 1,
+   "min": 5,
+   "max": 40,
+   "sides": 1,
+   "hint": "Лягти на живіт, руки біля голови. Піднімайте груди від підлоги, затримайтеся на секунду, повільно опустіться. Ноги на підлозі.",
+   "why": "Зміцнює поперек — врівноважує прес.",
+   "photos": [
+    "https://diadiasierozha.github.io/rukh/vpravy/hyperext-0.jpg",
+    "https://diadiasierozha.github.io/rukh/vpravy/hyperext-1.jpg"
+   ],
+   "source": "free-exercise-db (суспільне надбання)"
+  },
+  {
+   "id": "d_bottomsup",
+   "emoji": "⬆️",
+   "name": "Ноги вгору з підйомом таза",
+   "group": "Прес",
+   "kind": "REPS",
+   "base": 10,
+   "step": 1,
+   "min": 4,
+   "max": 30,
+   "sides": 1,
+   "hint": "Лягти на спину, руки вздовж тіла. Підніміть ноги вертикально й штовхайте ними вгору, піднімаючи таз, — потім повільно опустіть таз.",
+   "why": "Нижній прес.",
+   "photos": [
+    "https://diadiasierozha.github.io/rukh/vpravy/bottomsup-0.jpg",
+    "https://diadiasierozha.github.io/rukh/vpravy/bottomsup-1.jpg"
+   ],
+   "source": "free-exercise-db (суспільне надбання)"
+  },
+  {
+   "id": "d_pushtable",
+   "emoji": "🪵",
+   "name": "Віджимання від столу",
+   "group": "Руки й груди",
+   "kind": "REPS",
+   "base": 12,
+   "step": 1,
+   "min": 5,
+   "max": 50,
+   "sides": 1,
+   "hint": "Руки на краю столу чи підвіконня, тіло рівне від голови до п'ят. Згинайте лікті, торкаючись грудьми краю, і відштовхуйтеся.",
+   "why": "Легше за віджимання від підлоги — можна робити більше разів.",
+   "photos": [
+    "https://diadiasierozha.github.io/rukh/vpravy/pushtable-0.jpg",
+    "https://diadiasierozha.github.io/rukh/vpravy/pushtable-1.jpg"
+   ],
+   "source": "free-exercise-db (суспільне надбання)"
+  },
+  {
+   "id": "d_pushtablen",
+   "emoji": "🤏",
+   "name": "Вузькі віджимання від столу",
+   "group": "Руки (трицепс)",
+   "kind": "REPS",
+   "base": 10,
+   "step": 1,
+   "min": 4,
+   "max": 40,
+   "sides": 1,
+   "hint": "Як віджимання від столу, але долоні близько одна до одної, лікті вздовж тіла.",
+   "why": "Трицепс — задня частина руки.",
+   "photos": [
+    "https://diadiasierozha.github.io/rukh/vpravy/pushtablen-0.jpg",
+    "https://diadiasierozha.github.io/rukh/vpravy/pushtablen-1.jpg"
+   ],
+   "source": "free-exercise-db (суспільне надбання)"
+  },
+  {
+   "id": "d_pushwide",
+   "emoji": "↔️",
+   "name": "Широкі віджимання",
+   "group": "Груди",
+   "kind": "REPS",
+   "base": 8,
+   "step": 1,
+   "min": 3,
+   "max": 40,
+   "sides": 1,
+   "hint": "Від підлоги, долоні значно ширше плечей. Опускайтеся повільно, тіло рівне.",
+   "why": "Більше працюють груди.",
+   "photos": [
+    "https://diadiasierozha.github.io/rukh/vpravy/pushwide-0.jpg",
+    "https://diadiasierozha.github.io/rukh/vpravy/pushwide-1.jpg"
+   ],
+   "source": "free-exercise-db (суспільне надбання)"
+  },
+  {
+   "id": "d_pushnarrow",
+   "emoji": "💎",
+   "name": "Вузькі віджимання",
+   "group": "Руки (трицепс)",
+   "kind": "REPS",
+   "base": 6,
+   "step": 1,
+   "min": 2,
+   "max": 30,
+   "sides": 1,
+   "hint": "Від підлоги, долоні під грудьми близько одна до одної, лікті вздовж тіла. Важко — робіть на колінах.",
+   "why": "Трицепс і груди.",
+   "photos": [
+    "https://diadiasierozha.github.io/rukh/vpravy/pushnarrow-0.jpg",
+    "https://diadiasierozha.github.io/rukh/vpravy/pushnarrow-1.jpg"
+   ],
+   "source": "free-exercise-db (суспільне надбання)"
+  },
+  {
+   "id": "d_pushdecl",
+   "emoji": "⬇️",
+   "name": "Віджимання з ногами на стільці",
+   "group": "Груди й плечі",
+   "kind": "REPS",
+   "base": 6,
+   "step": 1,
+   "min": 2,
+   "max": 30,
+   "sides": 1,
+   "hint": "Ноги на стільці чи дивані, руки на підлозі. Тіло рівне, опускайтеся грудьми до підлоги й відштовхуйтеся.",
+   "why": "Складніші віджимання — більше працюють плечі.",
+   "photos": [
+    "https://diadiasierozha.github.io/rukh/vpravy/pushdecl-0.jpg",
+    "https://diadiasierozha.github.io/rukh/vpravy/pushdecl-1.jpg"
+   ],
+   "source": "free-exercise-db (суспільне надбання)"
+  },
+  {
+   "id": "d_triceppress",
+   "emoji": "🛋️",
+   "name": "Розгинання рук від опори",
+   "group": "Руки (трицепс)",
+   "kind": "REPS",
+   "base": 8,
+   "step": 1,
+   "min": 3,
+   "max": 30,
+   "sides": 1,
+   "hint": "Руки на краю столу чи дивана, тіло рівне під кутом. Згинайте лише лікті, опускаючи лоб до рук, і розгинайте руки.",
+   "why": "Трицепс без снарядів.",
+   "photos": [
+    "https://diadiasierozha.github.io/rukh/vpravy/triceppress-0.jpg",
+    "https://diadiasierozha.github.io/rukh/vpravy/triceppress-1.jpg"
+   ],
+   "source": "free-exercise-db (суспільне надбання)"
+  },
+  {
+   "id": "d_towel",
+   "emoji": "🧣",
+   "name": "Розгинання рук з рушником",
+   "group": "Руки (трицепс)",
+   "kind": "REPS",
+   "base": 12,
+   "step": 1,
+   "min": 5,
+   "max": 40,
+   "sides": 2,
+   "hint": "Одна рука з рушником за головою, друга тримає рушник за спиною внизу й тягне його донизу. Верхня рука розгинається вгору проти опору. Спершу одна рука, потім друга.",
+   "why": "Трицепс — сила опору залежить від вас.",
+   "photos": [
+    "https://diadiasierozha.github.io/rukh/vpravy/towel-0.jpg",
+    "https://diadiasierozha.github.io/rukh/vpravy/towel-1.jpg"
+   ],
+   "source": "free-exercise-db (суспільне надбання)"
+  },
+  {
+   "id": "d_squeeze",
+   "emoji": "🙏",
+   "name": "Стискання долонь перед грудьми",
+   "group": "Груди",
+   "kind": "SECONDS",
+   "base": 20,
+   "step": 5,
+   "min": 10,
+   "max": 60,
+   "sides": 1,
+   "hint": "Сісти чи стати рівно, долоні разом перед грудьми, лікті вбоки. Щосили стискайте долоні одна одною й тримайте. Дихайте спокійно.",
+   "why": "Груди без руху — можна навіть у машині на стоянці.",
+   "photos": [
+    "https://diadiasierozha.github.io/rukh/vpravy/squeeze-0.jpg",
+    "https://diadiasierozha.github.io/rukh/vpravy/squeeze-1.jpg"
+   ],
+   "source": "free-exercise-db (суспільне надбання)"
+  },
+  {
+   "id": "d_neckside",
+   "emoji": "🤚",
+   "name": "Шия: тиск долонею вбік",
+   "group": "Шия",
+   "kind": "SECONDS",
+   "base": 10,
+   "step": 5,
+   "min": 5,
+   "max": 30,
+   "sides": 2,
+   "hint": "Сісти рівно. Долоню покладіть на скроню й тисніть головою в долоню, не рухаючи голову. Спершу один бік, потім другий.",
+   "why": "Шия менше втомлюється за кермом і за комп'ютером.",
+   "photos": [
+    "https://diadiasierozha.github.io/rukh/vpravy/neckside-0.jpg",
+    "https://diadiasierozha.github.io/rukh/vpravy/neckside-1.jpg"
+   ],
+   "source": "free-exercise-db (суспільне надбання)"
+  },
+  {
+   "id": "d_neckfront",
+   "emoji": "🧑",
+   "name": "Шия: тиск долонями вперед і назад",
+   "group": "Шия",
+   "kind": "SECONDS",
+   "base": 10,
+   "step": 5,
+   "min": 5,
+   "max": 30,
+   "sides": 1,
+   "hint": "Сісти рівно. Долоні на лоб — тисніть головою вперед, не рухаючи її. Потім долоні на потилицю — тисніть назад.",
+   "why": "Шия й постава.",
+   "photos": [
+    "https://diadiasierozha.github.io/rukh/vpravy/neckfront-0.jpg",
+    "https://diadiasierozha.github.io/rukh/vpravy/neckfront-1.jpg"
+   ],
+   "source": "free-exercise-db (суспільне надбання)"
+  },
+  {
+   "id": "d_lungewalk",
+   "emoji": "🚶",
+   "name": "Випади з кроком",
+   "group": "Ноги",
+   "kind": "REPS",
+   "base": 10,
+   "step": 1,
+   "min": 4,
+   "max": 30,
+   "sides": 2,
+   "hint": "Крок уперед, коліно задньої ноги майже до підлоги, підніміться й зробіть наступний крок іншою ногою. Рахується кожна нога.",
+   "why": "Ноги й рівновага — схоже на ходьбу, тільки сильніше.",
+   "photos": [
+    "https://diadiasierozha.github.io/rukh/vpravy/lungewalk-0.jpg",
+    "https://diadiasierozha.github.io/rukh/vpravy/lungewalk-1.jpg"
+   ],
+   "source": "free-exercise-db (суспільне надбання)"
+  },
+  {
+   "id": "d_splitsquat",
+   "emoji": "🦵",
+   "name": "Присідання в розніжці",
+   "group": "Ноги",
+   "kind": "REPS",
+   "base": 8,
+   "step": 1,
+   "min": 3,
+   "max": 30,
+   "sides": 2,
+   "hint": "Стати в широкий крок: одна нога попереду, друга позаду на носку. Опускайтеся вниз прямо, не рухаючи ступні, і піднімайтеся. Спершу одна нога, потім друга.",
+   "why": "Кожна нога окремо — вирівнює слабшу ногу.",
+   "photos": [
+    "https://diadiasierozha.github.io/rukh/vpravy/splitsquat-0.jpg",
+    "https://diadiasierozha.github.io/rukh/vpravy/splitsquat-1.jpg"
+   ],
+   "source": "free-exercise-db (суспільне надбання)"
+  },
+  {
+   "id": "d_stepup",
+   "emoji": "🪜",
+   "name": "Крок на сходинку з коліном угору",
+   "group": "Ноги й сідниці",
+   "kind": "REPS",
+   "base": 10,
+   "step": 1,
+   "min": 4,
+   "max": 30,
+   "sides": 2,
+   "hint": "Стати перед сходинкою чи низькою лавкою. Ставте ногу, піднімайтеся й друге коліно підніміть угору, потім спустіться. Спершу одна нога, потім друга.",
+   "why": "Ноги й рівновага — легше підніматися сходами.",
+   "photos": [
+    "https://diadiasierozha.github.io/rukh/vpravy/stepup-0.jpg",
+    "https://diadiasierozha.github.io/rukh/vpravy/stepup-1.jpg"
+   ],
+   "source": "free-exercise-db (суспільне надбання)"
+  },
+  {
+   "id": "d_jumpsquat",
+   "emoji": "🦘",
+   "name": "Присідання з вистрибуванням",
+   "group": "Ноги",
+   "kind": "REPS",
+   "base": 8,
+   "step": 1,
+   "min": 3,
+   "max": 30,
+   "sides": 1,
+   "hint": "Присядьте як звичайно й вистрибніть угору, м'яко приземлитися на носки й одразу в присідання. Коліна болять — замість стрибка просто встаньте на носки.",
+   "why": "Сила ніг і серце.",
+   "photos": [
+    "https://diadiasierozha.github.io/rukh/vpravy/jumpsquat-0.jpg",
+    "https://diadiasierozha.github.io/rukh/vpravy/jumpsquat-1.jpg"
+   ],
+   "source": "free-exercise-db (суспільне надбання)"
+  },
+  {
+   "id": "d_starjump",
+   "emoji": "⭐",
+   "name": "Зірочка",
+   "group": "Усе тіло",
+   "kind": "REPS",
+   "base": 8,
+   "step": 1,
+   "min": 3,
+   "max": 30,
+   "sides": 1,
+   "hint": "Присядьте трохи й вистрибніть угору, розкидаючи руки й ноги в сторони, як зірка. Приземлення м'яке, на зігнуті ноги.",
+   "why": "Розігріває все тіло — добре на початку зарядки.",
+   "photos": [
+    "https://diadiasierozha.github.io/rukh/vpravy/starjump-0.jpg",
+    "https://diadiasierozha.github.io/rukh/vpravy/starjump-1.jpg"
+   ],
+   "source": "free-exercise-db (суспільне надбання)"
+  },
+  {
+   "id": "d_scissorjump",
+   "emoji": "✳️",
+   "name": "Стрибки зі зміною ніг",
+   "group": "Ноги",
+   "kind": "REPS",
+   "base": 10,
+   "step": 1,
+   "min": 4,
+   "max": 40,
+   "sides": 1,
+   "hint": "Стати у випад. Вистрибніть угору й у повітрі поміняйте ноги — приземлиться у випад з іншою ногою попереду. Кожен стрибок — один раз.",
+   "why": "Ноги й витривалість.",
+   "photos": [
+    "https://diadiasierozha.github.io/rukh/vpravy/scissorjump-0.jpg",
+    "https://diadiasierozha.github.io/rukh/vpravy/scissorjump-1.jpg"
+   ],
+   "source": "free-exercise-db (суспільне надбання)"
+  },
+  {
+   "id": "d_lateral",
+   "emoji": "↔️",
+   "name": "Стрибки вбік",
+   "group": "Ноги",
+   "kind": "REPS",
+   "base": 8,
+   "step": 1,
+   "min": 3,
+   "max": 30,
+   "sides": 2,
+   "hint": "Стрибайте з однієї ноги на іншу вбік, як ковзаняр, приземлиться м'яко на одну ногу. Рахується кожна нога.",
+   "why": "Рівновага й бічні м'язи ніг.",
+   "photos": [
+    "https://diadiasierozha.github.io/rukh/vpravy/lateral-0.jpg",
+    "https://diadiasierozha.github.io/rukh/vpravy/lateral-1.jpg"
+   ],
+   "source": "free-exercise-db (суспільне надбання)"
+  },
+  {
+   "id": "d_crossbody",
+   "emoji": "❌",
+   "name": "Скручування навхрест",
+   "group": "Бокові м'язи преса",
+   "kind": "REPS",
+   "base": 10,
+   "step": 1,
+   "min": 4,
+   "max": 30,
+   "sides": 2,
+   "hint": "Лягти на спину, коліна зігнуті, права рука за головою. Тягніться правим ліктем до лівого коліна, піднімаючи плече. Спершу один бік, потім другий.",
+   "why": "Бокові м'язи й верх преса.",
+   "photos": [
+    "https://diadiasierozha.github.io/rukh/vpravy/crossbody-0.jpg",
+    "https://diadiasierozha.github.io/rukh/vpravy/crossbody-1.jpg"
+   ],
+   "source": "free-exercise-db (суспільне надбання)"
+  },
+  {
+   "id": "d_bridgeup",
+   "emoji": "🌁",
+   "name": "Місток із затримкою",
+   "group": "Сідниці й спина",
+   "kind": "REPS",
+   "base": 12,
+   "step": 1,
+   "min": 5,
+   "max": 40,
+   "sides": 1,
+   "hint": "Лягти на спину, ноги зігнуті ближче до сідниць. Піднімайте таз, стискаючи сідниці, затримайтеся на 2 секунди нагорі, повільно опустіться.",
+   "why": "Поперек і сідниці — для тих, хто багато сидить.",
+   "photos": [
+    "https://diadiasierozha.github.io/rukh/vpravy/bridgeup-0.jpg",
+    "https://diadiasierozha.github.io/rukh/vpravy/bridgeup-1.jpg"
+   ],
+   "source": "free-exercise-db (суспільне надбання)"
+  }
+ ]
+}
