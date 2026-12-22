@@ -1,6 +1,6 @@
 {
-  "versionCode": 2,
-  "versionName": "0.2",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/novyny-v0.2/NovynyPodillia-0.2.apk",
-  "notes": "Вкладка «З груп»: двічі на день повідомлення з робочих груп (напр. «ВДС Поділля»), схожі на новини, — з кнопками «До повідомлення в групі», «Написати автору», «Це новина» і «Не новина»."
+  "versionCode": 3,
+  "versionName": "0.3",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/novyny-v0.3/NovynyPodillia-0.3.apk",
+  "notes": "Фото й колаж можна зберегти в телефон (Галерея → альбом «Новини Поділля»). Новий вигляд: кольорова шапка, картки з кольоровою смужкою стану, нове нижнє меню."
 }
