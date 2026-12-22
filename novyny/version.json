@@ -1,6 +1,6 @@
 {
-  "versionCode": 1,
-  "versionName": "0.1",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/novyny-v0.1/NovynyPodillia-0.1.apk",
-  "notes": "Перша версія: новини від дописувачів на перевірку, виправлення тексту, публікація в Telegram-канал і на сторінку Facebook, колаж і текст для Viber, перехід до джерела, посилання на опубліковане."
+  "versionCode": 2,
+  "versionName": "0.2",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/novyny-v0.2/NovynyPodillia-0.2.apk",
+  "notes": "Вкладка «З груп»: двічі на день повідомлення з робочих груп (напр. «ВДС Поділля»), схожі на новини, — з кнопками «До повідомлення в групі», «Написати автору», «Це новина» і «Не новина»."
 }
