@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "0.4.2",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/pastva-v0.4.2/Pastva-0.4.2.apk",
-  "notes": "Великий шрифт: підписи й кнопки не рвуться посеред слова. Після 5 хв у фоні відкривається з початку. Плитки й статистика не обрізаються; «Дні народження й хрещення» без порожнечі."
+  "versionCode": 8,
+  "versionName": "0.4.3",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/pastva-v0.4.3/Pastva-0.4.3.apk",
+  "notes": "Плитки «за 7 днів» — підписи не обрізаються."
 }

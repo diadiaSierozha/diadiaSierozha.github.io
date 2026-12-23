@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "0.4",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/novyny-v0.4/NovynyPodillia-0.4.apk",
-  "notes": "Великий шрифт: підписи й кнопки не рвуться посеред слова. Після 5 хв у фоні відкривається з початку. Меню не налазить, кількість — значком; позначки Telegram/Facebook переносяться."
+  "versionCode": 5,
+  "versionName": "0.4.1",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/novyny-v0.4.1/NovynyPodillia-0.4.1.apk",
+  "notes": "Нижнє меню: «Опубліковано» цілим словом."
 }

@@ -1,6 +1,6 @@
 {
-  "versionCode": 25,
-  "versionName": "0.17.7",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/timetracker-v0.17.7/TaimTreker-0.17.7.apk",
-  "notes": "Великий шрифт: підписи й кнопки не рвуться посеред слова. Після 5 хв у фоні відкривається з початку. «Звіт місяця» і «Перевірити зв'язок» одна під одною; «День / Тиждень / Місяць» однакові."
+  "versionCode": 26,
+  "versionName": "0.17.8",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/timetracker-v0.17.8/TaimTreker-0.17.8.apk",
+  "notes": "Великий шрифт: «Налаштування» в меню повністю."
 }

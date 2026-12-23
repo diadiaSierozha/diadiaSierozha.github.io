@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "0.3",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/uroky-v0.3/BibliiniUroky-0.3.apk",
-  "notes": "Великий шрифт: підписи й кнопки не рвуться посеред слова. Після 5 хв у фоні відкривається з початку. Плитки «Діти» у 2 ряди без обрізання; фільтри переносяться."
+  "versionCode": 4,
+  "versionName": "0.3.1",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/uroky-v0.3.1/BibliiniUroky-0.3.1.apk",
+  "notes": "Плитки уроків: «затверджено» без розриву слова."
 }

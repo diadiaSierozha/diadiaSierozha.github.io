@@ -1,6 +1,6 @@
 {
-  "versionCode": 24,
-  "versionName": "0.16.3",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rozklad-v0.16.3/MiyRozklad-0.16.3.apk",
-  "notes": "Великий шрифт: підписи й кнопки не рвуться посеред слова. Після 5 хв у фоні відкривається з початку. «Цілі»: без подвійного «Лишилось»; у «Пропущеному» кнопки «▶ Почати» і «↪ На завтра» на всю ширину."
+  "versionCode": 25,
+  "versionName": "0.16.4",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rozklad-v0.16.4/MiyRozklad-0.16.4.apk",
+  "notes": "Пропущене: кнопки «▶ Почати» і «↪ На завтра» під карткою на всю ширину — слова не рвуться."
 }

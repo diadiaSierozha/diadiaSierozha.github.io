@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "0.9",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/audiobooks-v0.9/MoiAudioknyhy-0.9.apk",
-  "notes": "Великий шрифт: підписи й кнопки не рвуться посеред слова. Після 5 хв у фоні відкривається з початку. Написи на обкладинках не рвуться; назви книг у 2 рядки."
+  "versionCode": 10,
+  "versionName": "0.9.1",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/audiobooks-v0.9.1/MoiAudioknyhy-0.9.1.apk",
+  "notes": "Великий шрифт: вкладка «На телефоні» повністю, написи на обкладинках не рвуться посеред слова."
 }
