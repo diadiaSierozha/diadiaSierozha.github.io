@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "0.15",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rozklad-v0.15/MiyRozklad-0.15.apk",
-  "notes": "Перетягування як у TimeTune: справа стає саме туди, куди поклали (і через закріплені); сусіди трохи стискаються; не влазить — ділиться на дві частини. Нагадування — з галочкою, їх теж можна перетягувати."
+  "versionCode": 21,
+  "versionName": "0.16",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rozklad-v0.16/MiyRozklad-0.16.apk",
+  "notes": "Шкала дня з клітинками по 15 хв: висота справи — за тривалістю, перетягування по клітинках. Відключення світла й води — смужками збоку шкали (потрібна «Світло і вода» 0.3.1). Події «Родини» — у «Що вже було» (потрібна «Родина» 0.6.1)."
 }

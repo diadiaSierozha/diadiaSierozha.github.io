@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "0.6",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rodyna-v0.6/Rodyna-0.6.apk",
-  "notes": "У дорозі — точне місце кожні 15 секунд зі швидкістю й напрямком (навіть при низькому заряді); видно село чи місто й вулицю; додавання місця більше не «висить»."
+  "versionCode": 21,
+  "versionName": "0.6.1",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rodyna-v0.6.1/Rodyna-0.6.1.apk",
+  "notes": "Прийшов / пішов / почав рух тепер видно й у «Моєму розкладі» (лише на вашому телефоні). Решта без змін."
 }
