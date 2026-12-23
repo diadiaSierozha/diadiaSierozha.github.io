@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T13:24+00:00",
+"updated": "2026-12-23T10:07+00:00",
 "sources": [
 {
 "id": "shabbat_asd",
@@ -35,6 +35,65 @@
 }
 ],
 "items": [
+{
+"k": "tg",
+"id": "shabbat_asd_12708",
+"t": "Відео з каналу «Суботня школа АСД»",
+"desc": "",
+"src": "shabbat_asd",
+"srcName": "Суботня школа АСД",
+"date": "2026-12-23T08:41+00:00",
+"post": "https://t.me/shabbat_asd/12708",
+"thumb": "https://cdn4.telesco.pe/file/cODQl5-5CiLQRAsqmtYORCU6litfBpJf8VMVsp35iHDgmWe7e4PVFBArf-STYkCGlmpt4Y8FkZfIKYwnVrlznkkC0RtN-hlmxu17_u1Ztk7uc_J9PTc5UnCpn6P2w6L_pSrS6o3Yryibjuu8LqDjLrza61jahwIRbEV7WgSxWF7dFi8mxWFyP1oq2JdZc5xJLSQGlNtQdyBAvT9rOg_FfmXTzQE5tkxHpds3kxhCqsNF9NVsFDZcBqVaF9o3EwNg-TkezlJWl30y1oMcdOHkSebCwaBAzbLttYj3BmE7S9pJJZQ6lwLALIfYTEKSnrDowbiAIBDPTyU-jrORHL55JQ",
+"dur": "10:31"
+},
+{
+"k": "tg",
+"id": "shabbat_asd_12707",
+"t": "Відео з каналу «Суботня школа АСД»",
+"desc": "",
+"src": "shabbat_asd",
+"srcName": "Суботня школа АСД",
+"date": "2026-12-23T08:40+00:00",
+"post": "https://t.me/shabbat_asd/12707",
+"thumb": "https://cdn4.telesco.pe/file/gX5uQTC7FUENScqTM2nrO4i8YP20C4W3lWQeSJ2R0ANnpC252ZHD-Ls1Sx6uYxEAltHMFjqID4d857Mf57yfUrsz8Jo6rl_RH94p86RpyZFfwfcPQ1X2eX2zmvjfO2LQJWYCPvcWqY4EDXqyyHkx2AcqvAESCb8B3kaNo1zpKdlg1O3k1UPVDFQ3U4CvMAhsuH60fugL6ZjoBq5C-yYjKslmjWuiaZI2WpjWNUZO6AqwPcMhroBrwxAjYdmTxCU58ikGZug0nC16uTNur8MBbtk14FYeWf7S0oCCN3Da6musf_jIBHhrxjHlKQNfjrxUNG7WvAr95kBdgFEHSDjrfw",
+"dur": "27:06"
+},
+{
+"k": "tg",
+"id": "shabbat_asd_12706",
+"t": "Відео з каналу «Суботня школа АСД»",
+"desc": "",
+"src": "shabbat_asd",
+"srcName": "Суботня школа АСД",
+"date": "2026-12-23T08:39+00:00",
+"post": "https://t.me/shabbat_asd/12706",
+"thumb": "https://cdn4.telesco.pe/file/qgIX3a2WX0TgK-XQVkrBiE1Gr_T9sjMhF064060hbe3Y_FE25FHXlikI6JZc0g4u09lDKjDIASDXMnYBjWbnN8dbOIsiC4MGBfLmTkEQYLVIzmF9S4eb011SIJzSXPqH5mAQ4JHVv3gWAtN1UEWGWIwaNBj7vwO3ORCIqW480J8h60Vao7HaVYIRpJF0FV4eN0m4qYpZudo5Ff_BOSzwZ3Epyg-wwBSmNg8jI1inNAV5W8l9Vn-Yy4NZuE37s6Yw1HnPncNBwXHkx9y1h0qemgRDBVXiBAZB1TM3rkwZ0bHZw5p5hpc-5N9JhNkii4BWgOl7IKKNhbJgrROezevqwg",
+"dur": "1:01:42"
+},
+{
+"k": "tg",
+"id": "shabbat_asd_12705",
+"t": "Відео з каналу «Суботня школа АСД»",
+"desc": "",
+"src": "shabbat_asd",
+"srcName": "Суботня школа АСД",
+"date": "2026-12-23T08:38+00:00",
+"post": "https://t.me/shabbat_asd/12705",
+"thumb": "https://cdn4.telesco.pe/file/AUNr-znRauLnQhqsYfEkrr7tnis-V0WI9ry0bHyZh0XUEPmDXJgdMNfaUG5yNpFnFEv8-G02wxJvXxo29sLr5Xnq9kbN32w_eNMToFQhfj5DVvtOF8LPhjRO80X0qlQbEK79cq2rtdBiZwattnAmI05oTn0k5ZU5Lbyj-jpBCDj0pnI22b-b1UV-np2mnrnN5OKu-IKBEKPOtB5G4cYYz6T9c-iYYZeCYrVRZedtp-c2-hAnFzU3gqznPM_EM0p7OZObQEth0wu_AEwkcInNvquR0TUk-tyAdP80NZmvexbjOuEv5jSUEZizW37LPfcuSFTOz7ZVZORYx0s-bHDghA",
+"dur": "48:17"
+},
+{
+"k": "yt",
+"id": "92_EkWKzTko",
+"t": "Благословения пророческого слова | Изучаем Библию",
+"desc": "https://youtu.be/92_EkWKzTko?si=F_UtX4ij9xS8QOxc",
+"src": "shabbat_asd",
+"srcName": "Суботня школа АСД",
+"date": "2026-12-23T08:30+00:00",
+"post": "https://t.me/shabbat_asd/12704",
+"ch": "НАДЕЖДА ТВ"
+},
 {
 "k": "tg",
 "id": "adventistpastor_2212",
