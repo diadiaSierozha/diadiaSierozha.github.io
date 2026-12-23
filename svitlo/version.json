@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "0.3.1",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/svitlo-v0.3.1/SvitloVoda-0.3.1.apk",
-  "notes": "Відключення за вашими чергами тепер видно й на шкалі дня в «Моєму розкладі». Решта без змін."
+  "versionCode": 5,
+  "versionName": "0.3.2",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/svitlo-v0.3.2/SvitloVoda-0.3.2.apk",
+  "notes": "Повідомляє «Моєму розкладу», коли відключень сьогодні немає. Решта без змін."
 }
