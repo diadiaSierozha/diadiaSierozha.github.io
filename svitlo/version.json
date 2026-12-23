@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "0.3",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/svitlo-v0.3/SvitloVoda-0.3.apk",
-  "notes": "«Завтра ›» на віджеті, попередження про застарілий графік, аварійні й планові відключення за адресою, оголошення про воду, статистика годин без світла й води, відповіді для «Керування»."
+  "versionCode": 4,
+  "versionName": "0.3.1",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/svitlo-v0.3.1/SvitloVoda-0.3.1.apk",
+  "notes": "Відключення за вашими чергами тепер видно й на шкалі дня в «Моєму розкладі». Решта без змін."
 }
