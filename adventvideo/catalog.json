@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T10:07+00:00",
+"updated": "2026-12-23T19:15+00:00",
 "sources": [
 {
 "id": "shabbat_asd",
@@ -35,6 +35,15 @@
 }
 ],
 "items": [
+{
+"k": "yt",
+"id": "tlHx6B138m4",
+"t": "В чем главная разница между грехом и проклятием?",
+"ch": "Alexander Bolotnikov",
+"src": "yt:bolotnikov",
+"srcName": "Олександр Болотніков",
+"date": "2026-12-23T17:15+00:00"
+},
 {
 "k": "tg",
 "id": "shabbat_asd_12708",
