@@ -1,6 +1,6 @@
 {
-  "versionCode": 43,
-  "versionName": "0.15.10",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/mystrichka-v0.15.10/MoyaStrichka-0.15.10.apk",
-  "notes": "Нова вкладка «Інформація» (новини, Родина, Школа Біблії, рух, оновлення); головна компактніша: верхня плитка дрібно, на повідомленнях значок Telegram/Viber і три кружечки (✓ прочитано, ★, перейти в чат), без кошиків і «Прочитати». Непотрібні канали (Видання Субота, У молитві, Разом+ та ін.) прибираються; «Суспільне» — лише в стрічці; Business Suite — лише негативні коментарі; платежі банків не губляться; бот «Claude розробка» звучить коротко."
+  "versionCode": 44,
+  "versionName": "0.15.11",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/mystrichka-v0.15.11/MoyaStrichka-0.15.11.apk",
+  "notes": "Кнопка «Слухати» тепер у рядку стану вгорі й не закриває картки та кружечки. Плюс усе з 0.15.10: вкладка «Інформація», компактна головна, прибрані непотрібні канали."
 }
