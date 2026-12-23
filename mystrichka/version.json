@@ -1,6 +1,6 @@
 {
-  "versionCode": 44,
-  "versionName": "0.15.11",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/mystrichka-v0.15.11/MoyaStrichka-0.15.11.apk",
-  "notes": "Кнопка «Слухати» тепер у рядку стану вгорі й не закриває картки та кружечки. Плюс усе з 0.15.10: вкладка «Інформація», компактна головна, прибрані непотрібні канали."
+  "versionCode": 45,
+  "versionName": "0.15.12",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/mystrichka-v0.15.12/MoyaStrichka-0.15.12.apk",
+  "notes": "Рядок стану вгорі коротший — лише «Оновлено о …», не обрізається при великому шрифті. Плюс усе з 0.15.10–0.15.11: вкладка «Інформація», компактна головна, кнопка «Слухати» вгорі."
 }
