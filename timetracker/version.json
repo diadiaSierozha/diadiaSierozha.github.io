@@ -1,6 +1,6 @@
 {
-  "versionCode": 26,
-  "versionName": "0.17.8",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/timetracker-v0.17.8/TaimTreker-0.17.8.apk",
-  "notes": "Великий шрифт: «Налаштування» в меню повністю."
+  "versionCode": 27,
+  "versionName": "0.17.9",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/timetracker-v0.17.9/TaimTreker-0.17.9.apk",
+  "notes": "Віджет: підписи плиток («Будівництво», «Підготовка») більше не рвуться посеред слова при великому шрифті."
 }
