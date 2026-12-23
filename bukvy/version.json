@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "0.3",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/bukvy-v0.3/Bukvy-0.3.apk",
-  "notes": "Тепер майже вся гра говорить живим записаним голосом: звуки всіх букв, склади, 239 слів, речення, знайомство з кожною буквою, похвала й привітання героїв."
+  "versionCode": 4,
+  "versionName": "0.4",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/bukvy-v0.4/Bukvy-0.4.apk",
+  "notes": "Зелена галочка і «Правильно!», червоний хрестик, звук і «Неправильно». Завдання з'являється, коли диктор договорив. Смаколик за кожне заняття і особливий смаколик за твердо вивчену букву."
 }
