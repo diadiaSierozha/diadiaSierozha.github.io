@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "0.16",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rozklad-v0.16/MiyRozklad-0.16.apk",
-  "notes": "Шкала дня з клітинками по 15 хв: висота справи — за тривалістю, перетягування по клітинках. Відключення світла й води — смужками збоку шкали (потрібна «Світло і вода» 0.3.1). Події «Родини» — у «Що вже було» (потрібна «Родина» 0.6.1)."
+  "versionCode": 22,
+  "versionName": "0.16.1",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rozklad-v0.16.1/MiyRozklad-0.16.1.apk",
+  "notes": "Нагадування на шкалі відкриваються дотиком: повний текст і кнопка «Зроблено» у віконці, випадкових галочок більше немає. Час зліва не розривається при великому шрифті, короткі справи не обрізаються."
 }
