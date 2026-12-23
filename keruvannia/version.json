@@ -1,6 +1,6 @@
 {
-  "versionCode": 45,
-  "versionName": "0.17.4",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/keruvannia-v0.17.4/Keruvannia-0.17.4.apk",
-  "notes": "«Claude на екрані» тепер справді працює — потрібна лише служба «Керування: Час з Богом». Якщо вона вимкнена, на головному екрані з'явиться кнопка «Увімкнути»."
+  "versionCode": 46,
+  "versionName": "0.17.5",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/keruvannia-v0.17.5/Keruvannia-0.17.5.apk",
+  "notes": "Великий шрифт: підписи й кнопки не рвуться посеред слова. Після 5 хв у фоні відкривається з початку. «Швидко»: назви повзунків над ними, кнопки й віджет не обрізаються; перемикачі в «Опціях» навпроти назви."
 }

@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "0.18",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/biudzhet-v0.18/MiyBiudzhet-0.18.apk",
-  "notes": "«Керування» голосом знає ваші конверти й борги («скільки в конверті Лікування?», «скільки я винен?»); «запиши витрату 200 на ліки» відкриває форму витрати."
+  "versionCode": 22,
+  "versionName": "0.19",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/biudzhet-v0.19/MiyBiudzhet-0.19.apk",
+  "notes": "Великий шрифт: підписи й кнопки не рвуться посеред слова. Після 5 хв у фоні відкривається з початку. «діє з березня» (правильний відмінок); довгі назви в 2 рядки."
 }

@@ -1,6 +1,6 @@
 {
-  "versionCode": 23,
-  "versionName": "0.16.2",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rozklad-v0.16.2/MiyRozklad-0.16.2.apk",
-  "notes": "Відключення пишуться прямо: «Без світла 18:00–20:00 (черга 3.2)» або «сьогодні без відключень»; пояснено кольори смужок. Нагадування відкриваються дотиком."
+  "versionCode": 24,
+  "versionName": "0.16.3",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rozklad-v0.16.3/MiyRozklad-0.16.3.apk",
+  "notes": "Великий шрифт: підписи й кнопки не рвуться посеред слова. Після 5 хв у фоні відкривається з початку. «Цілі»: без подвійного «Лишилось»; у «Пропущеному» кнопки «▶ Почати» і «↪ На завтра» на всю ширину."
 }

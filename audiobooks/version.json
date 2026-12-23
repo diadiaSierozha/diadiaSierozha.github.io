@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "0.8",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/audiobooks-v0.8/MoiAudioknyhy-0.8.apk",
-  "notes": "Книги з пам'яті телефона (⋮ → «Додати книги з телефона»), закладки з приміткою, статистика, великий віджет 4×2, 3 наступні розділи наперед через Wi-Fi, пропуск тиші й «голосніше», трусонути — таймер +10 хв, Android Auto."
+  "versionCode": 9,
+  "versionName": "0.9",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/audiobooks-v0.9/MoiAudioknyhy-0.9.apk",
+  "notes": "Великий шрифт: підписи й кнопки не рвуться посеред слова. Після 5 хв у фоні відкривається з початку. Написи на обкладинках не рвуться; назви книг у 2 рядки."
 }

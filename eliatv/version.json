@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "0.9",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/eliatv-v0.9/EliaTV-0.9.apk",
-  "notes": "Для Елі: кнопка «Сюрприз!», сердечка й «Мої улюблені», пошук голосом (мікрофон), герої вітаються, загадка після мультика, вибір кольору й картинки (🎨). Нові герої: Морквусин кінозал, Українські мультфільми, Турбозаври, Сімон і Тото."
+  "versionCode": 10,
+  "versionName": "0.10",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/eliatv-v0.10/EliaTV-0.10.apk",
+  "notes": "Великий шрифт: підписи й кнопки не рвуться посеред слова. Після 5 хв у фоні відкривається з початку. «Сюрприз!» і імена героїв не рвуться; рядок стану видно на світлому тлі."
 }

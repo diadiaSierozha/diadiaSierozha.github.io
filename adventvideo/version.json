@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "0.2",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/adventvideo-v0.2/AdventVideo-0.2.apk",
-  "notes": "Голосові команди через «Керування» 0.16.9: додаток читає вголос список і останні відео, знаходить і вмикає потрібне."
+  "versionCode": 4,
+  "versionName": "0.3",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/adventvideo-v0.3/AdventVideo-0.3.apk",
+  "notes": "Великий шрифт: підписи й кнопки не рвуться посеред слова. Після 5 хв у фоні відкривається з початку. Відео від найновішого; заголовок не обрізається."
 }

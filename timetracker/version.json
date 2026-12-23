@@ -1,6 +1,6 @@
 {
-  "versionCode": 24,
-  "versionName": "0.17.6",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/timetracker-v0.17.6/TaimTreker-0.17.6.apk",
-  "notes": "Нове заняття «Зарядка» (💪, особисте, у звіт не йде). «Мій рух» 0.5 сам вмикає його, коли починаєте зарядку, і вимикає на «Готово» — Тайм-трекер при цьому не відкривається, а після зарядки продовжується те, що йшло до неї."
+  "versionCode": 25,
+  "versionName": "0.17.7",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/timetracker-v0.17.7/TaimTreker-0.17.7.apk",
+  "notes": "Великий шрифт: підписи й кнопки не рвуться посеред слова. Після 5 хв у фоні відкривається з початку. «Звіт місяця» і «Перевірити зв'язок» одна під одною; «День / Тиждень / Місяць» однакові."
 }

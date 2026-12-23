@@ -1,6 +1,6 @@
 {
-  "versionCode": 2,
-  "versionName": "0.2",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/subotniashkola-v0.2/SubotniaShkola-0.2.apk",
-  "notes": "Нова вкладка «Коментарі»: розбори коментарів і відео до уроку — коротко, детально, приклади й ілюстрації, запитання, посилання на оригінал. Більше цікавих думок у кожному дні. Пошук — кнопкою 🔎 угорі."
+  "versionCode": 3,
+  "versionName": "0.3",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/subotniashkola-v0.3/SubotniaShkola-0.3.apk",
+  "notes": "Великий шрифт: підписи й кнопки не рвуться посеред слова. Після 5 хв у фоні відкривається з початку. Назви днів звичайним реченням; «Коментарі» в меню повністю."
 }

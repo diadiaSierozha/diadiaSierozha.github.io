@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "0.6.1",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rodyna-v0.6.1/Rodyna-0.6.1.apk",
-  "notes": "Прийшов / пішов / почав рух тепер видно й у «Моєму розкладі» (лише на вашому телефоні). Решта без змін."
+  "versionCode": 22,
+  "versionName": "0.6.2",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rodyna-v0.6.2/Rodyna-0.6.2.apk",
+  "notes": "Великий шрифт: підписи й кнопки не рвуться посеред слова. Після 5 хв у фоні відкривається з початку. Тексти без роду («— у дорозі»); заряд у відсотках; без пробілу перед комою в назвах місць. Тривога й SOS не скидаються."
 }
