@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T13:23+00:00",
+"updated": "2026-12-24T16:04+00:00",
 "sources": [
 {
 "id": "shabbat_asd",
@@ -35,6 +35,15 @@
 }
 ],
 "items": [
+{
+"k": "yt",
+"id": "IG5PHFfzq9I",
+"t": "Как один разговор обратил индуиста в веру",
+"ch": "Alexander Bolotnikov",
+"src": "yt:bolotnikov",
+"srcName": "Олександр Болотніков",
+"date": "2026-12-24T15:37+00:00"
+},
 {
 "k": "tg",
 "id": "adventistpastor_2215",
