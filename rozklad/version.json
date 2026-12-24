@@ -1,6 +1,6 @@
 {
-  "versionCode": 25,
-  "versionName": "0.16.4",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rozklad-v0.16.4/MiyRozklad-0.16.4.apk",
-  "notes": "Пропущене: кнопки «▶ Почати» і «↪ На завтра» під карткою на всю ширину — слова не рвуться."
+  "versionCode": 26,
+  "versionName": "0.16.5",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rozklad-v0.16.5/MiyRozklad-0.16.5.apk",
+  "notes": "Вставка розкладу від Claude: вибір «на сьогодні / на завтра», кнопка «Погоджую» завжди внизу, вставлений план більше не підміняється старим."
 }
