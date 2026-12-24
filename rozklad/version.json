@@ -1,6 +1,6 @@
 {
-  "versionCode": 31,
-  "versionName": "0.20",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rozklad-v0.20/MiyRozklad-0.20.apk",
-  "notes": "Новий вигляд, як у сучасних планувальниках: справи — кольорові капсули (висота = тривалість), з'єднані лінією, праворуч кружечок-галочка. Угорі перемикач День · Тиждень · Місяць: тиждень — 7 кольорових стовпчиків, місяць — календар із крапками. У чернетці дня не більше 4 справ без часу, решта чекає на полиці."
+  "versionCode": 32,
+  "versionName": "0.21",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rozklad-v0.21/MiyRozklad-0.21.apk",
+  "notes": "Як у паперовому щоденнику: «⭐ Головне сьогодні» (до 3 справ із галочками), «📝 Нотатки» і «➡ На завтра» — записане там завтра стоїть у «Головному». Перескладання плану їх не стирає."
 }
