@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T10:07+00:00",
+"updated": "2026-12-24T13:23+00:00",
 "sources": [
 {
 "id": "shabbat_asd",
@@ -35,6 +35,18 @@
 }
 ],
 "items": [
+{
+"k": "tg",
+"id": "adventistpastor_2215",
+"t": "Кем на самом деле были волхвы в Евангелии?",
+"desc": "Кем на самом деле были волхвы в Евангелии?",
+"src": "adventistpastor",
+"srcName": "Адвентистський пастор",
+"date": "2026-12-24T10:49+00:00",
+"post": "https://t.me/adventistpastor/2215",
+"thumb": "https://cdn4.telesco.pe/file/DHiLBEqNBC4xjP1AV4krsJNzwJqUbaL_U3GeKODBmvhteZaPbLrcqCTBEVPl0Csnzt1wL8f40YzBZ8CwnENT2og6844ITaSFZUvD-rMZ7jVBDk0uQCt2Bo8poBEZsW_FrAjp6M7i0S065tzxwMYbmdNg63UGRbjd-5ws5yS3gOSk4I_ZkG0pSTgMIBTje2gHTV5hlsQmKukyK8cWIwYZRxNdZhU0ZVMFGRoOjf0LCp3bxUp4-5JMFWxcXV7KCk4cBee5ey4S3cEwxD6pnNf-Z-nQhJyrConou1UBeE8e2mZXEhm_XonLzhwEUNllHgsVCY2coec6KttuBAT4PIfYIw",
+"dur": "14:19"
+},
 {
 "k": "yt",
 "id": "JcnntB5z4yk",
