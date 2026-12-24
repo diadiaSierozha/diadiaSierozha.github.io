@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "0.4",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/bukvy-v0.4/Bukvy-0.4.apk",
-  "notes": "Зелена галочка і «Правильно!», червоний хрестик, звук і «Неправильно». Завдання з'являється, коли диктор договорив. Смаколик за кожне заняття і особливий смаколик за твердо вивчену букву."
+  "versionCode": 5,
+  "versionName": "0.5",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/bukvy-v0.5/Bukvy-0.5.apk",
+  "notes": "Для батьків: кнопка «Дозволити ще одне заняття сьогодні» — гра знову відкривається на повний час."
 }
