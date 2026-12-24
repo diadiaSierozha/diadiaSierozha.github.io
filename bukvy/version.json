@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "0.5",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/bukvy-v0.5/Bukvy-0.5.apk",
-  "notes": "Для батьків: кнопка «Дозволити ще одне заняття сьогодні» — гра знову відкривається на повний час."
+  "versionCode": 6,
+  "versionName": "0.6",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/bukvy-v0.6/Bukvy-0.6.apk",
+  "notes": "Нові букви — не частіше ніж раз на тиждень і лише коли попередні засвоєні. Багато нових ігор з буквами: писати, збирати, ловити, керувати машинкою, цуценям, літачком і потягом. Ігри на склади з двох букв. Кнопка-підказка 💡. День рахується за завданнями, смужка до смаколика. Гра запам'ятовує, що дається важко."
 }
