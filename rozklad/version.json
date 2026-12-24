@@ -1,6 +1,6 @@
 {
-  "versionCode": 28,
-  "versionName": "0.17",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rozklad-v0.17/MiyRozklad-0.17.apk",
-  "notes": "Новий екран «Сьогодні»: велика картка «Зараз» (Готово · Інше · +15 хв), «Що вже було» і полиця «Не зроблено» згорнуті в один рядок, пропущене саме не стрибає в розклад, після кожної зміни — «Скасувати»."
+  "versionCode": 29,
+  "versionName": "0.18",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rozklad-v0.18/MiyRozklad-0.18.apk",
+  "notes": "Перетягування як у TimeTune: справа стає точно туди, куди відпустили, гнучкі нижче посуваються, обід і сталі стоять; нижній край плитки тягнеться — довше чи коротше. Одна велика кнопка «＋» внизу: що, на який день, о котрій, скільки. «Скасувати» тримається 25 с."
 }
