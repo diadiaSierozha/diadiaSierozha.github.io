@@ -1,6 +1,6 @@
 {
-  "versionCode": 26,
-  "versionName": "0.16.5",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rozklad-v0.16.5/MiyRozklad-0.16.5.apk",
-  "notes": "Вставка розкладу від Claude: вибір «на сьогодні / на завтра», кнопка «Погоджую» завжди внизу, вставлений план більше не підміняється старим."
+  "versionCode": 27,
+  "versionName": "0.16.6",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rozklad-v0.16.6/MiyRozklad-0.16.6.apk",
+  "notes": "Вставка розкладу від Claude: ніколи на минулий день, вибір «на сьогодні / на завтра», кнопка «Погоджую» завжди внизу, вставлений план більше не підміняється старим."
 }
