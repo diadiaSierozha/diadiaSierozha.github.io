@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "0.4.1",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/novyny-v0.4.1/NovynyPodillia-0.4.1.apk",
-  "notes": "Нижнє меню: «Опубліковано» цілим словом."
+  "versionCode": 6,
+  "versionName": "0.5",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/novyny-v0.5/NovynyPodillia-0.5.apk",
+  "notes": "Кнопка «✅ Опубліковано вручну»: новина переходить в «Опубліковано», а фото цієї новини, які додаток зберіг у галерею, видаляються з телефона."
 }
