@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T07:31+00:00",
+"updated": "2026-12-24T10:07+00:00",
 "sources": [
 {
 "id": "shabbat_asd",
@@ -35,6 +35,17 @@
 }
 ],
 "items": [
+{
+"k": "yt",
+"id": "JcnntB5z4yk",
+"t": "13 урок | 24.12 — Пророчество объединяет Тело Христово | Субботняя Школа День за днем",
+"desc": "https://youtu.be/JcnntB5z4yk?si=hu9MwQsbBl3QTnJ6",
+"src": "shabbat_asd",
+"srcName": "Суботня школа АСД",
+"date": "2026-12-24T09:06+00:00",
+"post": "https://t.me/shabbat_asd/12719",
+"ch": "LEVITadvice"
+},
 {
 "k": "yt",
 "id": "tlHx6B138m4",
