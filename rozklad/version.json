@@ -1,6 +1,6 @@
 {
-  "versionCode": 32,
-  "versionName": "0.21",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rozklad-v0.21/MiyRozklad-0.21.apk",
-  "notes": "Як у паперовому щоденнику: «⭐ Головне сьогодні» (до 3 справ із галочками), «📝 Нотатки» і «➡ На завтра» — записане там завтра стоїть у «Головному». Перескладання плану їх не стирає."
+  "versionCode": 33,
+  "versionName": "0.21.1",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rozklad-v0.21.1/MiyRozklad-0.21.1.apk",
+  "notes": "Виправлено: під час гортання палець, що потрапляв на нижній край справи чи на час зліва, міняв тривалість або зсував справу (так зник сніданок). Тепер тягнеться лише після короткого утримання пальця."
 }
