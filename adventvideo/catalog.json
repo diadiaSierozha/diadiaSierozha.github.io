@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T13:15+00:00",
+"updated": "2026-12-25T15:58+00:00",
 "sources": [
 {
 "id": "shabbat_asd",
@@ -35,6 +35,18 @@
 }
 ],
 "items": [
+{
+"k": "tg",
+"id": "hopeua_2360",
+"t": "🎄 Різдво: більше, ніж свято",
+"desc": "🎄 Різдво: більше, ніж свято\n\nЧому Бог став людиною? Що означала Його поява для світу тоді і що вона означає для нас сьогодні?\n\nПропонуємо пройти безкоштовний онлайн-курс про Різдво на OnBible. Разом із Біблією ви по-новому подивитеся на знайому історію: пророцтва, Марію і Йосипа, пастухів і мудреців. А головне, на Того, Хто прийшов, щоб принести мир і спасіння.\n\n✨ Проходьте в зручному темпі, на самоті або з родиною чи групою.\n\n👉 Всього два уроки: https://on-bible.com/study/courses/694a70b1a39fbaea920de032\n\nХристос народився! 🙏",
+"src": "hopeua",
+"srcName": "Телеканал «Надія»",
+"date": "2026-12-25T13:55+00:00",
+"post": "https://t.me/hopeua/2360",
+"thumb": "https://cdn4.telesco.pe/file/jNgDan7TEVGq2nkA1O8jR-hLToGTjRUAJn0HTWQCDMB5xaZ8tpe1DyTT6NTsXZZ1RJgaL4mblGi2RfREHsRzKLMTbAq4_Akis_VbLmLP6UzEP61AixXKeMR1aN6E9KyGiK6pfOnehKoo9bAbs1pQv4aIPpE8POzE8V5i5K2w-aTARWHTPNRFfczCFSXEGw_F24EoiMRELNoV_GdqQT0BrnI2txvC6cerEn9Mj6XqoaH_7JLjhv7ZW3LoMfoI9ztNFmaS88NP5jCZLhMiFxYLOdFGhg72mhuCTS6BmATJHsxj893MNpMkWD7SVCM3A8EuyLDJaVnllMa75jEzItPaHw",
+"dur": "0:02"
+},
 {
 "k": "tg",
 "id": "shabbat_asd_12727",
