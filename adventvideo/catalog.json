@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T15:58+00:00",
+"updated": "2026-12-25T19:05+00:00",
 "sources": [
 {
 "id": "shabbat_asd",
@@ -35,6 +35,18 @@
 }
 ],
 "items": [
+{
+"k": "tg",
+"id": "URN_search_for_truth_1641",
+"t": "Відео з каналу «В пошуках Істини»",
+"desc": "",
+"src": "URN_search_for_truth",
+"srcName": "В пошуках Істини",
+"date": "2026-12-25T15:59+00:00",
+"post": "https://t.me/URN_search_for_truth/1641",
+"thumb": "https://cdn4.telesco.pe/file/dDdKmvr_2qY8S06W56_rd7NevfmcRxHHTmtpzMzTj5yok9OAU1tkEsiOO4EyZtwsz4Zja6BasY7NufdXQoqLu96aSIDNYj3T1bGJufl6NH7L3QpU4xJtcQy8zgF52M6ti_-zxdi8WVuj1cyjTh7r2LUE3ZXOwn_vWF7uAGLopro_T3fA6pC0VobNaplYQUK7HR1g4GYY_KEvbqewmXFYCGNuEIgtTIX9dAKpxpEUc6JyIJJEyoPCbJplgboRucaG4VKvtngmqpVcIcCAtPJfZNjAUH4shm7q2Mrttm4DDxwrq2W1-OZe6aFhzdSXssIxUeaNqhEgNejYVdp04UMy1g",
+"dur": "1:43"
+},
 {
 "k": "tg",
 "id": "hopeua_2360",
