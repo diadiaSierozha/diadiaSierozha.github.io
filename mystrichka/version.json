@@ -1,6 +1,6 @@
 {
-  "versionCode": 45,
-  "versionName": "0.15.12",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/mystrichka-v0.15.12/MoyaStrichka-0.15.12.apk",
-  "notes": "Рядок стану вгорі коротший — лише «Оновлено о …», не обрізається при великому шрифті. Плюс усе з 0.15.10–0.15.11: вкладка «Інформація», компактна головна, кнопка «Слухати» вгорі."
+  "versionCode": 46,
+  "versionName": "0.15.13",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/mystrichka-v0.15.13/MoyaStrichka-0.15.13.apk",
+  "notes": "Служба сповіщень сама підключається знову, якщо телефон її від'єднав — шторка знову чиститься, нове знову звучить. Реакції й канали Viber, реклама й привітання від програм — зі шторки."
 }
