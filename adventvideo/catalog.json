@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T04:04+00:00",
+"updated": "2026-12-26T13:10+00:00",
 "sources": [
 {
 "id": "shabbat_asd",
@@ -35,6 +35,18 @@
 }
 ],
 "items": [
+{
+"k": "tg",
+"id": "shabbat_asd_12734",
+"t": "Відео з каналу «Суботня школа АСД»",
+"desc": "",
+"src": "shabbat_asd",
+"srcName": "Суботня школа АСД",
+"date": "2026-12-26T11:55+00:00",
+"post": "https://t.me/shabbat_asd/12734",
+"thumb": "https://cdn4.telesco.pe/file/niRlJhZfUd07q7P6TrGjBbHovdPmUdog8K5M9MRxmkXK01hxU0xTrxN5BqCAtJ0M4NpEiGh4xvMhTz_UvzQShAsKRICgCDKbJk6xZRjT9lgFJQ4ZpyC6QVKjCVqxrjn4zjo0Ssh2K3TeZzpoBAunr1yP8B_GZDE49yBFPWhpf0xR9K2-iPzIgRlfN8WCVFogT6OC4pZzukXGtkIJpFcKyRdq4Tzi7BbbGXLIJUkVI8RiYm9tvreGRVib0FA1xHItkw19zzoIE1vUpHWBDfyJv69NtBUwfxIEqOwaOCV3z6qz7NLhySeOzA7CdYKhnrOB0jB9GjoRbIBB7n40Ed3r7A",
+"dur": "38:28"
+},
 {
 "k": "tg",
 "id": "URN_search_for_truth_1641",
