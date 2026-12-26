@@ -1,6 +1,6 @@
 {
-  "versionCode": 46,
-  "versionName": "0.15.13",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/mystrichka-v0.15.13/MoyaStrichka-0.15.13.apk",
-  "notes": "Служба сповіщень сама підключається знову, якщо телефон її від'єднав — шторка знову чиститься, нове знову звучить. Реакції й канали Viber, реклама й привітання від програм — зі шторки."
+  "versionCode": 47,
+  "versionName": "0.15.14",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/mystrichka-v0.15.14/MoyaStrichka-0.15.14.apk",
+  "notes": "Новий розділ «Claude може допомогти»: коли хтось просить вас щось зробити (надрукувати пісню, знайти текст, зробити документ), Claude пропонує допомогу — кнопки «Зроби» і «Не треба». Друкує чи надсилає лише після «Зроби»."
 }
