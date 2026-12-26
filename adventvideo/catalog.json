@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T13:10+00:00",
+"updated": "2026-12-26T15:51+00:00",
 "sources": [
 {
 "id": "shabbat_asd",
@@ -35,6 +35,29 @@
 }
 ],
 "items": [
+{
+"k": "tg",
+"id": "URN_search_for_truth_1643",
+"t": "Как Бог спас от бандита.",
+"desc": "Как Бог спас от бандита.",
+"src": "URN_search_for_truth",
+"srcName": "В пошуках Істини",
+"date": "2026-12-26T14:45+00:00",
+"post": "https://t.me/URN_search_for_truth/1643",
+"thumb": "https://cdn4.telesco.pe/file/jOMlZ6JBtvCkcmYjfKrDGGdEPp4K7mDGkgRjy567I8HyZCt8YvaW_emwp1aPvZ-XRCmw9unNOxxfOFOwXtRRFfwUVkNYGPxyl0PmpykgNfuAAS7S4lh8lJLjuP29nxG37GJ9CDW-o4ald12fmcwKFK3foAVU7-F_s0-H6TA93x9IK-_gUAV5F2eLrT2zrsmhn1Qmb08zmZ1erUp2hFNJqDtazcPXZ8XAJkbsVzOa9t7LYm2Xt8qx_2t9HhK3YuXJ0HvSDuTSZ4oZnnOhp6R4DtQDW3MU4dtksQ6J6ef3YRLM3N8yq6AmOxsmRNs1hOsJWOGIWNEYn1yWsVuinrppiQ",
+"dur": "11:59"
+},
+{
+"k": "yt",
+"id": "QY2hzJ0YsSI",
+"t": "АНОРЕКСИЯ, ТАРО И ЭЗОТЕРИКА: как я чуть не УМЕРЛА в поисках себя",
+"desc": "Тот самый подкаст:\nв ВК видео: https://vkvideo.ru/video-189985724_456239757\nhttps://www.youtube.com/watch?v=QY2hzJ0YsSI&t=1s",
+"src": "URN_search_for_truth",
+"srcName": "В пошуках Істини",
+"date": "2026-12-26T14:25+00:00",
+"post": "https://t.me/URN_search_for_truth/1642",
+"ch": "VK Видео"
+},
 {
 "k": "tg",
 "id": "shabbat_asd_12734",
