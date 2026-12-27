@@ -1,6 +1,6 @@
 {
-  "versionCode": 27,
-  "versionName": "0.17.9",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/timetracker-v0.17.9/TaimTreker-0.17.9.apk",
-  "notes": "Віджет: підписи плиток («Будівництво», «Підготовка») більше не рвуться посеред слова при великому шрифті."
+  "versionCode": 28,
+  "versionName": "0.17.10",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/timetracker-v0.17.10/TaimTreker-0.17.10.apk",
+  "notes": "Таймер «Їжа» (чи інше заняття) більше не вмикається сам, коли відкриваєте додаток."
 }
