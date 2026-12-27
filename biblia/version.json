@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "0.2.1",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/biblia-v0.2.1/Biblia-0.2.1.apk",
-  "notes": "Якщо до вірша немає точного коментаря АСД, а є текст Еллен Вайт, одразу відкривається вкладка «Е. Вайт»; «Попер./Наст.» не пропускають вірші; список починається згори."
+  "versionCode": 5,
+  "versionName": "0.2.2",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/biblia-v0.2.2/Biblia-0.2.2.apk",
+  "notes": "У вкладці «Е. Вайт» біля кожного уривка є кнопка «📖 Книги»: вона відкриває весь розділ книги в додатку «Книги» й підсвічує цей уривок. Якщо «Книг» немає, підкаже встановити їх із сайту."
 }
