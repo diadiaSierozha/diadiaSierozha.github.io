@@ -1,6 +1,6 @@
 {
-  "versionCode": 23,
-  "versionName": "0.7",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rodyna-v0.7/Rodyna-0.7.apk",
-  "notes": "Живий рух: поки людина дивиться карту, ваш кружечок у дорозі плавно їде зі слідом, видно швидкість і чи пішки, чи машиною. Кому показувати — кожен вибирає в «Опціях» → «📡 Живий рух». Кнопка шарів на карті — 10 безкоштовних карт на вибір, зокрема супутник із назвами вулиць."
+  "versionCode": 24,
+  "versionName": "0.7.1",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rodyna-v0.7.1/Rodyna-0.7.1.apk",
+  "notes": "0.7.1: якщо Android закрив «Родину», вона сама запускається знову (раніше могла мовчати годинами); коли телефон рідного довго не на зв'язку — на карті й у картці «⚠ не на зв'язку з …», а не старе місце як теперішнє."
 }
