@@ -1,6 +1,6 @@
 {
-  "versionCode": 47,
-  "versionName": "0.15.14",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/mystrichka-v0.15.14/MoyaStrichka-0.15.14.apk",
-  "notes": "Новий розділ «Claude може допомогти»: коли хтось просить вас щось зробити (надрукувати пісню, знайти текст, зробити документ), Claude пропонує допомогу — кнопки «Зроби» і «Не треба». Друкує чи надсилає лише після «Зроби»."
+  "versionCode": 48,
+  "versionName": "0.15.15",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/mystrichka-v0.15.15/MoyaStrichka-0.15.15.apk",
+  "notes": "Угорі, поруч із «Слухати», кнопка «🤖 Розбори Claude» — одним дотиком відкриває «Скриньку для Claude» з будь-якої вкладки."
 }
