@@ -1,6 +1,6 @@
 {
-  "versionCode": 39,
-  "versionName": "0.23.4",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rozklad-v0.23.4/MiyRozklad-0.23.4.apk",
-  "notes": "Старе посилання (команда з іншого додатка чи сповіщення) більше не виконується вдруге, коли вікно відкривають з «Недавніх» або Android його перестворює. Раніше так справа могла вдруге пересунутися пізніше."
+  "versionCode": 40,
+  "versionName": "0.23.5",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rozklad-v0.23.5/MiyRozklad-0.23.5.apk",
+  "notes": "Фонова синхронізація справ більше не «зависає» на повільному інтернеті (Android вважав додаток завислим). Старі посилання не повторюються при відкритті з «Недавніх»."
 }

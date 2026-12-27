@@ -1,6 +1,6 @@
 {
-  "versionCode": 46,
-  "versionName": "0.17.5",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/keruvannia-v0.17.5/Keruvannia-0.17.5.apk",
-  "notes": "Великий шрифт: підписи й кнопки не рвуться посеред слова. Після 5 хв у фоні відкривається з початку. «Швидко»: назви повзунків над ними, кнопки й віджет не обрізаються; перемикачі в «Опціях» навпроти назви."
+  "versionCode": 47,
+  "versionName": "0.17.6",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/keruvannia-v0.17.6/Keruvannia-0.17.6.apk",
+  "notes": "«Claude на екрані»: екран знову не гасне, поки відкритий Claude (власна невидима точка «Керування» помилково вважалась виходом із Claude і за секунду знімала утримання). Старі команди не повторюються при відкритті з «Недавніх»."
 }
