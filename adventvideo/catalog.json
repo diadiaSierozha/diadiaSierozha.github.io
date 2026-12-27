@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T07:22+00:00",
+"updated": "2026-12-27T09:56+00:00",
 "sources": [
 {
 "id": "shabbat_asd",
@@ -36,6 +36,64 @@
 ],
 "items": [
 {
+"k": "tg",
+"id": "shabbat_asd_12745",
+"t": "Відео з каналу «Суботня школа АСД»",
+"desc": "",
+"src": "shabbat_asd",
+"srcName": "Суботня школа АСД",
+"date": "2026-12-27T09:28+00:00",
+"post": "https://t.me/shabbat_asd/12745",
+"thumb": "https://cdn4.telesco.pe/file/mYXhHU511VJVXsiKwsgs8oy1bSDnvyzerf8PJ8KQTmI8xRuA4NCF3k8YTmglJg2IJOGgbVbFyZBo2Z93-7hw0XM_7TZ2sGxOoWG7Fve_XEHFHzo193cScE8RcA66gmJ7mqUKp6oIYS24-JGGREHtCHnGKp6Xjp75BM9slt7kLwD6oOyPNK14WO9GhYUQWpMfLZkDSEs25Eew7nGqHTxpnHUX6FyOrd3H874SAaHKrUVALr8_6q7K8CRbTCivnAJsWSOIApOGpmX_n4-dvpPW74froZT9wJmWRVakH_nhebmlFpjI0DxMePWIG-coA6fibuBofPo7xMj_TNlqlysdFA",
+"dur": "58:33"
+},
+{
+"k": "tg",
+"id": "shabbat_asd_12744",
+"t": "Відео з каналу «Суботня школа АСД»",
+"desc": "",
+"src": "shabbat_asd",
+"srcName": "Суботня школа АСД",
+"date": "2026-12-27T09:27+00:00",
+"post": "https://t.me/shabbat_asd/12744",
+"thumb": "https://cdn4.telesco.pe/file/p3VHFPIUzFZcaagqQYyZGfq-6YhMkcHH4MH_dWtir9FtLh1JoZeMaOFTJxq_GV8qO22jqPk9gYk4EJd_PQRiFSrDPkVRlGeJnQFvyxMtlHQ3F3lftrUsHLf5VW-aoiHXuWzUJ1oUIkKsmPZtDiPmlwS-YH8xeOVu4HFbSov4o8KH1fgdzrK19Ee0CaJFecy1-vftqOAWw5j6-Dgp7qGpNrvJ0GaugOLAJAlH8ztnqLV8lw8R5kMEJkmcRIKZn-xY5ZnPWqaJJY4BLjKYIkPHDljuhiqFNLamRswHa-znOiO6wiWfG2EtdsHe3iRTYf4D9-bdxm6rC33SHTO1bLoZNw",
+"dur": "38:55"
+},
+{
+"k": "tg",
+"id": "shabbat_asd_12743",
+"t": "Відео з каналу «Суботня школа АСД»",
+"desc": "",
+"src": "shabbat_asd",
+"srcName": "Суботня школа АСД",
+"date": "2026-12-27T09:26+00:00",
+"post": "https://t.me/shabbat_asd/12743",
+"thumb": "https://cdn4.telesco.pe/file/nD6Bp4cvKbww5XyJb2LF3wg9rXPzAZLVHmtzGnxswIzUfkpj_CP7Pc_HdkEVJf00nIXRqN6uRGkyYVG7bwLTqOczJYC_DwLlP8zQ_VDTZZys5XYyyzJHr8HW-ZSz06Qkjb273h-Itbua_BEzYvSiXtaNEDo0t6Gj5wpXOMp-d-MTQia9jkos5xrLruEbJg4iB81-RZo1oykA-kk0W6NvB7En9Q8jg82_MPrjLmk6ZAueZSfmMHma-LRQ2Lp3ZDJxueU4TThb9rZpf2XoUuRIcPFoY7Syld0EY-LeeaBvHfVhqZ7CeXmT01HvqpzRPIxAOF6H2RoDcQPDaJ_h5vnWeQ",
+"dur": "39:57"
+},
+{
+"k": "yt",
+"id": "npUNB53A54E",
+"t": "СУББОТНЯЯ ШКОЛА | УРОК 1 Истолкование апокалиптических пророчеств | Молчанов, Опарин, Василенко",
+"desc": "https://www.youtube.com/live/npUNB53A54E?si=Yowu8umU1EVBtqte",
+"src": "shabbat_asd",
+"srcName": "Суботня школа АСД",
+"date": "2026-12-27T09:20+00:00",
+"post": "https://t.me/shabbat_asd/12741",
+"ch": "Время перемен"
+},
+{
+"k": "yt",
+"id": "AO4RdBcCEUM",
+"t": "Апокалипсис 2027? Что уже сбывается из пророчеств Даниила?",
+"desc": "https://youtu.be/AO4RdBcCEUM?si=mrZtk02nsTS6DEaK",
+"src": "shabbat_asd",
+"srcName": "Суботня школа АСД",
+"date": "2026-12-27T09:13+00:00",
+"post": "https://t.me/shabbat_asd/12739",
+"ch": "Ізабелла та Євген Ващиніни"
+},
+{
 "k": "yt",
 "id": "jRUZ6zT3PYQ",
 "t": "Толкование апокалиптических пророчеств. 1 Урок.",
@@ -43,7 +101,9 @@
 "src": "yt:bedratyi",
 "srcName": "Андрій Бедратий",
 "date": "2026-12-27T06:22+00:00",
-"dur": "55:01"
+"dur": "55:01",
+"desc": "https://youtu.be/jRUZ6zT3PYQ?si=Ng5H3TcOENVvqKEv",
+"post": "https://t.me/shabbat_asd/12740"
 },
 {
 "k": "yt",
@@ -143,7 +203,9 @@
 "src": "yt:bolotnikov",
 "srcName": "Олександр Болотніков",
 "date": "2026-12-25T04:07+00:00",
-"dur": "43:38"
+"dur": "43:38",
+"desc": "https://youtu.be/Uc4nY1Pzrpk?si=4u-jUZLXsh-HNeD3",
+"post": "https://t.me/shabbat_asd/12742"
 },
 {
 "k": "yt",
