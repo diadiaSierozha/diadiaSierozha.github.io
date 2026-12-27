@@ -1,6 +1,6 @@
 {
-  "versionCode": 24,
-  "versionName": "0.7.1",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rodyna-v0.7.1/Rodyna-0.7.1.apk",
-  "notes": "0.7.1: якщо Android закрив «Родину», вона сама запускається знову (раніше могла мовчати годинами); коли телефон рідного довго не на зв'язку — на карті й у картці «⚠ не на зв'язку з …», а не старе місце як теперішнє."
+  "versionCode": 25,
+  "versionName": "0.7.2",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rodyna-v0.7.2/Rodyna-0.7.2.apk",
+  "notes": "0.7.2: якщо Android зупинив «Родину» у фоні, вона сама запускається знову; якщо не вдалося — з'явиться сповіщення. Якщо вгорі карти є «🔋 Дозвольте роботу у фоні» — натисніть і дозвольте. Коли телефон рідного довго мовчить — «⚠ не на зв'язку з …», а не старе місце як теперішнє."
 }
