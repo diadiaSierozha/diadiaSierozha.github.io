@@ -1,6 +1,6 @@
 {
-  "versionCode": 2,
-  "versionName": "0.1.1",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/biblia-v0.1.1/Biblia-0.1.1.apk",
-  "notes": "Великий шрифт: верхні кнопки й кнопки коментаря більше не обрізаються; одна кнопка «Aa» для розміру шрифту."
+  "versionCode": 3,
+  "versionName": "0.2",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/biblia-v0.2/Biblia-0.2.apk",
+  "notes": "Еллен Вайт по віршах: позначка ✒️ біля вірша і вкладка «Е. Вайт» у коментарі (окремий файл egw_uk.bmod); український коментар АСД показується першим."
 }
