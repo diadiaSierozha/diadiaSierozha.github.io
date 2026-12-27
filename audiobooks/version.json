@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "0.9.2",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/audiobooks-v0.9.2/MoiAudioknyhy-0.9.2.apk",
-  "notes": "Віджет більше не висить із кружечком завантаження після оновлення додатка чи перезавантаження телефона — перемальовується сам."
+  "versionCode": 12,
+  "versionName": "0.9.3",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/audiobooks-v0.9.3/MoiAudioknyhy-0.9.3.apk",
+  "notes": "Старе посилання (команда з іншого додатка чи сповіщення) більше не виконується вдруге, коли вікно відкривають з «Недавніх» або Android його перестворює."
 }

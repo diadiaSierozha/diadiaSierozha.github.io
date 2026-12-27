@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "versionName": "0.19",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/biudzhet-v0.19/MiyBiudzhet-0.19.apk",
-  "notes": "Великий шрифт: підписи й кнопки не рвуться посеред слова. Після 5 хв у фоні відкривається з початку. «діє з березня» (правильний відмінок); довгі назви в 2 рядки."
+  "versionCode": 23,
+  "versionName": "0.19.1",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/biudzhet-v0.19.1/MiyBiudzhet-0.19.1.apk",
+  "notes": "Старе посилання (команда з іншого додатка чи сповіщення) більше не виконується вдруге, коли вікно відкривають з «Недавніх» або Android його перестворює. Раніше знову відкривалась форма витрати."
 }
