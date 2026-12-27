@@ -1,6 +1,6 @@
 {
-  "versionCode": 48,
-  "versionName": "0.15.15",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/mystrichka-v0.15.15/MoyaStrichka-0.15.15.apk",
-  "notes": "Угорі, поруч із «Слухати», кнопка «🤖 Розбори Claude» — одним дотиком відкриває «Скриньку для Claude» з будь-якої вкладки."
+  "versionCode": 49,
+  "versionName": "0.15.16",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/mystrichka-v0.15.16/MoyaStrichka-0.15.16.apk",
+  "notes": "Стара команда з посилання більше не повторюється, коли вікно відкривають із «Недавніх» чи телефон його перестворює. Кнопка «🤖 Розбори Claude» угорі."
 }
