@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T10:19+00:00",
+"updated": "2026-12-28T13:30+00:00",
 "sources": [
 {
 "id": "shabbat_asd",
@@ -35,6 +35,18 @@
 }
 ],
 "items": [
+{
+"k": "tg",
+"id": "adventistpastor_2228",
+"t": "А был ли Иисус плотником? Что 18 лет Его работы меняют в Евангелии",
+"desc": "А был ли Иисус плотником? Что 18 лет Его работы меняют в Евангелии\n\nКогда мы слышим, что Иисус был плотником, воображение рисует тихую деревянную мастерскую, рубанок и столы для соседей. Но если открыть Евангелие на греческом языке и посмотреть на археологию Галилеи I века, привычная картина меняется.",
+"src": "adventistpastor",
+"srcName": "Адвентистський пастор",
+"date": "2026-12-28T13:25+00:00",
+"post": "https://t.me/adventistpastor/2228",
+"thumb": "https://cdn4.telesco.pe/file/Ihrkqw0pMw0KfWHYWkrWGlwTGJP9H2eY4njncNfOPPHYEdi4eusxHJ8smvk0voUCaExKRLN0DY3gA6aeKfrYVsPH3UIfor2qag-316Lqr0yDI1X7Nyl7XrS29rdiHD6m_tc6wyze7lCoSW_5Ezm5w2eewKSWM5E6lVTrc767ZiAcxe9o7QEQETHfLmcx5gV25eZpLYjhpl6EgeVCaz6NlcYbeQKnGRV-0J-F_ZG3QGHRdUebDXRMOZhs4DOcbt77Gj3flPs7SCqBYW1d4LuGd183Mb4moBlBAEFfAFeRx0gO1VCzRG1V9blPAlFuXT7rmp5rAt88QmQwW2vsoVoEsw",
+"dur": "12:52"
+},
 {
 "k": "tg",
 "id": "shabbat_asd_12753",
