@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T19:03+00:00",
+"updated": "2026-12-28T07:50+00:00",
 "sources": [
 {
 "id": "shabbat_asd",
@@ -105,6 +105,66 @@
 },
 {
 "k": "yt",
+"id": "yZ20e92fO9U",
+"t": "АЛЕКСАНДР БОЛОТНИКОВ // SOLA SCRIPTURA И ДАР ПРОРОЧЕСТВА // СЕМИНАР 1",
+"ch": "Sacramento Slavic SDA Church",
+"src": "yt:bolotnikov",
+"srcName": "Олександр Болотніков",
+"date": "2026-12-27T07:50+00:00",
+"dur": "1:32:55"
+},
+{
+"k": "yt",
+"id": "ay_-F5OjIJI",
+"t": "Александр Болотников | Семинар 2 | 26 ДЕКАБРЯ 2026",
+"ch": "Sacramento Slavic SDA Church",
+"src": "yt:bolotnikov",
+"srcName": "Олександр Болотніков",
+"date": "2026-12-27T07:50+00:00",
+"dur": "1:44:23"
+},
+{
+"k": "yt",
+"id": "OY01-_YWt9s",
+"t": "Александр Болотников | Семинар 4 | 26 ДЕКАБРЯ 2026",
+"ch": "Sacramento Slavic SDA Church",
+"src": "yt:bolotnikov",
+"srcName": "Олександр Болотніков",
+"date": "2026-12-27T07:50+00:00",
+"dur": "1:42:36"
+},
+{
+"k": "yt",
+"id": "h9fpr52pIFA",
+"t": "АЛЕКСАНДР БОЛОТНИКОВ // SOLA SCRIPTURA И ДАР ПРОРОЧЕСТВА // СЕМИНАР 3",
+"ch": "Sacramento Slavic SDA Church",
+"src": "yt:bolotnikov",
+"srcName": "Олександр Болотніков",
+"date": "2026-12-27T07:50+00:00",
+"dur": "1:03:42"
+},
+{
+"k": "yt",
+"id": "FcDrRz5Sdps",
+"t": "АЛЕКСАНДР БОЛОТНИКОВ // SOLA SCRIPTURA И ДАР ПРОРОЧЕСТВА // СЕМИНАР 2",
+"ch": "Sacramento Slavic SDA Church",
+"src": "yt:bolotnikov",
+"srcName": "Олександр Болотніков",
+"date": "2026-12-27T07:50+00:00",
+"dur": "1:05:40"
+},
+{
+"k": "yt",
+"id": "cb-xqlCefEc",
+"t": "Александр Болотников | Семинар 3 | 26 ДЕКАБРЯ 2026",
+"ch": "Sacramento Slavic SDA Church",
+"src": "yt:bolotnikov",
+"srcName": "Олександр Болотніков",
+"date": "2026-12-27T07:50+00:00",
+"dur": "1:26:59"
+},
+{
+"k": "yt",
 "id": "jRUZ6zT3PYQ",
 "t": "Толкование апокалиптических пророчеств. 1 Урок.",
 "ch": "Андрей Бедратый",
@@ -168,6 +228,16 @@
 "post": "https://t.me/shabbat_asd/12734",
 "thumb": "https://cdn4.telesco.pe/file/niRlJhZfUd07q7P6TrGjBbHovdPmUdog8K5M9MRxmkXK01hxU0xTrxN5BqCAtJ0M4NpEiGh4xvMhTz_UvzQShAsKRICgCDKbJk6xZRjT9lgFJQ4ZpyC6QVKjCVqxrjn4zjo0Ssh2K3TeZzpoBAunr1yP8B_GZDE49yBFPWhpf0xR9K2-iPzIgRlfN8WCVFogT6OC4pZzukXGtkIJpFcKyRdq4Tzi7BbbGXLIJUkVI8RiYm9tvreGRVib0FA1xHItkw19zzoIE1vUpHWBDfyJv69NtBUwfxIEqOwaOCV3z6qz7NLhySeOzA7CdYKhnrOB0jB9GjoRbIBB7n40Ed3r7A",
 "dur": "38:28"
+},
+{
+"k": "yt",
+"id": "SlM72Nl3OlI",
+"t": "Александр Болотников | Семинар 1 | 25 ДЕКАБРЯ 2026",
+"ch": "Sacramento Slavic SDA Church",
+"src": "yt:bolotnikov",
+"srcName": "Олександр Болотніков",
+"date": "2026-12-26T07:50+00:00",
+"dur": "1:48:41"
 },
 {
 "k": "tg",
