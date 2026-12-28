@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T07:50+00:00",
+"updated": "2026-12-28T10:19+00:00",
 "sources": [
 {
 "id": "shabbat_asd",
@@ -35,6 +35,76 @@
 }
 ],
 "items": [
+{
+"k": "tg",
+"id": "shabbat_asd_12753",
+"t": "Відео з каналу «Суботня школа АСД»",
+"desc": "",
+"src": "shabbat_asd",
+"srcName": "Суботня школа АСД",
+"date": "2026-12-28T09:23+00:00",
+"post": "https://t.me/shabbat_asd/12753",
+"thumb": "https://cdn4.telesco.pe/file/ewDRvHGU9B3xchyfhpImxhIs7nqJji0phLPEEvhaJmc4P8Hn8tFmQCwElMuntsimtRJwO07aNaoleTYdZiBrxLaVJ-Hr9MsL8yWnN6NumyGfGkEEKbPXkkJOX9t3BZ2w-RIuleH9QX8JlJVxk_5ulTDtWzZn4zMeBCkQ1BJsNzQwQpM0Hiq5woLE7OZDPgtO7BG1pGk_Sx1PxUQUfI9ez0cgmYr8olpUeuCDcFz-DE9lA1FXX76X8X74ZqayDCIT0E0OuFsujMz3FL6a921iJ4-3on-4yf6bqhd8iOTxWEGfb2_a1apgw15pInRNKV2ryKhKniJtnqnfpLYSm2vbsw",
+"dur": "18:13"
+},
+{
+"k": "tg",
+"id": "shabbat_asd_12752",
+"t": "Відео з каналу «Суботня школа АСД»",
+"desc": "",
+"src": "shabbat_asd",
+"srcName": "Суботня школа АСД",
+"date": "2026-12-28T09:22+00:00",
+"post": "https://t.me/shabbat_asd/12752",
+"thumb": "https://cdn4.telesco.pe/file/m77eiFg2Fi-SNpeMweobQ36Zsz08MNo1X15BSmZFJrCpX0EV_6_5-i6kd7YrxPR2mfZalXqpzXXgC445T8rIu0Pi8WZqsEhAcjtH8E8oklMtdSF4mItJcbKmpNKdaxwjIjlmyDdXv8QyjifkCCDhkbBWuO8fkOJdiFBv57RFOlrgY-kY3vG2kKMVOp0E_1VmmJ76YNL2yNZMXZgJ9GTTQqf3E74VqPmFEYQaILlMeVnsYGheewIdaG2jq8pWiHMqMuN-NfttexJdGXh5CiXcWZbeo28p5mNDJ3FlO9roUKuGDqg7INrqUzF--hZvljPVufZZCWL476UyzjvY1u9I-A",
+"dur": "1:33:31"
+},
+{
+"k": "tg",
+"id": "shabbat_asd_12750",
+"t": "Відео з каналу «Суботня школа АСД»",
+"desc": "",
+"src": "shabbat_asd",
+"srcName": "Суботня школа АСД",
+"date": "2026-12-28T09:20+00:00",
+"post": "https://t.me/shabbat_asd/12750",
+"thumb": "https://cdn4.telesco.pe/file/gQEOLfPQA0jVCF-SBP6RNodYWdIaMylPI1egywMAHTV5E-DbWtD1jzAmr2acbyj54wnOfDOL_1VYus6I0qG_fTZ-VZveE9gE5wsWBxIKgEaC9JRM_A6-Z9sifVIlFIYCNFsFyLQ7ldpAXF-05CT2Q9hn18IScqLRw-fhv3hKr1P7iDT1sbFOdojxrXtc25CYcapLTgE95v5VM-vc7wioNeul4r7agHLwrFd4HT7qcqzJ-OFQqDUtBI3tRKg4pWrS2kbtvj5__mAWsYZgEp-_98Ad20UUhMVu0GgOUIhRe09fyHG-ftLBpfhU3CL_vF7sDyd9vTWSP5jCA10VwC1J5g",
+"dur": "28:13"
+},
+{
+"k": "tg",
+"id": "shabbat_asd_12751",
+"t": "Відео з каналу «Суботня школа АСД»",
+"desc": "",
+"src": "shabbat_asd",
+"srcName": "Суботня школа АСД",
+"date": "2026-12-28T09:20+00:00",
+"post": "https://t.me/shabbat_asd/12751",
+"thumb": "https://cdn4.telesco.pe/file/eUXw9mEpmCSorbF4kKV2H1ZCWOfLEEIjB5wRvJh6eqoHE7z7PQynO0w56fDpeD-eJp6H07L99qumUIpK9YVRwwcAdZDy6jCN41abaMvnARL9rP0jkP9KL31UOT0Smjn_b9KHL4l2Ipek9K3OAh4FvtV7L7BNfTW23G031zJnBGIlY5SPmEaTD2crUzobmx0QFI1qIqlSUGZQbuFFKPu5-CdoauGI7qvxd081qDGwzVgAt17QGoIbJO4maTYn6il5U12j-fQtnoldXteCotLohTutuYxP9QlE3oeST9MeJqUb2McrUw0KVbe-Rev5qQqPn7ZXiEMY9c2Chg4dZ0CtEQ",
+"dur": "26:03"
+},
+{
+"k": "yt",
+"id": "5YKZ7nOu7Jw",
+"t": "Урок №1 — Толкование апокалиптических пророчеств",
+"desc": "https://youtu.be/5YKZ7nOu7Jw?si=ZflomQOaOjCnKm9c",
+"src": "shabbat_asd",
+"srcName": "Суботня школа АСД",
+"date": "2026-12-28T09:19+00:00",
+"post": "https://t.me/shabbat_asd/12749",
+"ch": "Александр Серков"
+},
+{
+"k": "yt",
+"id": "TIoQL8scWQ8",
+"t": "“Толкование апокалиптических пророчеств” Урок № 1 Субботняя школа с Алехандро Буйоном",
+"desc": "https://youtu.be/TIoQL8scWQ8?si=5oQrXH_WqOk0CY0u",
+"src": "shabbat_asd",
+"srcName": "Суботня школа АСД",
+"date": "2026-12-28T09:16+00:00",
+"post": "https://t.me/shabbat_asd/12747",
+"ch": "ВМЕСТЕ +"
+},
 {
 "k": "yt",
 "id": "6LkntkgQI5c",
