@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T07:41+00:00",
+"updated": "2026-12-29T10:09+00:00",
 "sources": [
 {
 "id": "shabbat_asd",
@@ -35,6 +35,74 @@
 }
 ],
 "items": [
+{
+"k": "tg",
+"id": "shabbat_asd_12764",
+"t": "Відео з каналу «Суботня школа АСД»",
+"desc": "",
+"src": "shabbat_asd",
+"srcName": "Суботня школа АСД",
+"date": "2026-12-29T09:32+00:00",
+"post": "https://t.me/shabbat_asd/12764",
+"thumb": "https://cdn4.telesco.pe/file/E3W4auMBaZ7YSV2UuI0FAJGMvo3PNHp37bkLHAlxJYlgVN1x_WjB80t0jLmIL3MroP9N65iHnRMBaC4Tdf1AuhfijOh3ZK6HRXz8MNZDB5YR7D3HIbCVu0lm-Sqx-Fpqov2abxFKmnRIvGPI7Tc6B3f2VbCV7nlDBpN7rnkA7gt9Dh0AuDgFOn68xEmNuNadiXWToOcFlTPAiPLFLufHW-OxaKhsaOqDeRIGfBAoDjRg5W5oU7K0OLdcSfv03j2S9LqGWuwJvm6yPReRFAY_c7-Gxpe9bYvGI40QK6mLCInCtLU6PSl4d_NRSBPSk2YrxeNmuKzLfwdnCZNVnVHKVw",
+"dur": "49:51"
+},
+{
+"k": "tg",
+"id": "shabbat_asd_12763",
+"t": "Відео з каналу «Суботня школа АСД»",
+"desc": "",
+"src": "shabbat_asd",
+"srcName": "Суботня школа АСД",
+"date": "2026-12-29T09:31+00:00",
+"post": "https://t.me/shabbat_asd/12763",
+"thumb": "https://cdn4.telesco.pe/file/ESZODqJXFOZOkh38Xr0iovCl3qiaaa3nhDnb8zurdeU1PnEZk75vOVj_zD5Eutovd0U5nOl15N1Xyq4UyWo92PVq7OaRsA4Ss_GbBitnLk86FZPaa3BGXXcxbh7oYm-K9oD07g_5SdUlORPK06JZEK1SNpIqa0EuX01wIScMl0Bc0Al1_CwHMAjcl287YXDnl_0RpNXrmu1FGe2YCfGTuSOdzUiB73p28K8ZTYw1NFqzrXHJLIXG8UCj2A3uF9808HIZqewAPVZXATRgJyAoSdwgcFoGHIazHnCRSnurbsDQYszSB7vYy_5Fvry5rqpA46yOxVp2vohPCrphlQbA3A",
+"dur": "57:56"
+},
+{
+"k": "yt",
+"id": "Fw-4Xni0cn8",
+"t": "Урок 1. Толкование апокалиптических пророчеств / Изучаем Библию с Виталием Олийником",
+"desc": "https://youtu.be/Fw-4Xni0cn8?si=xRSE0_aHUT3kHQNp",
+"src": "shabbat_asd",
+"srcName": "Суботня школа АСД",
+"date": "2026-12-29T09:29+00:00",
+"post": "https://t.me/shabbat_asd/12762",
+"ch": "Центр духовного просвещения"
+},
+{
+"k": "yt",
+"id": "u_hF5EK9jAI",
+"t": "Разбор СШ для учителей, урок 1 \"Толкование апокалиптических пророчеств\"",
+"desc": "https://youtu.be/u_hF5EK9jAI?si=BrvPnk10r1Fbc4fo",
+"src": "shabbat_asd",
+"srcName": "Суботня школа АСД",
+"date": "2026-12-29T09:26+00:00",
+"post": "https://t.me/shabbat_asd/12760",
+"ch": "Мосадвент "
+},
+{
+"k": "yt",
+"id": "FKfR-c9LAEM",
+"t": "Урок 1. Толкование апокалиптических пророчеств | Субботняя школа с Русланом Друми",
+"desc": "https://youtu.be/FKfR-c9LAEM?si=7K4nIAF5rs_pLx6t",
+"src": "shabbat_asd",
+"srcName": "Суботня школа АСД",
+"date": "2026-12-29T09:22+00:00",
+"post": "https://t.me/shabbat_asd/12758",
+"ch": "Руслан Друми"
+},
+{
+"k": "yt",
+"id": "8k5KpHIXDjU",
+"t": "Субботняя школа Урок 1| Толкование апокалиптических пророчеств| Боровый Владимир",
+"desc": "https://youtu.be/8k5KpHIXDjU?si=nKbRW2rq5HYnHm6_",
+"src": "shabbat_asd",
+"srcName": "Суботня школа АСД",
+"date": "2026-12-29T09:22+00:00",
+"post": "https://t.me/shabbat_asd/12759",
+"ch": "Владимир Боровый"
+},
 {
 "k": "yt",
 "id": "q6lW5SDcY10",
