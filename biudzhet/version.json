@@ -1,6 +1,6 @@
 {
-  "versionCode": 24,
-  "versionName": "0.20",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/biudzhet-v0.20/MiyBiudzhet-0.20.apk",
-  "notes": "На головній — блок «Мої рахунки»: кожна картка й готівка окремо (кредитки червоним), власні гроші, борг по кредитках і «чисто»."
+  "versionCode": 25,
+  "versionName": "0.21",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/biudzhet-v0.21/MiyBiudzhet-0.21.apk",
+  "notes": "Готівка тепер показана по паперових конвертах. Нова кнопка «Сказати Claude»: говорите що купили, куди поклали, хто кому винен — Claude на телефоні сам записує в таблицю."
 }
