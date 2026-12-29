@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T10:09+00:00",
+"updated": "2026-12-29T21:57+00:00",
 "sources": [
 {
 "id": "shabbat_asd",
@@ -35,6 +35,18 @@
 }
 ],
 "items": [
+{
+"k": "tg",
+"id": "URN_search_for_truth_1646",
+"t": "Відео з каналу «В пошуках Істини»",
+"desc": "",
+"src": "URN_search_for_truth",
+"srcName": "В пошуках Істини",
+"date": "2026-12-29T19:16+00:00",
+"post": "https://t.me/URN_search_for_truth/1646",
+"thumb": "https://cdn4.telesco.pe/file/gFX_Dauo6p2nr6lHiDA2nJaJYHC6cHFRblPn0RRuWmu-8g12vlQsBWvw8iFiaPVcX3dhDP9b8eIH4iUO_bWtISyvf7-xsWsbojspRrByGl0Hq6HcLIv77kVj948NKlvWeQV4q2p712sQS4M7dHrkQ3cAo8nojeXQULgmBcDCDw1eGvudQr4PdKoKCaWhsMWDPWLbgjEQMiYvZ-7-e9G8-6wtiX-MfQWkcMnTJhmov9nYAgV0LDCyLWSgFwpXy9bttFJfV1D_TPjCwo8pekvu94NQ8w4N7vkWlW5udZ4y_FXhrZcKm99cUuh7FXd4Hru2JxGTKUQ9MdjYOvx1pw-2Rw",
+"dur": "1:50"
+},
 {
 "k": "tg",
 "id": "shabbat_asd_12764",
