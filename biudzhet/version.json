@@ -1,6 +1,6 @@
 {
-  "versionCode": 23,
-  "versionName": "0.19.1",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/biudzhet-v0.19.1/MiyBiudzhet-0.19.1.apk",
-  "notes": "Старе посилання (команда з іншого додатка чи сповіщення) більше не виконується вдруге, коли вікно відкривають з «Недавніх» або Android його перестворює. Раніше знову відкривалась форма витрати."
+  "versionCode": 24,
+  "versionName": "0.20",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/biudzhet-v0.20/MiyBiudzhet-0.20.apk",
+  "notes": "На головній — блок «Мої рахунки»: кожна картка й готівка окремо (кредитки червоним), власні гроші, борг по кредитках і «чисто»."
 }
