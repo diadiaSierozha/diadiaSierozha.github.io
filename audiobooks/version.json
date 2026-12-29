@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "0.9.3",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/audiobooks-v0.9.3/MoiAudioknyhy-0.9.3.apk",
-  "notes": "Старе посилання (команда з іншого додатка чи сповіщення) більше не виконується вдруге, коли вікно відкривають з «Недавніх» або Android його перестворює."
+  "versionCode": 13,
+  "versionName": "0.10",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/audiobooks-v0.10/MoiAudioknyhy-0.10.apk",
+  "notes": "Нова полиця «Закрита бібліотека»: книги з вашої закритої папки на Google Диску, нові розділи з’являються самі. Щоб підключити, відкрийте посилання з листа «Мої аудіокниги — підключення»."
 }
