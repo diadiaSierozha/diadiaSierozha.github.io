@@ -1,6 +1,6 @@
 {
-  "versionCode": 47,
-  "versionName": "0.17.6",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/keruvannia-v0.17.6/Keruvannia-0.17.6.apk",
-  "notes": "«Claude на екрані»: екран знову не гасне, поки відкритий Claude (власна невидима точка «Керування» помилково вважалась виходом із Claude і за секунду знімала утримання). Старі команди не повторюються при відкритті з «Недавніх»."
+  "versionCode": 48,
+  "versionName": "0.17.7",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/keruvannia-v0.17.7/Keruvannia-0.17.7.apk",
+  "notes": "Цитати й молитовні списки груп («Час молитви», «Молитовні прохання») не читаються як «Термінове»."
 }

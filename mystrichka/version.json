@@ -1,6 +1,6 @@
 {
-  "versionCode": 50,
-  "versionName": "0.15.17",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/mystrichka-v0.15.17/MoyaStrichka-0.15.17.apk",
-  "notes": "«Claude може допомогти»: одне натискання «Зроби» чи «Не треба» записується один раз (раніше повторні дотики давали кілька рядків)."
+  "versionCode": 51,
+  "versionName": "0.15.18",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/mystrichka-v0.15.18/MoyaStrichka-0.15.18.apk",
+  "notes": "Щоденні цитати й молитовні прохання в групі Шепетівки мовчать; оголошення, що починаються з «Доброго вечора», знову звучать."
 }
