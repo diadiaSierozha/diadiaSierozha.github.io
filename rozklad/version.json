@@ -1,6 +1,6 @@
 {
-  "versionCode": 40,
-  "versionName": "0.23.5",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rozklad-v0.23.5/MiyRozklad-0.23.5.apk",
-  "notes": "Фонова синхронізація справ більше не «зависає» на повільному інтернеті (Android вважав додаток завислим). Старі посилання не повторюються при відкритті з «Недавніх»."
+  "versionCode": 41,
+  "versionName": "0.24",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rozklad-v0.24/MiyRozklad-0.24.apk",
+  "notes": "Розклад і «Справи» тепер одне ціле: прибрали, позначили зробленою, переставили чи повернули справу в одному місці — те саме й в іншому, «Скасувати» повертає в обох. Кнопка 🔄 «Оновити» і рядок «Оновлено о …». План від Claude не губиться."
 }
