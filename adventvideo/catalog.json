@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T21:57+00:00",
+"updated": "2026-12-30T07:32+00:00",
 "sources": [
 {
 "id": "shabbat_asd",
@@ -35,6 +35,50 @@
 }
 ],
 "items": [
+{
+"k": "yt",
+"id": "7RXwTIFhuto",
+"t": "1. Субботняя школа 1-кв  2027  \"Толкование апокалиптических пророчеств\"",
+"desc": "https://youtu.be/7RXwTIFhuto?si=sn1vmIdgXzJJGMCO",
+"src": "shabbat_asd",
+"srcName": "Суботня школа АСД",
+"date": "2026-12-30T06:40+00:00",
+"post": "https://t.me/shabbat_asd/12769",
+"ch": "БИБЛИЯ ГОВОРИТ ТАК"
+},
+{
+"k": "yt",
+"id": "0Jhs5Ibkrq8",
+"t": "Познаем истину | Урок 1 Великие апокалиптические пророчества Толкование апокалиптических пророчеств|",
+"desc": "https://youtu.be/0Jhs5Ibkrq8?si=x51zvhpnL9EvDeN_",
+"src": "shabbat_asd",
+"srcName": "Суботня школа АСД",
+"date": "2026-12-30T06:39+00:00",
+"post": "https://t.me/shabbat_asd/12768",
+"ch": " АСД Прага / Společenské centrum Naděje CASD"
+},
+{
+"k": "yt",
+"id": "Erlm36vHGi0",
+"t": "Как правильно понимать библейские пророчества? | Урок 1 | Великие апокалиптические пророчества",
+"desc": "https://youtu.be/Erlm36vHGi0?si=qvbwpDqxSTrxv6tX",
+"src": "shabbat_asd",
+"srcName": "Суботня школа АСД",
+"date": "2026-12-30T06:38+00:00",
+"post": "https://t.me/shabbat_asd/12767",
+"ch": "Hope Moldova"
+},
+{
+"k": "yt",
+"id": "aX1KJQdilG0",
+"t": "Субботняя школа на жестовом языке. Урок 1 ,2027 г. \"Толкование апокалиптических пророчеств\"",
+"desc": "https://youtu.be/aX1KJQdilG0?si=7FaNcIAGLKxcCxMn",
+"src": "shabbat_asd",
+"srcName": "Суботня школа АСД",
+"date": "2026-12-30T06:35+00:00",
+"post": "https://t.me/shabbat_asd/12766",
+"ch": "Видео на Русском Жестовом Языке"
+},
 {
 "k": "tg",
 "id": "URN_search_for_truth_1646",
