@@ -1,6 +1,6 @@
 {
-  "versionCode": 30,
-  "versionName": "0.25.1",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/biudzhet-v0.25.1/MiyBiudzhet-0.25.1.apk",
-  "notes": "Операції з банків: знайому оплату можна записати одним натисканням «Записати так». Виправлено обрізані написи, вкладки відкриваються згори."
+  "versionCode": 31,
+  "versionName": "0.25.2",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/biudzhet-v0.25.2/MiyBiudzhet-0.25.2.apk",
+  "notes": "Операції з банків: хрестик прибирає зайву операцію зі списку, є «Прибрати всі» і «Повернути». Борги: коли два конверти винні один одному, кнопка «Зарахувати»."
 }
