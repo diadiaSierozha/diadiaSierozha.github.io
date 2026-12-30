@@ -1,6 +1,6 @@
 {
-  "versionCode": 28,
-  "versionName": "0.24",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/biudzhet-v0.24/MiyBiudzhet-0.24.apk",
-  "notes": "Кредитні картки: скільки ви поклали за місяць, скільки боргу було й лишилося, кнопка «Поклав гроші». Друга десятина показується правильно й не змішується з вашими грошима. Під кожним конвертом написано, де лежать гроші."
+  "versionCode": 29,
+  "versionName": "0.25",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/biudzhet-v0.25/MiyBiudzhet-0.25.apk",
+  "notes": "Операції з банків: побачить сповіщення Монобанку, ПУМБ чи Привату й спитає, що це. Записує лише після вашого підтвердження. Потрібне «Керування» 0.17.8."
 }
