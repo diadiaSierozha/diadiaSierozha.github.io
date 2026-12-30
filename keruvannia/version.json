@@ -1,6 +1,6 @@
 {
-  "versionCode": 50,
-  "versionName": "0.17.9",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/keruvannia-v0.17.9/Keruvannia-0.17.9.apk",
-  "notes": "«Час з Богом» (6:00–7:30) закриває й Claude — без «Мені справді треба»; сповіщення Claude ховаються до кінця часу."
+  "versionCode": 51,
+  "versionName": "0.17.10",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/keruvannia-v0.17.10/Keruvannia-0.17.10.apk",
+  "notes": "«Час з Богом» (6:00–7:30) закриває й Claude; кнопка «📖 До Біблії» відкриває ранкове дослідження в «Біблії»."
 }
