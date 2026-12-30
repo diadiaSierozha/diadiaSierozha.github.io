@@ -1,6 +1,6 @@
 {
-  "versionCode": 27,
-  "versionName": "0.23",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/biudzhet-v0.23/MiyBiudzhet-0.23.apk",
-  "notes": "Друга десятина більше не входить у «Мої гроші зараз»: вона показана окремим рядком. Новий розділ «Електромобіль» у вкладці «Ще»."
+  "versionCode": 28,
+  "versionName": "0.24",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/biudzhet-v0.24/MiyBiudzhet-0.24.apk",
+  "notes": "Кредитні картки: скільки ви поклали за місяць, скільки боргу було й лишилося, кнопка «Поклав гроші». Друга десятина показується правильно й не змішується з вашими грошима. Під кожним конвертом написано, де лежать гроші."
 }
