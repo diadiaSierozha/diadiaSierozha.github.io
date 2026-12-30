@@ -1,6 +1,6 @@
 {
-  "versionCode": 26,
-  "versionName": "0.22",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/biudzhet-v0.22/MiyBiudzhet-0.22.apk",
-  "notes": "Новий розділ «Електромобіль» у вкладці «Ще»: скільки за місяць пішло на зарядки, ремонт і світло вдома."
+  "versionCode": 27,
+  "versionName": "0.23",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/biudzhet-v0.23/MiyBiudzhet-0.23.apk",
+  "notes": "Друга десятина більше не входить у «Мої гроші зараз»: вона показана окремим рядком. Новий розділ «Електромобіль» у вкладці «Ще»."
 }
