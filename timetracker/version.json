@@ -1,6 +1,6 @@
 {
-  "versionCode": 28,
-  "versionName": "0.17.10",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/timetracker-v0.17.10/TaimTreker-0.17.10.apk",
-  "notes": "Таймер «Їжа» (чи інше заняття) більше не вмикається сам, коли відкриваєте додаток."
+  "versionCode": 29,
+  "versionName": "0.17.11",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/timetracker-v0.17.11/TaimTreker-0.17.11.apk",
+  "notes": "Після зарядки попереднє заняття більше не вмикається саме: воно «на паузі» з кнопкою «▶ Продовжити»."
 }
