@@ -1,6 +1,6 @@
 {
-  "versionCode": 29,
-  "versionName": "0.17.11",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/timetracker-v0.17.11/TaimTreker-0.17.11.apk",
-  "notes": "Після зарядки попереднє заняття більше не вмикається саме: воно «на паузі» з кнопкою «▶ Продовжити»."
+  "versionCode": 30,
+  "versionName": "0.18",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/timetracker-v0.18/TaimTreker-0.18.apk",
+  "notes": "Підготовка до переїзду в «Мій розклад»: облік можна буде передати туди кнопкою (не раніше 1 січня). Більше нічого не змінилось."
 }
