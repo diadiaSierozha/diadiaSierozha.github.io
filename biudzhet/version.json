@@ -1,6 +1,6 @@
 {
-  "versionCode": 29,
-  "versionName": "0.25",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/biudzhet-v0.25/MiyBiudzhet-0.25.apk",
-  "notes": "Операції з банків: побачить сповіщення Монобанку, ПУМБ чи Привату й спитає, що це. Записує лише після вашого підтвердження. Потрібне «Керування» 0.17.8."
+  "versionCode": 30,
+  "versionName": "0.25.1",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/biudzhet-v0.25.1/MiyBiudzhet-0.25.1.apk",
+  "notes": "Операції з банків: знайому оплату можна записати одним натисканням «Записати так». Виправлено обрізані написи, вкладки відкриваються згори."
 }
