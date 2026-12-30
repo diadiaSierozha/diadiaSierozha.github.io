@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "0.6.1",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rukh-v0.6.1/MiyRukh-0.6.1.apk",
-  "notes": "Старе посилання (команда з іншого додатка чи сповіщення) більше не виконується вдруге, коли вікно відкривають з «Недавніх» або Android його перестворює. Раніше так міг удруге записатися підхід зарядки."
+  "versionCode": 9,
+  "versionName": "0.7.1",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rukh-v0.7.1/MiyRukh-0.7.1.apk",
+  "notes": "Зарядка без лежачих вправ: з обов'язкових прибрано прес (скручування) і другу вправу на носки — історія підходів лишилась. «Вправа дня» — лише стоячі й сидячі на стільці (39 вправ), лежачі й повтори ваших вправ більше не пропонуються. Видно, чи дійшов сигнал таймеру «Зарядка»."
 }
