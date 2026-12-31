@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T13:18+00:00",
+"updated": "2026-12-31T19:05+00:00",
 "sources": [
 {
 "id": "shabbat_asd",
@@ -35,6 +35,18 @@
 }
 ],
 "items": [
+{
+"k": "tg",
+"id": "URN_search_for_truth_1647",
+"t": "С наступающим или наступившим 🙏",
+"desc": "С наступающим или наступившим 🙏",
+"src": "URN_search_for_truth",
+"srcName": "В пошуках Істини",
+"date": "2026-12-31T18:30+00:00",
+"post": "https://t.me/URN_search_for_truth/1647",
+"thumb": "https://cdn4.telesco.pe/file/IjjYAAFbPeHNvqLmWyvXMvFl9VSnCzFbl0dkMYjHk3A2K2Jl8QF-ElnlcApd6DSwa1yWyN-SxM4-6sL7LB49fmG8bKv2T9hbaWawn-aqfkwhQ9nKtLFAaa1S3dvv4qN4X762wNS8uauq_3Bml7M5H4mbYVRyaityu4Zqc3KZulhGgT0zVQMefB93C3giGDb5TmQMlsNxrMyCLh38EX6vs_yOBdz6y0iQZQJ3prymNxZunqgfPA7sXBsViHegwWn01LzhZ-ei1Cf3FtPkN8G1Hv8DduCvz4nLg3dd16LCQQMtZ5RkA0GgIgoJawV2j1odWv6-z2CEes8jvmvo3h4rJg",
+"dur": "1:06"
+},
 {
 "k": "tg",
 "id": "shabbat_asd_12784",
