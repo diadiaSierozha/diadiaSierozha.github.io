@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T19:05+00:00",
+"updated": "2026-12-31T21:55+00:00",
 "sources": [
 {
 "id": "shabbat_asd",
@@ -35,6 +35,18 @@
 }
 ],
 "items": [
+{
+"k": "tg",
+"id": "URN_search_for_truth_1648",
+"t": "Відео з каналу «В пошуках Істини»",
+"desc": "",
+"src": "URN_search_for_truth",
+"srcName": "В пошуках Істини",
+"date": "2026-12-31T19:37+00:00",
+"post": "https://t.me/URN_search_for_truth/1648",
+"thumb": "https://cdn4.telesco.pe/file/Jy7gKgLqKKdInqa5zv-MEptvqEK6h4C1QRkObqDWit0z9edEZAoyzEQazawuXZkoMFNhpDaXln-TBM2QYeifEsbzuwKDhGVpPLuRVAPBC18gB9b80Fm7pViVtYNXM8lBvWTwPRZJ4CHcYF9xwzN2bY9xhoOIcXkGcBVdyNNwEX5DoSaZQ-ljV8iXnXeD0RKvmdwaMlOvfcy_UXpLLA3J-v-tK5z-KI3vlVbHQGPPq3O7u6u4zm9MnelZP51VOfY0PD7mojjsy8q33J9N8Zg9miNU3VHHR5_lgHolfIApUr7XhbtsqZD9g9KFvnLgN4NoJAz21nbSNofQvHcZhALvPA",
+"dur": "1:25"
+},
 {
 "k": "tg",
 "id": "URN_search_for_truth_1647",
@@ -106,6 +118,15 @@
 "post": "https://t.me/shabbat_asd/12780",
 "thumb": "https://cdn4.telesco.pe/file/ABNmADTq08YMEv-dhX3IoXj4XGtJX-NhDTUefwVAZEsu8_c8bTWUOjp93sAbDOs5lpnXM3nPOxPkH3083AD1MblgeGd3pipLppt4k6pOObeAAyfI7YY09w0m_OwSX5M01NrBcmt8yKrXOZ8I-c0Eo9wGBn2aoj3l5gh162v15RM-U3vSIJo7wIoxLKTeG95txpK1D4yZMnU6UEuek0rpH4KFHi3-YO2c7gmD9lssQwaEseIs1dkRWG0K80c5GdEM1NoSwS2aI8K1mhS1Tq73m3H7SxPVNeuRatq_CqUM2AiNswcJwaUxtxVOozRdOPA5TuA1oNIjf5LAK-TpmMgjoA",
 "dur": "4:00"
+},
+{
+"k": "yt",
+"id": "6S6nEp-Mdto",
+"t": "02. Что говорят пророчества о нашем будущем?",
+"ch": "Alexander Bolotnikov",
+"src": "yt:bolotnikov",
+"srcName": "Олександр Болотніков",
+"date": "2026-12-30T21:02+00:00"
 },
 {
 "k": "yt",
