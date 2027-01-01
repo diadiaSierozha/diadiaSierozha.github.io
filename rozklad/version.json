@@ -1,6 +1,6 @@
 {
-  "versionCode": 51,
-  "versionName": "0.32",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rozklad-v0.32/MiyRozklad-0.32.apk",
-  "notes": "Після вікна справи видно, що посунулось, і «Скасувати»; справа на інший день — теж зі «Скасувати». «＋15» не ставить у минуле. Клавіатура не закриває «Додати»."
+  "versionCode": 52,
+  "versionName": "0.33",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rozklad-v0.33/MiyRozklad-0.33.apk",
+  "notes": "Облік часу (колишній «Тайм-трекер») тепер усередині розкладу: «Ще» → «⏱ Таймер і звіт». Вставлений план можна скасувати."
 }
