@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "0.7",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/ellenwhite-v0.7/EllenWhite-0.7.apk",
-  "notes": "Бот знову публікує погоджене сам: погоджений допис показує «опублікується о …». Опублікувати самому — лише запасний варіант."
+  "versionCode": 8,
+  "versionName": "0.8",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/ellenwhite-v0.8/EllenWhite-0.8.apk",
+  "notes": "Новий розділ «Коментарі» (плитка 💬 на вкладці «Опубліковано»): критика, насмішка, образи й щирі запитання з Facebook, «Відкрити у Facebook», «Переглянуто». Звичайні коментарі не турбують; про важливі повідомляє бот."
 }
