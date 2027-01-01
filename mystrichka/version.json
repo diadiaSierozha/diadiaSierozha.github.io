@@ -1,6 +1,6 @@
 {
-  "versionCode": 55,
-  "versionName": "0.15.22",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/mystrichka-v0.15.22/MoyaStrichka-0.15.22.apk",
-  "notes": "Особисті повідомлення більше не зникають через слова в імені контакту."
+  "versionCode": 56,
+  "versionName": "0.15.23",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/mystrichka-v0.15.23/MoyaStrichka-0.15.23.apk",
+  "notes": "Повідомлення з груп більше не вважаються рекламою через окремі слова."
 }
