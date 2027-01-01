@@ -1,6 +1,6 @@
 {
-  "versionCode": 54,
-  "versionName": "0.15.21",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/mystrichka-v0.15.21/MoyaStrichka-0.15.21.apk",
-  "notes": "Назва групи на картці; «4 фото від …» замість «Фото (×4)»."
+  "versionCode": 55,
+  "versionName": "0.15.22",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/mystrichka-v0.15.22/MoyaStrichka-0.15.22.apk",
+  "notes": "Особисті повідомлення більше не зникають через слова в імені контакту."
 }
