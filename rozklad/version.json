@@ -1,6 +1,6 @@
 {
-  "versionCode": 50,
-  "versionName": "0.31",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rozklad-v0.31/MiyRozklad-0.31.apk",
-  "notes": "«У вільне» ставить справу у вільний робочий час або ввечері до сну — ніколи на «Час з Богом» і не на ніч; якщо місця немає, справа лишається на полиці, і додаток про це каже. «Повернув як було» пишеться лише тоді, коли справді повернулось усе."
+  "versionCode": 51,
+  "versionName": "0.32",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rozklad-v0.32/MiyRozklad-0.32.apk",
+  "notes": "Після вікна справи видно, що посунулось, і «Скасувати»; справа на інший день — теж зі «Скасувати». «＋15» не ставить у минуле. Клавіатура не закриває «Додати»."
 }
