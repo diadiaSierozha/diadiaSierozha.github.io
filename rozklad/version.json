@@ -1,6 +1,6 @@
 {
-  "versionCode": 54,
-  "versionName": "0.34.1",
-  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rozklad-v0.34.1/MiyRozklad-0.34.1.apk",
-  "notes": "Картка «Зараз» одразу показує, що таймер іде. У «Звіті» — кнопка «Звіт уже здано — не нагадувати»."
+  "versionCode": 55,
+  "versionName": "0.34.2",
+  "apk": "https://github.com/diadiaSierozha/diadiaSierozha.github.io/releases/download/rozklad-v0.34.2/MiyRozklad-0.34.2.apk",
+  "notes": "«Зараз» тримається справи, на якій іде таймер; та, чий час уже настав, стоїть нижче: «ЧЕКАЄ з …»."
 }
