@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2027-01-01",
  "items": [
   {
    "id": "d_seattuck",
@@ -778,6 +778,286 @@
    "photos": [
     "https://diadiasierozha.github.io/rukh/vpravy/palmsup-0.jpg",
     "https://diadiasierozha.github.io/rukh/vpravy/palmsup-1.jpg"
+   ],
+   "source": "free-exercise-db (суспільне надбання)"
+  },
+  {
+   "id": "d_armcircle",
+   "position": "stand",
+   "emoji": "🛞",
+   "name": "Кола прямими руками",
+   "group": "Плечі",
+   "kind": "SECONDS",
+   "base": 20,
+   "step": 5,
+   "min": 10,
+   "max": 60,
+   "sides": 1,
+   "hint": "Стати рівно, прямі руки розвести в сторони на висоту плечей. Робіть руками невеликі кола: першу половину часу вперед, другу — назад. Плечі не піднімайте до вух, дихайте спокійно.",
+   "why": "Розігріває плечі, які затерпають на кермі.",
+   "photos": [
+    "https://diadiasierozha.github.io/rukh/vpravy/armcircle-0.jpg",
+    "https://diadiasierozha.github.io/rukh/vpravy/armcircle-1.jpg"
+   ],
+   "source": "free-exercise-db (суспільне надбання)"
+  },
+  {
+   "id": "d_wristcircle",
+   "position": "stand",
+   "emoji": "👋",
+   "name": "Кола кистями",
+   "group": "Передпліччя й кисті",
+   "kind": "REPS",
+   "base": 10,
+   "step": 1,
+   "min": 5,
+   "max": 25,
+   "sides": 1,
+   "hint": "Стати рівно, руки розвести в сторони, долоні донизу. Обертайте лише кистями, ніби малюєте пальцями кола. Потім стільки ж у другий бік.",
+   "why": "Кисті відпочивають від керма, клавіатури й телефона.",
+   "photos": [
+    "https://diadiasierozha.github.io/rukh/vpravy/wristcircle-0.jpg",
+    "https://diadiasierozha.github.io/rukh/vpravy/wristcircle-1.jpg"
+   ],
+   "source": "free-exercise-db (суспільне надбання)"
+  },
+  {
+   "id": "d_anklecircle",
+   "position": "stand",
+   "emoji": "🦶",
+   "name": "Кола стопою",
+   "group": "Гомілки й стопи",
+   "kind": "REPS",
+   "base": 10,
+   "step": 1,
+   "min": 5,
+   "max": 25,
+   "sides": 2,
+   "hint": "Стати біля стільця чи стіни й триматися рукою. Трохи підніміть одну ногу й повільно обертайте стопою в один бік, потім у другий. Гомілка нерухома. Потім друга нога.",
+   "why": "Розминає гомілковостоп після педалей і перед ходьбою.",
+   "photos": [
+    "https://diadiasierozha.github.io/rukh/vpravy/anklecircle-0.jpg",
+    "https://diadiasierozha.github.io/rukh/vpravy/anklecircle-1.jpg"
+   ],
+   "source": "free-exercise-db (суспільне надбання)"
+  },
+  {
+   "id": "d_chairtwist",
+   "position": "chair",
+   "emoji": "🪑",
+   "name": "Повороти й нахил сидячи",
+   "group": "Спина",
+   "kind": "REPS",
+   "base": 5,
+   "step": 1,
+   "min": 3,
+   "max": 12,
+   "sides": 2,
+   "hint": "Сісти рівно на стілець, стопи на підлозі, пальці зчеплені за головою, лікті в сторони. Тричі м'яко поверніть корпус убік, тоді нахиліться вперед і потягніться ліктем до внутрішнього боку коліна. Поверніться рівно — це один раз. Потім в інший бік.",
+   "why": "Повертає рухливість спині після довгого сидіння.",
+   "photos": [
+    "https://diadiasierozha.github.io/rukh/vpravy/chairtwist-0.jpg",
+    "https://diadiasierozha.github.io/rukh/vpravy/chairtwist-1.jpg"
+   ],
+   "source": "free-exercise-db (суспільне надбання)"
+  },
+  {
+   "id": "d_wristpull",
+   "position": "stand",
+   "emoji": "🫱",
+   "name": "Потягування руки за зап'ясток",
+   "group": "Верх спини й плечі",
+   "kind": "SECONDS",
+   "base": 15,
+   "step": 5,
+   "min": 10,
+   "max": 30,
+   "sides": 2,
+   "hint": "Стати рівно. Заведіть трохи зігнуту руку перед собою на другий бік і візьміть її за зап'ясток унизу біля стегна. Повільно випрямляйте й піднімайте руку до висоти плеча, легко потягуючи. Сильно не тягніть. Потім друга рука.",
+   "why": "Розтягує спину біля лопатки, де збирається втома від керма.",
+   "photos": [
+    "https://diadiasierozha.github.io/rukh/vpravy/wristpull-0.jpg",
+    "https://diadiasierozha.github.io/rukh/vpravy/wristpull-1.jpg"
+   ],
+   "source": "free-exercise-db (суспільне надбання)"
+  },
+  {
+   "id": "d_vacuum",
+   "position": "stand",
+   "emoji": "🌬️",
+   "name": "Втягування живота стоячи",
+   "group": "Глибокі м'язи живота",
+   "kind": "SECONDS",
+   "base": 15,
+   "step": 5,
+   "min": 10,
+   "max": 60,
+   "sides": 1,
+   "hint": "Стати рівно, руки на поясі. Вдихніть, потім повільно видихніть і втягніть живіт, ніби пупок тягнеться до хребта. Тримайте живіт підтягнутим і дихайте неглибоко й рівно.",
+   "why": "Глибокі м'язи живота підтримують поперек, і лягати не треба.",
+   "photos": [
+    "https://diadiasierozha.github.io/rukh/vpravy/vacuum-0.jpg",
+    "https://diadiasierozha.github.io/rukh/vpravy/vacuum-1.jpg"
+   ],
+   "source": "free-exercise-db (суспільне надбання)"
+  },
+  {
+   "id": "d_hipflexor",
+   "position": "stand",
+   "emoji": "🏹",
+   "name": "Розтяжка передньої частини стегна",
+   "group": "Стегна й поперек",
+   "kind": "SECONDS",
+   "base": 15,
+   "step": 5,
+   "min": 10,
+   "max": 40,
+   "sides": 2,
+   "hint": "Стати рівно, одну ногу поставити трохи вперед. Зігніть обидва коліна, п'яту задньої ноги підніміть і м'яко подайте таз уперед, спина пряма. Відчуєте, як тягнеться стегно задньої ноги спереду. Потім друга нога.",
+   "why": "Від сидіння ці м'язи коротшають і тягнуть поперек.",
+   "photos": [
+    "https://diadiasierozha.github.io/rukh/vpravy/hipflexor-0.jpg",
+    "https://diadiasierozha.github.io/rukh/vpravy/hipflexor-1.jpg"
+   ],
+   "source": "free-exercise-db (суспільне надбання)"
+  },
+  {
+   "id": "d_quadchair",
+   "position": "stand",
+   "emoji": "🦵",
+   "name": "Розтяжка стегна зі стопою на опорі",
+   "group": "Стегна",
+   "kind": "SECONDS",
+   "base": 15,
+   "step": 5,
+   "min": 10,
+   "max": 40,
+   "sides": 2,
+   "hint": "Стати спиною до низького стійкого стільця чи сходинки, рукою триматися за стіну. Покладіть стопу однієї ноги на опору позаду, опорне коліно трохи зігніть, корпус рівний. Коліно не виводьте далі за пальці стопи. Потім друга нога.",
+   "why": "Розслаблює стегна після присідань і ходьби.",
+   "photos": [
+    "https://diadiasierozha.github.io/rukh/vpravy/quadchair-0.jpg",
+    "https://diadiasierozha.github.io/rukh/vpravy/quadchair-1.jpg"
+   ],
+   "source": "free-exercise-db (суспільне надбання)"
+  },
+  {
+   "id": "d_calfstep",
+   "position": "stand",
+   "emoji": "🪜",
+   "name": "Розтяжка литки з п'ятою на опорі",
+   "group": "Литки й задня поверхня ніг",
+   "kind": "SECONDS",
+   "base": 15,
+   "step": 5,
+   "min": 10,
+   "max": 40,
+   "sides": 2,
+   "hint": "Поставте п'яту прямої ноги на сходинку чи низьку стійку опору, друга нога трохи зігнута. З рівною спиною нахиліться й потягніть носок на себе; не дістаєте — просто тягніть носок до коліна. Потім друга нога.",
+   "why": "Литки й підколінні м'язи стають гнучкішими — легше довго ходити.",
+   "photos": [
+    "https://diadiasierozha.github.io/rukh/vpravy/calfstep-0.jpg",
+    "https://diadiasierozha.github.io/rukh/vpravy/calfstep-1.jpg"
+   ],
+   "source": "free-exercise-db (суспільне надбання)"
+  },
+  {
+   "id": "d_soleus",
+   "position": "stand",
+   "emoji": "🧦",
+   "name": "Розтяжка низу литки",
+   "group": "Литки",
+   "kind": "SECONDS",
+   "base": 15,
+   "step": 5,
+   "min": 10,
+   "max": 40,
+   "sides": 2,
+   "hint": "Стати рівно, одну ногу поставити на пів кроку вперед. Зігніть обидва коліна, а п'яту задньої ноги не відривайте від підлоги. Відчуєте натяг над п'ятою. Потім друга нога.",
+   "why": "Береже ахіллове сухожилля під час ходьби.",
+   "photos": [
+    "https://diadiasierozha.github.io/rukh/vpravy/soleus-0.jpg",
+    "https://diadiasierozha.github.io/rukh/vpravy/soleus-1.jpg"
+   ],
+   "source": "free-exercise-db (суспільне надбання)"
+  },
+  {
+   "id": "d_wallrun",
+   "position": "stand",
+   "emoji": "🧱",
+   "name": "Біг з упором у стіну",
+   "group": "Ноги й серце",
+   "kind": "SECONDS",
+   "base": 20,
+   "step": 5,
+   "min": 10,
+   "max": 60,
+   "sides": 1,
+   "hint": "Упріться прямими руками в стіну, тіло рівне й нахилене вперед. По черзі піднімайте коліна до рівня таза й ставте ногу назад. Почніть повільно, потім пришвидшуйтеся.",
+   "why": "Розганяє пульс і зміцнює ноги, а місця треба зовсім мало.",
+   "photos": [
+    "https://diadiasierozha.github.io/rukh/vpravy/wallrun-0.jpg",
+    "https://diadiasierozha.github.io/rukh/vpravy/wallrun-1.jpg"
+   ],
+   "source": "free-exercise-db (суспільне надбання)"
+  },
+  {
+   "id": "d_skipping",
+   "position": "stand",
+   "emoji": "🎈",
+   "name": "Підскоки на місці",
+   "group": "Ноги й серце",
+   "kind": "SECONDS",
+   "base": 20,
+   "step": 5,
+   "min": 10,
+   "max": 90,
+   "sides": 1,
+   "hint": "Стати вільно, одна нога трохи попереду. Двічі легко підскочіть на правій нозі, потім двічі на лівій, і так по черзі. Підскоки низькі й швидкі, руки рухаються, як під час бігу.",
+   "why": "Легке кардіо, яке швидко зігріває.",
+   "photos": [
+    "https://diadiasierozha.github.io/rukh/vpravy/skipping-0.jpg",
+    "https://diadiasierozha.github.io/rukh/vpravy/skipping-1.jpg"
+   ],
+   "source": "free-exercise-db (суспільне надбання)"
+  },
+  {
+   "id": "d_hopkick",
+   "position": "stand",
+   "emoji": "🐇",
+   "name": "Підскік на одній нозі з захлестом",
+   "group": "Ноги",
+   "kind": "REPS",
+   "base": 5,
+   "step": 1,
+   "min": 3,
+   "max": 15,
+   "sides": 2,
+   "hint": "Стати на одну ногу, коліно другої підняти. Невисоко підстрибніть і в повітрі торкніться п'ятою сідниці, приземліться м'яко на зігнуту ногу. Тримайтеся рукою за стіну, якщо хитає. Болить коліно — пропустіть. Потім друга нога.",
+   "why": "Сила ніг і рівновага.",
+   "photos": [
+    "https://diadiasierozha.github.io/rukh/vpravy/hopkick-0.jpg",
+    "https://diadiasierozha.github.io/rukh/vpravy/hopkick-1.jpg"
+   ],
+   "source": "free-exercise-db (суспільне надбання)"
+  },
+  {
+   "id": "d_crossstep",
+   "position": "stand",
+   "emoji": "💃",
+   "name": "Кроки вбік навхрест",
+   "group": "Стегна й координація",
+   "kind": "SECONDS",
+   "base": 20,
+   "step": 5,
+   "min": 10,
+   "max": 60,
+   "sides": 1,
+   "hint": "Стати рівно, коліна м'які. Ідіть боком: одну ногу заведіть позаду другої, тоді підніміть коліно й ступіть далі. Два-три кроки в один бік, стільки ж назад. Дивіться вперед, стопи не розвертайте.",
+   "why": "Розминає стегна й тренує спритність.",
+   "photos": [
+    "https://diadiasierozha.github.io/rukh/vpravy/crossstep-0.jpg",
+    "https://diadiasierozha.github.io/rukh/vpravy/crossstep-1.jpg"
    ],
    "source": "free-exercise-db (суспільне надбання)"
   }
